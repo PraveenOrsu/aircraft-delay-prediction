@@ -1,0 +1,5001 @@
+Airline,Origin,Destination,DepartureHour,DayOfWeek,Distance,Weather,Delayed
+SpiceJet,BOM,DEL,16,5,1342,Clear,0
+Vistara,BLR,MAA,12,0,2572,Rain,1
+Indigo,MAA,MAA,8,0,1941,Rain,1
+SpiceJet,BOM,MAA,14,1,2807,Clear,0
+SpiceJet,HYD,HYD,6,6,2741,Fog,1
+Vistara,BLR,MAA,0,2,1683,Rain,1
+Indigo,MAA,BLR,0,0,1753,Fog,1
+Indigo,HYD,BLR,4,2,314,Rain,0
+SpiceJet,HYD,BOM,23,0,2907,Fog,1
+Air India,HYD,MAA,8,2,1974,Rain,1
+SpiceJet,HYD,MAA,11,3,1303,Fog,0
+SpiceJet,BOM,DEL,5,3,2761,Fog,1
+SpiceJet,BOM,HYD,12,2,1678,Fog,1
+SpiceJet,BOM,BOM,7,6,1780,Clear,0
+Vistara,MAA,MAA,14,0,2045,Fog,1
+Indigo,MAA,DEL,5,1,2161,Clear,0
+Vistara,MAA,HYD,5,6,414,Clear,0
+Vistara,DEL,BOM,3,2,1675,Fog,1
+Vistara,MAA,BOM,10,6,1275,Clear,0
+SpiceJet,BOM,MAA,20,4,1985,Clear,1
+Air India,BOM,BOM,17,1,2383,Clear,0
+Indigo,DEL,DEL,2,4,2589,Rain,1
+Air India,DEL,BOM,2,2,1986,Fog,1
+Vistara,MAA,BLR,11,0,362,Clear,0
+Vistara,BLR,DEL,20,6,808,Fog,1
+Air India,DEL,HYD,20,6,487,Clear,0
+Air India,HYD,HYD,5,4,392,Fog,0
+Air India,BOM,MAA,20,6,304,Clear,0
+Vistara,HYD,MAA,5,2,2372,Rain,1
+Vistara,BOM,BLR,7,1,2855,Rain,1
+Indigo,BOM,HYD,14,0,397,Rain,1
+Indigo,DEL,HYD,17,4,1591,Clear,0
+Vistara,DEL,HYD,19,6,2087,Fog,1
+Air India,HYD,HYD,15,2,1608,Clear,0
+Air India,BOM,BOM,5,0,983,Rain,1
+Indigo,HYD,DEL,20,0,1432,Clear,0
+Vistara,BLR,DEL,16,3,326,Fog,0
+Indigo,HYD,BLR,8,0,2081,Rain,1
+Indigo,MAA,BOM,18,2,2402,Clear,1
+SpiceJet,HYD,HYD,17,1,1080,Fog,0
+SpiceJet,MAA,HYD,22,5,2645,Rain,1
+SpiceJet,MAA,MAA,4,3,1914,Fog,1
+Air India,MAA,MAA,5,2,1341,Fog,0
+Vistara,BLR,BLR,11,2,2093,Rain,1
+Vistara,HYD,HYD,10,2,1154,Clear,0
+Vistara,HYD,BLR,15,4,1942,Clear,0
+Vistara,BLR,BOM,19,6,2232,Clear,1
+SpiceJet,BOM,DEL,16,4,2326,Clear,0
+Air India,DEL,HYD,19,1,2287,Fog,1
+Air India,HYD,BOM,8,2,2906,Clear,0
+SpiceJet,DEL,HYD,0,6,1569,Clear,0
+Air India,BLR,MAA,2,4,2850,Fog,1
+SpiceJet,BOM,BLR,20,4,1412,Fog,1
+Vistara,BOM,MAA,22,4,2550,Rain,1
+SpiceJet,BOM,DEL,8,1,539,Fog,0
+Vistara,BLR,MAA,21,1,789,Rain,1
+Vistara,MAA,HYD,18,2,1336,Rain,1
+Indigo,MAA,MAA,12,3,2996,Clear,0
+SpiceJet,DEL,HYD,22,2,1638,Clear,1
+Indigo,MAA,DEL,13,4,2336,Clear,0
+SpiceJet,MAA,MAA,19,5,984,Fog,1
+SpiceJet,BOM,BLR,18,6,2326,Fog,1
+Indigo,BOM,BLR,22,4,2590,Clear,1
+Indigo,DEL,BLR,6,0,2854,Clear,0
+SpiceJet,HYD,MAA,3,5,1914,Fog,1
+Air India,DEL,MAA,11,5,2067,Rain,1
+Vistara,DEL,MAA,22,6,912,Rain,1
+Indigo,BLR,HYD,13,2,461,Clear,0
+Vistara,BLR,DEL,1,4,955,Clear,0
+Air India,DEL,BLR,0,4,920,Clear,0
+Air India,DEL,HYD,17,3,1556,Rain,1
+Air India,DEL,BLR,19,0,2458,Clear,1
+Indigo,MAA,HYD,7,2,2251,Rain,1
+Air India,BLR,MAA,2,1,1555,Fog,1
+Indigo,DEL,BLR,5,2,2275,Fog,1
+Air India,BOM,MAA,21,5,1049,Fog,1
+Vistara,BOM,BLR,12,2,1008,Clear,0
+Vistara,MAA,BOM,8,3,2620,Fog,1
+SpiceJet,MAA,HYD,8,2,1921,Rain,1
+Vistara,HYD,BOM,19,3,340,Rain,1
+SpiceJet,HYD,HYD,8,5,859,Rain,1
+Vistara,HYD,DEL,14,3,765,Clear,0
+Indigo,MAA,BLR,12,6,1400,Clear,0
+Vistara,MAA,DEL,21,6,2013,Rain,1
+SpiceJet,MAA,DEL,15,4,789,Rain,0
+SpiceJet,BOM,HYD,1,1,416,Rain,0
+Air India,MAA,BOM,13,5,2781,Rain,1
+Indigo,BOM,MAA,5,3,1894,Fog,1
+Vistara,HYD,HYD,1,0,495,Rain,1
+Air India,HYD,MAA,7,5,918,Clear,0
+Vistara,HYD,DEL,3,0,1774,Clear,0
+Vistara,DEL,MAA,20,1,2772,Clear,1
+Air India,DEL,BOM,23,3,1607,Clear,1
+Air India,BLR,HYD,13,5,333,Clear,0
+Air India,BLR,BOM,10,5,2642,Rain,1
+Air India,BLR,BOM,23,1,1574,Rain,1
+Air India,DEL,HYD,13,4,638,Fog,0
+Vistara,DEL,BOM,11,0,2965,Fog,1
+Air India,BLR,BLR,15,5,479,Fog,1
+Indigo,BLR,BLR,5,2,921,Rain,0
+SpiceJet,MAA,BLR,19,0,1956,Fog,1
+Air India,BLR,MAA,0,3,2966,Rain,1
+Air India,MAA,BOM,11,1,942,Clear,0
+Vistara,BOM,HYD,6,0,2370,Rain,1
+Air India,DEL,HYD,7,2,1980,Rain,1
+Air India,BLR,MAA,8,6,1650,Clear,0
+Air India,DEL,HYD,1,2,1477,Clear,0
+Vistara,DEL,BLR,16,1,918,Clear,0
+Air India,DEL,BOM,19,1,1469,Fog,1
+SpiceJet,BOM,HYD,12,6,551,Fog,1
+Vistara,HYD,HYD,4,0,601,Fog,1
+SpiceJet,BLR,DEL,9,3,1866,Clear,0
+Vistara,HYD,DEL,11,4,2510,Fog,1
+Air India,HYD,DEL,16,2,911,Clear,0
+SpiceJet,HYD,BOM,20,1,1371,Clear,0
+Vistara,DEL,BLR,5,4,2792,Clear,0
+Indigo,MAA,BLR,2,4,2243,Fog,1
+Air India,DEL,BLR,14,4,373,Fog,0
+Vistara,DEL,BOM,6,3,2027,Clear,0
+Indigo,HYD,BOM,5,1,841,Fog,0
+Vistara,DEL,DEL,3,2,456,Rain,0
+Indigo,HYD,HYD,18,1,1589,Fog,1
+Air India,MAA,MAA,4,0,555,Clear,0
+SpiceJet,BLR,MAA,2,2,1351,Clear,0
+Indigo,HYD,HYD,8,1,1236,Clear,0
+Vistara,MAA,DEL,5,2,2465,Rain,1
+Air India,BLR,HYD,12,0,2717,Clear,0
+Indigo,BOM,HYD,21,5,2556,Clear,1
+Vistara,HYD,MAA,19,2,2934,Fog,1
+Vistara,HYD,DEL,3,5,2191,Rain,1
+Vistara,BOM,BOM,1,4,1881,Fog,1
+Indigo,BOM,MAA,3,6,615,Clear,0
+Indigo,HYD,BOM,7,3,2791,Clear,0
+Indigo,BOM,DEL,12,0,2075,Rain,1
+SpiceJet,DEL,HYD,9,2,2270,Clear,0
+Indigo,BLR,BLR,17,0,1521,Rain,1
+Indigo,BLR,BLR,8,4,2022,Fog,1
+Indigo,BLR,DEL,0,5,2975,Rain,1
+SpiceJet,DEL,BLR,12,3,2792,Fog,1
+Indigo,BOM,BOM,17,0,869,Clear,0
+Vistara,MAA,BLR,14,5,2929,Fog,1
+Indigo,BOM,DEL,1,4,2952,Fog,1
+Vistara,HYD,DEL,10,4,1207,Fog,0
+Vistara,BLR,BOM,13,4,948,Rain,0
+Vistara,BOM,BLR,21,6,1940,Fog,1
+SpiceJet,MAA,BLR,14,5,2652,Rain,1
+SpiceJet,HYD,HYD,13,2,638,Rain,0
+SpiceJet,DEL,MAA,15,1,828,Rain,0
+Indigo,DEL,DEL,22,0,2401,Clear,1
+Vistara,MAA,HYD,14,6,1435,Clear,0
+SpiceJet,HYD,DEL,18,1,2251,Clear,1
+SpiceJet,BLR,HYD,8,4,718,Rain,0
+Indigo,BOM,MAA,4,1,2652,Clear,0
+SpiceJet,HYD,HYD,4,5,1979,Fog,1
+Indigo,DEL,DEL,10,4,384,Rain,0
+Air India,MAA,BLR,19,6,2599,Clear,1
+SpiceJet,MAA,DEL,23,4,2051,Rain,1
+Air India,BOM,BOM,3,3,425,Clear,0
+Indigo,MAA,BOM,19,3,2957,Fog,1
+Vistara,MAA,BOM,17,6,2327,Rain,1
+SpiceJet,HYD,BOM,2,5,1728,Clear,0
+Indigo,BLR,MAA,3,5,2651,Clear,0
+Vistara,BOM,BLR,13,1,1589,Fog,1
+Vistara,HYD,BLR,6,6,943,Fog,1
+Air India,BLR,DEL,7,0,2858,Clear,0
+Indigo,HYD,HYD,23,6,2554,Clear,1
+Vistara,HYD,DEL,15,1,873,Rain,0
+SpiceJet,MAA,DEL,19,5,2858,Rain,1
+SpiceJet,BLR,DEL,14,0,2321,Clear,0
+Air India,BOM,DEL,6,6,1967,Fog,1
+Vistara,BOM,BLR,16,1,2548,Rain,1
+Indigo,BLR,HYD,21,2,1607,Clear,1
+SpiceJet,MAA,DEL,21,2,436,Fog,1
+Vistara,DEL,BLR,21,0,429,Fog,1
+Vistara,HYD,DEL,11,3,1518,Clear,0
+Air India,MAA,BOM,17,0,1317,Clear,0
+SpiceJet,BLR,DEL,23,1,731,Rain,1
+SpiceJet,HYD,DEL,13,4,2887,Clear,0
+Indigo,BOM,MAA,14,2,2682,Rain,1
+SpiceJet,DEL,BOM,14,4,2873,Fog,1
+Indigo,BOM,HYD,4,2,2905,Rain,1
+SpiceJet,BLR,DEL,15,1,1208,Clear,0
+Air India,HYD,HYD,4,2,2313,Rain,1
+SpiceJet,BLR,BOM,1,0,2857,Fog,1
+Indigo,HYD,DEL,19,4,508,Fog,1
+Indigo,MAA,MAA,8,5,2284,Clear,0
+Air India,DEL,BLR,21,4,357,Rain,1
+SpiceJet,MAA,MAA,8,1,2307,Clear,0
+SpiceJet,MAA,MAA,3,5,1668,Clear,0
+Air India,BLR,BLR,14,4,1337,Fog,0
+SpiceJet,DEL,BLR,10,6,1682,Rain,1
+SpiceJet,HYD,BLR,0,1,676,Clear,0
+Indigo,HYD,DEL,17,6,2590,Fog,1
+SpiceJet,BOM,HYD,0,3,1292,Clear,0
+SpiceJet,HYD,HYD,7,0,714,Rain,1
+Air India,BLR,BLR,15,2,693,Clear,0
+Air India,MAA,MAA,21,6,1028,Rain,1
+Vistara,MAA,BOM,17,2,657,Fog,0
+Indigo,MAA,BLR,21,2,1899,Fog,1
+SpiceJet,DEL,MAA,8,3,1481,Clear,0
+SpiceJet,HYD,MAA,11,0,2365,Fog,1
+Vistara,BLR,DEL,18,4,2908,Clear,1
+SpiceJet,DEL,DEL,17,6,1891,Clear,0
+Indigo,BOM,HYD,4,4,454,Rain,0
+Vistara,BLR,HYD,1,0,1890,Clear,0
+Indigo,BLR,BOM,6,5,1854,Rain,1
+Vistara,BLR,BOM,9,0,786,Clear,0
+Vistara,MAA,BOM,14,2,2498,Rain,1
+Air India,BLR,BOM,6,4,1682,Fog,1
+Indigo,HYD,MAA,4,0,2715,Clear,0
+SpiceJet,BLR,MAA,14,4,1370,Rain,0
+SpiceJet,MAA,HYD,19,0,2554,Clear,1
+Indigo,BLR,DEL,19,1,2797,Rain,1
+SpiceJet,BOM,DEL,14,6,1806,Rain,1
+SpiceJet,BOM,BLR,9,2,2175,Clear,0
+Indigo,MAA,MAA,23,0,1223,Clear,0
+Vistara,HYD,BOM,13,3,2917,Fog,1
+Indigo,HYD,BOM,9,0,2490,Fog,1
+Vistara,DEL,BLR,16,1,1370,Fog,0
+SpiceJet,MAA,DEL,20,3,490,Clear,0
+SpiceJet,BLR,BOM,13,3,439,Fog,0
+SpiceJet,MAA,DEL,1,0,914,Rain,1
+Air India,DEL,BLR,15,1,1814,Clear,0
+Vistara,MAA,DEL,12,3,923,Rain,0
+Air India,MAA,DEL,8,6,1639,Rain,1
+Air India,DEL,DEL,6,2,1645,Rain,1
+Indigo,HYD,BOM,15,5,386,Clear,0
+Air India,BLR,HYD,9,2,2217,Clear,0
+Indigo,DEL,MAA,23,4,581,Fog,1
+Indigo,BOM,DEL,21,4,1397,Fog,1
+Air India,HYD,DEL,8,1,752,Fog,0
+Vistara,BOM,DEL,21,3,346,Fog,1
+Vistara,HYD,HYD,22,2,1911,Rain,1
+Vistara,BLR,BLR,6,2,2378,Clear,0
+Vistara,BLR,BOM,15,5,2881,Fog,1
+Vistara,MAA,HYD,8,1,2364,Rain,1
+Air India,BOM,DEL,23,6,1983,Clear,1
+Air India,HYD,HYD,16,3,1558,Clear,0
+SpiceJet,BLR,HYD,19,1,691,Clear,0
+Vistara,DEL,HYD,6,0,653,Rain,1
+Air India,BLR,BLR,10,2,604,Fog,0
+SpiceJet,DEL,MAA,7,1,1922,Clear,0
+Vistara,HYD,BOM,6,1,1873,Rain,1
+Indigo,BLR,BLR,18,5,1863,Clear,1
+SpiceJet,BLR,BLR,19,6,1912,Rain,1
+Air India,HYD,MAA,11,0,2248,Fog,1
+Indigo,BLR,BLR,6,4,2856,Fog,1
+Indigo,DEL,HYD,7,2,1011,Clear,0
+Indigo,BLR,HYD,6,5,1718,Fog,1
+SpiceJet,BOM,DEL,5,6,1085,Fog,1
+Air India,MAA,BLR,8,6,1156,Rain,1
+Indigo,DEL,DEL,12,1,476,Rain,0
+Vistara,BOM,BOM,6,2,1729,Clear,0
+Indigo,HYD,HYD,7,4,2648,Rain,1
+Indigo,DEL,BOM,21,6,2792,Fog,1
+SpiceJet,MAA,MAA,16,1,2368,Rain,1
+SpiceJet,MAA,HYD,16,6,1010,Fog,1
+Air India,HYD,BOM,15,0,2167,Clear,0
+Vistara,HYD,MAA,21,6,451,Fog,1
+SpiceJet,DEL,BOM,1,2,1766,Rain,1
+Indigo,BLR,MAA,7,6,395,Rain,1
+Air India,HYD,MAA,16,6,1398,Rain,1
+Indigo,BLR,HYD,12,5,939,Rain,1
+Indigo,BOM,DEL,17,0,1456,Clear,0
+SpiceJet,MAA,MAA,23,4,2747,Fog,1
+Air India,BLR,MAA,21,4,2593,Rain,1
+Vistara,MAA,HYD,9,2,411,Fog,0
+Vistara,BLR,DEL,1,4,1493,Clear,0
+SpiceJet,BOM,BLR,1,3,1922,Fog,1
+SpiceJet,HYD,BLR,13,5,1933,Rain,1
+Air India,BOM,DEL,15,2,1461,Fog,0
+Vistara,HYD,BOM,6,6,1917,Rain,1
+Vistara,HYD,HYD,20,3,1559,Rain,1
+Vistara,MAA,DEL,20,4,1971,Clear,1
+Indigo,BOM,BLR,23,6,1894,Clear,1
+Vistara,BLR,MAA,11,2,2463,Fog,1
+Indigo,BOM,BLR,22,3,1795,Fog,1
+Air India,MAA,MAA,13,4,1524,Rain,1
+Indigo,HYD,HYD,3,1,591,Rain,0
+Air India,MAA,MAA,3,1,2689,Rain,1
+Vistara,DEL,DEL,17,0,1314,Rain,1
+Vistara,DEL,MAA,2,1,1933,Clear,0
+Air India,BLR,BOM,0,3,1539,Rain,1
+SpiceJet,MAA,DEL,16,5,1959,Clear,0
+Air India,BLR,HYD,6,1,884,Fog,0
+SpiceJet,BLR,DEL,15,2,2213,Fog,1
+Indigo,DEL,BOM,4,2,2326,Clear,0
+Indigo,BLR,HYD,18,2,1792,Rain,1
+Indigo,DEL,BLR,6,1,326,Fog,0
+Vistara,HYD,BOM,13,6,2000,Clear,0
+Indigo,MAA,HYD,1,1,754,Fog,0
+SpiceJet,BLR,MAA,2,0,1217,Rain,1
+Indigo,DEL,DEL,16,5,2927,Clear,0
+Air India,BOM,HYD,15,6,313,Fog,1
+Air India,BLR,DEL,7,5,2445,Rain,1
+Vistara,HYD,MAA,17,6,578,Clear,0
+Air India,HYD,HYD,14,6,2263,Clear,0
+SpiceJet,BOM,BLR,6,4,789,Clear,0
+Indigo,DEL,BOM,8,0,1284,Clear,0
+Vistara,BLR,HYD,5,3,1260,Fog,0
+Indigo,DEL,MAA,17,2,2082,Clear,0
+Indigo,HYD,HYD,17,1,2971,Clear,0
+SpiceJet,DEL,DEL,23,4,2554,Clear,1
+Air India,HYD,HYD,13,4,2187,Clear,0
+Air India,DEL,BLR,13,6,2169,Clear,0
+Indigo,BOM,HYD,13,1,1896,Rain,1
+Vistara,MAA,BOM,3,0,2944,Fog,1
+Air India,BOM,HYD,3,4,1562,Rain,1
+Vistara,BOM,DEL,14,5,549,Fog,1
+Air India,MAA,HYD,14,0,1906,Clear,0
+Vistara,MAA,BLR,17,1,1039,Fog,0
+SpiceJet,BLR,MAA,13,6,605,Clear,0
+Vistara,BLR,HYD,0,0,2106,Clear,0
+SpiceJet,BOM,HYD,9,6,2236,Rain,1
+SpiceJet,BOM,BOM,19,5,2125,Rain,1
+Vistara,HYD,BLR,9,2,482,Rain,0
+SpiceJet,HYD,MAA,9,6,2992,Fog,1
+Indigo,BLR,DEL,23,6,329,Fog,1
+SpiceJet,BLR,HYD,1,1,1711,Rain,1
+Air India,HYD,MAA,7,5,1066,Rain,1
+Vistara,HYD,DEL,0,1,914,Clear,0
+Indigo,DEL,BLR,0,5,1304,Fog,1
+Vistara,DEL,BLR,3,5,2421,Clear,0
+Air India,HYD,MAA,6,4,323,Fog,0
+Air India,DEL,DEL,8,4,2775,Rain,1
+Air India,MAA,BLR,15,4,1355,Fog,0
+SpiceJet,BLR,MAA,4,2,2686,Fog,1
+SpiceJet,BLR,BLR,1,2,2270,Clear,0
+Vistara,HYD,BLR,22,5,2304,Rain,1
+Vistara,BOM,BLR,10,3,1838,Rain,1
+Indigo,HYD,BOM,17,1,2859,Rain,1
+Indigo,DEL,DEL,18,4,971,Clear,0
+Vistara,BOM,MAA,12,1,870,Clear,0
+SpiceJet,DEL,MAA,23,6,1063,Clear,0
+Air India,MAA,DEL,10,5,1542,Fog,1
+Vistara,DEL,DEL,19,0,1012,Fog,1
+Indigo,MAA,DEL,18,5,2936,Clear,1
+SpiceJet,MAA,DEL,16,2,1066,Clear,0
+Vistara,DEL,HYD,4,3,2082,Rain,1
+Vistara,DEL,MAA,12,0,1593,Fog,1
+SpiceJet,MAA,HYD,19,1,1974,Fog,1
+Vistara,BOM,BLR,0,2,2425,Rain,1
+SpiceJet,MAA,BLR,9,4,2357,Rain,1
+Air India,BLR,MAA,7,0,1791,Rain,1
+SpiceJet,MAA,BLR,23,2,1659,Clear,1
+SpiceJet,BOM,DEL,7,1,935,Clear,0
+SpiceJet,BLR,HYD,18,5,1509,Clear,1
+Vistara,HYD,DEL,5,1,2939,Clear,0
+Vistara,HYD,BLR,11,0,2912,Clear,0
+SpiceJet,BOM,HYD,6,0,1991,Fog,1
+Vistara,MAA,DEL,15,5,1597,Fog,1
+Indigo,DEL,MAA,8,0,2757,Fog,1
+Indigo,BOM,DEL,20,3,657,Rain,1
+Vistara,BLR,BLR,21,4,1970,Fog,1
+Vistara,BLR,HYD,9,2,2445,Rain,1
+SpiceJet,HYD,MAA,9,5,1306,Fog,1
+Air India,BLR,HYD,9,1,540,Clear,0
+Vistara,BOM,MAA,19,1,2904,Fog,1
+Indigo,BLR,HYD,15,4,2126,Clear,0
+SpiceJet,BOM,BLR,0,0,1564,Clear,0
+Vistara,DEL,MAA,16,0,455,Fog,1
+Indigo,HYD,BOM,20,1,651,Fog,1
+Indigo,BLR,HYD,13,4,343,Clear,0
+Air India,BOM,HYD,18,1,2939,Rain,1
+SpiceJet,MAA,DEL,20,0,437,Rain,1
+SpiceJet,HYD,MAA,20,5,2267,Fog,1
+Air India,DEL,BOM,16,2,2783,Clear,0
+Air India,BOM,BLR,13,0,1053,Rain,1
+SpiceJet,DEL,DEL,7,5,442,Fog,1
+SpiceJet,DEL,BOM,20,2,2146,Fog,1
+Vistara,BLR,MAA,20,6,2609,Clear,1
+Vistara,BLR,BOM,8,3,2859,Rain,1
+Air India,BOM,HYD,7,4,361,Fog,0
+Vistara,MAA,HYD,12,5,1890,Rain,1
+Indigo,BOM,DEL,16,3,1746,Fog,1
+Vistara,MAA,MAA,18,0,1719,Fog,1
+Vistara,DEL,MAA,6,6,2319,Rain,1
+Indigo,HYD,BOM,16,4,2378,Rain,1
+Air India,BOM,DEL,0,5,1492,Clear,0
+Indigo,BOM,MAA,4,6,2613,Clear,0
+Vistara,MAA,HYD,5,0,2655,Clear,0
+Air India,DEL,BOM,1,4,2806,Clear,0
+Vistara,DEL,BLR,15,4,633,Rain,0
+Indigo,MAA,HYD,21,0,2862,Clear,1
+Indigo,DEL,DEL,4,0,2788,Rain,1
+Vistara,BLR,MAA,4,6,2738,Fog,1
+SpiceJet,HYD,HYD,11,6,2095,Rain,1
+SpiceJet,BOM,BLR,2,5,2907,Clear,0
+Indigo,HYD,BLR,15,4,553,Rain,0
+Indigo,BOM,DEL,5,5,1723,Rain,1
+SpiceJet,BLR,HYD,14,6,1327,Rain,1
+SpiceJet,DEL,BOM,14,4,2211,Rain,1
+Vistara,MAA,HYD,15,5,2466,Rain,1
+Vistara,BLR,BLR,19,0,1295,Clear,0
+SpiceJet,HYD,DEL,12,0,769,Rain,1
+Vistara,MAA,DEL,11,1,1793,Clear,0
+Vistara,DEL,BOM,9,6,2187,Fog,1
+Air India,BLR,DEL,13,5,1823,Rain,1
+Vistara,MAA,DEL,1,1,1393,Fog,0
+Indigo,BLR,DEL,2,1,993,Clear,0
+Vistara,BLR,DEL,8,3,1693,Rain,1
+Vistara,DEL,DEL,10,4,2344,Fog,1
+SpiceJet,BOM,BLR,10,2,480,Clear,0
+Indigo,MAA,HYD,21,3,1520,Fog,1
+Vistara,DEL,MAA,9,6,346,Rain,1
+Vistara,BLR,DEL,13,4,933,Rain,0
+Air India,DEL,MAA,8,2,1463,Rain,0
+Vistara,BOM,MAA,19,1,1988,Clear,1
+Vistara,MAA,BLR,20,2,1863,Fog,1
+Air India,BOM,DEL,9,0,1750,Clear,0
+SpiceJet,HYD,MAA,21,6,888,Fog,1
+Vistara,MAA,DEL,8,0,2177,Clear,0
+Air India,BOM,BOM,4,5,2657,Rain,1
+Indigo,BLR,BOM,7,4,2621,Fog,1
+SpiceJet,MAA,BOM,10,3,1862,Fog,1
+Indigo,MAA,MAA,0,6,1139,Fog,1
+Indigo,DEL,BOM,20,1,1713,Clear,1
+Air India,BLR,BLR,9,6,2806,Rain,1
+Vistara,HYD,BLR,0,4,1032,Fog,0
+Air India,BOM,MAA,21,1,2708,Clear,1
+Air India,DEL,DEL,6,0,1317,Fog,1
+Air India,BOM,HYD,13,6,1754,Rain,1
+Air India,HYD,DEL,4,3,1057,Fog,0
+SpiceJet,HYD,DEL,16,3,2302,Rain,1
+Vistara,MAA,DEL,21,0,920,Clear,0
+Indigo,HYD,DEL,20,2,2188,Clear,1
+Indigo,BOM,HYD,5,3,481,Rain,0
+Vistara,BLR,BOM,15,2,2595,Rain,1
+Indigo,BLR,DEL,10,1,2967,Clear,0
+Vistara,MAA,BLR,9,3,1620,Rain,1
+Indigo,BOM,MAA,14,5,2099,Rain,1
+Air India,BOM,MAA,6,0,2377,Fog,1
+Indigo,HYD,BLR,22,6,1625,Clear,1
+Vistara,BOM,DEL,1,2,1799,Clear,0
+Vistara,DEL,HYD,11,5,1247,Rain,1
+Vistara,HYD,BOM,18,1,1675,Rain,1
+Vistara,DEL,MAA,11,1,1284,Rain,0
+Vistara,MAA,BOM,15,3,2664,Clear,0
+SpiceJet,BLR,HYD,5,3,1720,Fog,1
+SpiceJet,MAA,MAA,2,5,2515,Clear,0
+Indigo,BLR,BOM,1,4,425,Fog,0
+Vistara,MAA,HYD,19,4,2920,Rain,1
+Indigo,BOM,BOM,4,3,419,Clear,0
+Vistara,DEL,DEL,10,4,1751,Fog,1
+Vistara,BLR,HYD,2,0,1308,Clear,0
+SpiceJet,HYD,BOM,2,5,1513,Fog,1
+SpiceJet,DEL,DEL,21,0,1751,Fog,1
+Air India,HYD,DEL,4,4,2907,Clear,0
+SpiceJet,DEL,HYD,21,3,996,Rain,1
+Air India,DEL,BLR,22,0,2570,Clear,1
+Air India,MAA,MAA,10,1,1815,Rain,1
+Air India,BLR,HYD,2,6,1334,Fog,1
+Air India,BLR,DEL,12,3,1835,Fog,1
+Air India,DEL,DEL,20,5,1113,Clear,0
+Indigo,BOM,HYD,7,2,609,Clear,0
+SpiceJet,BOM,BLR,19,2,1311,Rain,1
+Air India,HYD,MAA,9,3,1357,Rain,0
+Vistara,HYD,BOM,1,4,1318,Clear,0
+SpiceJet,MAA,HYD,3,0,2828,Rain,1
+SpiceJet,DEL,MAA,17,0,2921,Rain,1
+Air India,HYD,MAA,18,3,1124,Clear,0
+Indigo,HYD,DEL,3,1,2344,Clear,0
+Air India,DEL,BOM,19,5,1416,Fog,1
+Indigo,MAA,HYD,8,4,927,Fog,0
+Vistara,HYD,DEL,15,1,1456,Clear,0
+SpiceJet,MAA,DEL,5,3,1288,Fog,0
+Vistara,BLR,BLR,3,3,2766,Rain,1
+Indigo,MAA,MAA,8,1,1791,Clear,0
+Indigo,BOM,HYD,12,2,2128,Fog,1
+Vistara,BOM,HYD,8,3,2377,Clear,0
+Indigo,MAA,HYD,5,5,2292,Fog,1
+Vistara,BOM,DEL,20,6,2645,Clear,1
+SpiceJet,BLR,BLR,18,4,1384,Rain,1
+Vistara,DEL,BOM,13,1,2805,Fog,1
+SpiceJet,BOM,DEL,20,2,2651,Clear,1
+Vistara,BOM,BOM,14,1,639,Rain,0
+Indigo,MAA,BLR,2,2,2795,Fog,1
+Vistara,BLR,MAA,4,2,2159,Fog,1
+Indigo,DEL,HYD,20,5,1625,Clear,1
+Vistara,MAA,BOM,17,4,2887,Rain,1
+Vistara,MAA,DEL,13,3,2832,Clear,0
+Air India,BLR,BOM,15,2,376,Fog,0
+Indigo,DEL,MAA,13,3,1956,Clear,0
+Air India,BLR,HYD,8,4,2862,Clear,0
+Indigo,DEL,BOM,14,3,1872,Rain,1
+Air India,BLR,MAA,6,5,391,Rain,1
+SpiceJet,MAA,DEL,13,5,2174,Fog,1
+Vistara,MAA,BLR,5,0,765,Rain,1
+Indigo,HYD,DEL,20,5,2813,Clear,1
+Indigo,BOM,HYD,14,2,1652,Fog,1
+Vistara,BLR,DEL,19,4,1608,Rain,1
+Indigo,HYD,DEL,7,5,1246,Clear,0
+Indigo,BOM,DEL,1,1,853,Clear,0
+Air India,BLR,DEL,7,4,2340,Fog,1
+Indigo,DEL,HYD,0,2,2456,Fog,1
+SpiceJet,BOM,MAA,16,4,391,Rain,0
+SpiceJet,MAA,BOM,18,5,1302,Rain,1
+Vistara,HYD,BLR,4,1,667,Rain,0
+Indigo,BOM,BOM,21,0,1119,Rain,1
+Vistara,BOM,BOM,19,2,722,Fog,1
+SpiceJet,MAA,BLR,15,6,871,Clear,0
+Indigo,BLR,HYD,6,2,1563,Clear,0
+Indigo,DEL,BLR,6,4,734,Rain,0
+Vistara,MAA,HYD,17,6,2559,Fog,1
+SpiceJet,DEL,BOM,17,6,1723,Rain,1
+Indigo,BLR,HYD,1,3,1933,Rain,1
+Vistara,BOM,MAA,14,6,2873,Fog,1
+SpiceJet,DEL,BLR,13,3,2053,Clear,0
+Vistara,HYD,MAA,17,6,767,Clear,0
+Air India,HYD,BOM,8,1,1493,Rain,0
+Indigo,MAA,BLR,13,0,2142,Fog,1
+Air India,BLR,BOM,4,0,1091,Clear,0
+SpiceJet,MAA,MAA,10,6,2557,Clear,0
+Air India,MAA,BOM,7,4,2603,Fog,1
+Air India,MAA,BLR,4,4,2006,Fog,1
+SpiceJet,HYD,BLR,10,3,372,Clear,0
+Vistara,HYD,BOM,4,5,446,Rain,1
+Air India,MAA,BLR,16,0,616,Rain,1
+Vistara,HYD,BLR,21,5,905,Clear,0
+Air India,BLR,BOM,3,0,874,Rain,1
+Vistara,MAA,MAA,14,5,1477,Rain,1
+SpiceJet,HYD,BLR,18,5,2894,Fog,1
+Air India,DEL,BLR,21,0,611,Fog,1
+SpiceJet,MAA,BLR,1,1,1064,Fog,0
+Air India,MAA,BLR,23,1,2481,Rain,1
+SpiceJet,BLR,BOM,16,4,735,Fog,0
+SpiceJet,BOM,MAA,11,5,657,Fog,1
+Air India,BOM,MAA,23,5,2599,Clear,1
+Air India,BLR,HYD,16,5,434,Fog,1
+Air India,BLR,BLR,9,5,822,Clear,0
+Indigo,BLR,BLR,17,5,1103,Rain,1
+Vistara,BOM,HYD,18,3,2666,Fog,1
+Indigo,BLR,MAA,17,2,379,Clear,0
+Indigo,HYD,DEL,12,5,1776,Clear,0
+SpiceJet,MAA,DEL,13,3,2761,Clear,0
+Air India,MAA,MAA,23,1,2340,Rain,1
+Vistara,DEL,BLR,15,5,667,Fog,1
+SpiceJet,DEL,DEL,17,1,1306,Rain,0
+Indigo,MAA,BOM,17,4,1292,Clear,0
+Air India,HYD,BOM,15,2,895,Rain,0
+SpiceJet,BOM,HYD,16,0,2196,Rain,1
+Air India,BOM,MAA,6,2,1344,Clear,0
+SpiceJet,HYD,MAA,11,5,2896,Fog,1
+Air India,BOM,DEL,1,5,2593,Fog,1
+Indigo,BLR,BLR,9,2,2630,Rain,1
+Vistara,MAA,MAA,4,2,2961,Fog,1
+Indigo,MAA,DEL,20,4,2579,Clear,1
+Vistara,HYD,DEL,2,6,2663,Fog,1
+Air India,BOM,MAA,18,1,2123,Rain,1
+SpiceJet,DEL,DEL,12,0,2311,Clear,0
+Indigo,DEL,HYD,11,6,2299,Clear,0
+Vistara,BOM,HYD,2,2,710,Clear,0
+Indigo,DEL,MAA,5,0,2592,Rain,1
+Vistara,HYD,BLR,13,2,686,Rain,0
+Indigo,HYD,HYD,3,1,2048,Fog,1
+Vistara,BOM,HYD,12,0,2705,Rain,1
+Vistara,DEL,MAA,18,6,1321,Clear,0
+Air India,HYD,BOM,17,3,2961,Rain,1
+Vistara,HYD,DEL,2,1,2369,Rain,1
+Air India,BLR,HYD,19,6,318,Fog,1
+Vistara,BLR,BOM,5,0,575,Clear,0
+SpiceJet,HYD,BLR,15,2,958,Fog,0
+SpiceJet,BOM,BOM,19,6,851,Fog,1
+SpiceJet,MAA,MAA,23,2,978,Fog,1
+Vistara,MAA,BLR,2,1,902,Clear,0
+Air India,HYD,BLR,11,1,664,Fog,0
+Air India,HYD,BOM,18,6,2273,Clear,1
+Vistara,HYD,MAA,18,2,1094,Fog,1
+SpiceJet,BOM,HYD,23,0,1658,Fog,1
+SpiceJet,BLR,BOM,3,6,2999,Clear,0
+Air India,HYD,HYD,0,3,2074,Rain,1
+SpiceJet,HYD,BOM,1,4,889,Fog,0
+Indigo,DEL,HYD,12,1,498,Rain,0
+Air India,BOM,BOM,12,2,2364,Fog,1
+SpiceJet,HYD,BLR,1,0,517,Rain,1
+Air India,DEL,DEL,18,1,1040,Rain,1
+Indigo,MAA,BLR,21,0,949,Rain,1
+Air India,HYD,HYD,23,1,2494,Rain,1
+Air India,HYD,MAA,15,2,969,Rain,0
+Air India,DEL,BLR,11,0,1737,Clear,0
+Air India,BOM,DEL,0,2,964,Rain,0
+Indigo,HYD,HYD,8,0,1155,Clear,0
+Vistara,MAA,BLR,16,1,2677,Fog,1
+Air India,HYD,BOM,9,4,1194,Clear,0
+Air India,MAA,MAA,17,4,2193,Rain,1
+SpiceJet,BLR,HYD,18,6,1486,Clear,0
+Air India,BLR,BLR,6,3,2142,Rain,1
+SpiceJet,MAA,HYD,18,3,2448,Clear,1
+Vistara,BOM,BOM,23,6,626,Fog,1
+Indigo,HYD,DEL,14,6,2674,Rain,1
+Indigo,HYD,BLR,8,5,2357,Rain,1
+Vistara,BLR,HYD,9,2,2700,Clear,0
+Indigo,MAA,HYD,22,0,482,Clear,0
+Vistara,HYD,HYD,19,3,754,Clear,0
+Vistara,HYD,DEL,19,1,1969,Clear,1
+Vistara,BOM,HYD,3,6,305,Clear,0
+Indigo,DEL,MAA,5,4,1656,Rain,1
+SpiceJet,BLR,MAA,3,0,510,Fog,1
+Vistara,BLR,HYD,4,5,350,Clear,0
+Air India,DEL,MAA,8,4,1768,Rain,1
+Indigo,HYD,BLR,11,6,1309,Fog,1
+Vistara,BOM,MAA,22,0,676,Fog,1
+Vistara,BOM,HYD,7,6,2987,Clear,0
+Air India,BLR,BOM,20,3,1374,Rain,1
+SpiceJet,BOM,BLR,4,3,453,Rain,0
+SpiceJet,DEL,DEL,10,2,881,Rain,0
+SpiceJet,HYD,HYD,22,5,1087,Rain,1
+Vistara,DEL,DEL,10,0,1090,Rain,1
+Vistara,MAA,BOM,12,5,2481,Fog,1
+Vistara,BLR,DEL,13,1,2567,Fog,1
+Indigo,BOM,HYD,7,5,462,Fog,1
+Air India,MAA,HYD,17,6,1270,Rain,1
+Vistara,BOM,BOM,18,6,947,Fog,1
+Air India,HYD,HYD,11,3,2916,Fog,1
+Air India,HYD,BOM,11,2,1825,Clear,0
+SpiceJet,HYD,BOM,17,6,1245,Fog,1
+Indigo,BOM,HYD,9,3,988,Clear,0
+Vistara,MAA,MAA,6,4,2462,Rain,1
+SpiceJet,HYD,BOM,17,3,1822,Rain,1
+SpiceJet,MAA,HYD,11,0,1795,Rain,1
+Vistara,BOM,MAA,13,2,2347,Rain,1
+Air India,MAA,BOM,14,6,1472,Fog,1
+SpiceJet,BOM,MAA,15,0,422,Clear,0
+Air India,BOM,BLR,1,1,1103,Rain,0
+Indigo,BLR,BLR,17,1,1392,Rain,0
+Air India,BOM,MAA,11,3,362,Clear,0
+Indigo,BOM,BOM,15,2,1032,Clear,0
+Air India,DEL,HYD,12,5,2937,Clear,0
+SpiceJet,HYD,DEL,19,2,1957,Clear,1
+SpiceJet,BLR,HYD,16,2,1247,Clear,0
+Indigo,BLR,DEL,17,2,2564,Fog,1
+Vistara,BLR,DEL,2,3,778,Clear,0
+Indigo,DEL,BOM,22,0,1437,Fog,1
+Indigo,BOM,MAA,9,3,2296,Clear,0
+Air India,HYD,HYD,0,5,1703,Clear,0
+Air India,MAA,MAA,5,0,1276,Rain,1
+Indigo,BOM,BLR,2,5,536,Rain,1
+SpiceJet,DEL,BOM,18,4,2823,Rain,1
+Air India,BOM,BOM,3,4,2254,Rain,1
+Vistara,BOM,BLR,19,6,897,Rain,1
+Air India,DEL,HYD,22,6,2002,Rain,1
+Air India,BLR,BLR,2,0,2476,Clear,0
+Vistara,BLR,HYD,7,3,2857,Clear,0
+Indigo,HYD,DEL,7,5,464,Rain,1
+Vistara,HYD,BOM,6,5,2624,Rain,1
+Indigo,BLR,HYD,1,6,2604,Rain,1
+Indigo,MAA,MAA,20,6,869,Clear,0
+Indigo,BOM,MAA,5,1,440,Rain,0
+Vistara,MAA,BOM,15,5,985,Rain,1
+Indigo,BOM,BLR,9,3,986,Clear,0
+SpiceJet,BLR,BLR,3,1,2338,Clear,0
+Vistara,HYD,HYD,12,3,1374,Fog,0
+SpiceJet,HYD,BLR,9,2,1826,Rain,1
+Indigo,MAA,BOM,20,5,1582,Clear,1
+Air India,HYD,HYD,13,2,2525,Fog,1
+Indigo,BLR,DEL,8,4,1221,Clear,0
+SpiceJet,MAA,BLR,10,4,2890,Fog,1
+SpiceJet,BOM,BLR,22,0,1641,Fog,1
+Vistara,HYD,HYD,17,5,1989,Rain,1
+Air India,DEL,MAA,10,6,663,Rain,1
+Vistara,HYD,BLR,16,1,1378,Fog,0
+SpiceJet,BOM,BOM,1,2,1367,Rain,0
+Indigo,MAA,BLR,2,3,2940,Clear,0
+Air India,BOM,DEL,10,5,2330,Clear,0
+Indigo,DEL,BLR,17,0,2889,Fog,1
+Indigo,BLR,MAA,2,3,2669,Fog,1
+Air India,HYD,BLR,14,2,2995,Clear,0
+Vistara,MAA,HYD,10,5,2361,Clear,0
+Indigo,BLR,BLR,10,6,1680,Fog,1
+SpiceJet,BOM,MAA,19,2,1806,Clear,1
+Indigo,MAA,HYD,10,5,917,Clear,0
+Air India,BLR,BOM,18,5,658,Fog,1
+Air India,MAA,HYD,0,2,1641,Rain,1
+Air India,DEL,DEL,4,2,2282,Clear,0
+Vistara,DEL,HYD,9,3,1914,Rain,1
+Indigo,HYD,BOM,9,0,493,Rain,1
+Vistara,HYD,BLR,13,2,662,Clear,0
+Vistara,DEL,HYD,1,4,1419,Rain,0
+Air India,MAA,HYD,3,0,1363,Fog,1
+Air India,DEL,HYD,1,4,2744,Clear,0
+Vistara,HYD,HYD,17,3,406,Clear,0
+Indigo,DEL,BOM,12,2,826,Rain,0
+SpiceJet,DEL,MAA,18,0,2252,Clear,1
+Vistara,MAA,MAA,4,6,1083,Clear,0
+Indigo,BLR,HYD,19,2,2872,Rain,1
+Air India,HYD,BOM,1,5,2082,Rain,1
+Air India,MAA,BOM,10,2,2049,Clear,0
+Indigo,DEL,HYD,17,6,1366,Clear,0
+SpiceJet,DEL,DEL,5,0,2973,Fog,1
+Air India,BLR,HYD,22,2,2165,Fog,1
+Air India,HYD,DEL,9,2,2697,Clear,0
+Air India,HYD,HYD,21,1,1764,Clear,1
+Indigo,BOM,DEL,22,1,1305,Fog,1
+Vistara,HYD,DEL,16,0,2889,Rain,1
+Air India,BLR,HYD,21,0,1934,Clear,1
+Vistara,BOM,DEL,10,5,393,Fog,1
+SpiceJet,BOM,BLR,18,5,2343,Fog,1
+Air India,DEL,MAA,16,2,388,Clear,0
+Air India,DEL,BOM,23,4,2253,Clear,1
+SpiceJet,HYD,DEL,3,0,2850,Fog,1
+Air India,BOM,DEL,23,6,2341,Clear,1
+Vistara,DEL,BOM,13,2,2561,Rain,1
+Indigo,BLR,DEL,19,4,1745,Clear,1
+Vistara,DEL,BOM,3,1,825,Fog,0
+Indigo,DEL,HYD,13,5,2539,Fog,1
+Indigo,BOM,BLR,3,6,2130,Clear,0
+Vistara,BOM,BLR,5,0,2989,Fog,1
+Vistara,MAA,MAA,8,2,854,Rain,0
+Vistara,BLR,DEL,20,1,2734,Clear,1
+Vistara,BOM,MAA,11,3,980,Clear,0
+SpiceJet,HYD,HYD,7,1,1797,Fog,1
+Air India,BLR,BLR,23,2,1931,Rain,1
+Indigo,BLR,HYD,3,5,502,Clear,0
+Vistara,BOM,HYD,4,4,746,Fog,0
+Vistara,BLR,DEL,5,6,1415,Clear,0
+Vistara,BOM,HYD,4,6,1077,Rain,1
+SpiceJet,DEL,BLR,18,3,2525,Fog,1
+Vistara,MAA,MAA,7,6,1986,Clear,0
+Vistara,DEL,BLR,8,3,1128,Fog,0
+Vistara,BOM,DEL,14,5,858,Fog,1
+Air India,BOM,BLR,3,3,2322,Rain,1
+SpiceJet,DEL,BOM,8,0,402,Rain,1
+Vistara,HYD,MAA,6,2,1596,Clear,0
+Indigo,HYD,BOM,7,6,1857,Fog,1
+Indigo,HYD,BOM,14,3,415,Fog,0
+Indigo,BOM,DEL,18,1,1158,Fog,1
+SpiceJet,BLR,HYD,14,4,2811,Clear,0
+SpiceJet,BOM,BOM,4,2,403,Rain,0
+Indigo,BLR,BLR,18,5,2606,Rain,1
+Vistara,DEL,HYD,6,6,1631,Fog,1
+SpiceJet,MAA,BLR,5,1,1228,Clear,0
+Indigo,BLR,BLR,18,0,2989,Fog,1
+Indigo,HYD,HYD,16,3,1106,Rain,0
+Vistara,BOM,HYD,9,1,859,Fog,0
+Air India,DEL,BLR,18,2,2374,Fog,1
+SpiceJet,HYD,DEL,10,6,2855,Fog,1
+Vistara,DEL,MAA,14,1,826,Rain,0
+Indigo,MAA,MAA,9,0,1252,Clear,0
+Indigo,BOM,DEL,10,4,597,Fog,0
+Vistara,BOM,HYD,22,3,1076,Rain,1
+SpiceJet,MAA,BLR,2,2,660,Fog,0
+Air India,BOM,MAA,2,6,803,Clear,0
+Air India,BLR,BLR,17,3,2276,Fog,1
+Indigo,DEL,DEL,10,3,2935,Clear,0
+SpiceJet,HYD,BLR,19,5,2377,Rain,1
+Air India,MAA,DEL,21,3,1762,Clear,1
+SpiceJet,BLR,HYD,17,1,2473,Clear,0
+SpiceJet,HYD,DEL,14,1,895,Rain,0
+Indigo,HYD,DEL,6,4,1889,Clear,0
+Air India,MAA,MAA,9,0,1689,Clear,0
+Vistara,BLR,BLR,20,6,2175,Rain,1
+Indigo,HYD,MAA,22,6,562,Clear,0
+Air India,HYD,BOM,19,2,2163,Clear,1
+Air India,BLR,DEL,9,1,301,Fog,0
+Air India,BOM,BOM,12,3,2233,Clear,0
+Air India,HYD,MAA,14,0,693,Clear,0
+Air India,DEL,BLR,22,2,605,Clear,0
+SpiceJet,BLR,MAA,17,6,1469,Rain,1
+Indigo,HYD,BLR,22,2,829,Clear,0
+SpiceJet,MAA,BLR,3,2,827,Rain,0
+Vistara,DEL,HYD,19,6,1264,Rain,1
+Air India,HYD,DEL,16,2,970,Clear,0
+Indigo,DEL,MAA,2,4,2699,Clear,0
+Air India,DEL,BLR,20,2,2556,Clear,1
+Indigo,BOM,MAA,20,0,1257,Clear,0
+SpiceJet,DEL,MAA,1,1,2552,Clear,0
+Indigo,BOM,BLR,3,0,2972,Clear,0
+Vistara,BLR,BOM,0,3,2013,Clear,0
+Vistara,BOM,DEL,14,5,1020,Rain,1
+Indigo,MAA,DEL,0,4,935,Fog,0
+Indigo,HYD,HYD,5,4,1338,Rain,0
+Indigo,BLR,HYD,6,3,2823,Clear,0
+Indigo,BLR,HYD,18,6,2645,Fog,1
+Vistara,MAA,DEL,11,0,856,Fog,1
+Air India,BOM,BOM,0,0,1417,Clear,0
+Indigo,HYD,DEL,6,3,2454,Clear,0
+Indigo,BOM,DEL,18,6,427,Rain,1
+Vistara,DEL,DEL,12,5,2293,Fog,1
+Vistara,BOM,DEL,11,2,2806,Fog,1
+SpiceJet,BLR,BOM,11,6,337,Clear,0
+Indigo,HYD,HYD,21,2,1932,Clear,1
+SpiceJet,BOM,MAA,12,1,497,Fog,0
+Vistara,HYD,HYD,13,0,2704,Fog,1
+Vistara,HYD,HYD,21,0,2354,Clear,1
+Air India,DEL,MAA,11,3,818,Clear,0
+Indigo,DEL,DEL,19,3,2541,Clear,1
+SpiceJet,BLR,BOM,11,2,2663,Rain,1
+Vistara,MAA,BOM,5,6,1324,Rain,1
+Vistara,HYD,HYD,9,0,1385,Clear,0
+SpiceJet,MAA,MAA,19,0,2690,Rain,1
+Air India,BLR,BLR,23,4,2948,Fog,1
+Vistara,HYD,DEL,8,1,1341,Fog,0
+Indigo,HYD,HYD,1,1,919,Clear,0
+Vistara,MAA,BOM,6,2,1694,Fog,1
+Indigo,BOM,MAA,8,5,1894,Fog,1
+SpiceJet,DEL,MAA,11,6,2022,Fog,1
+Indigo,BOM,HYD,4,0,534,Fog,1
+SpiceJet,MAA,BLR,0,4,746,Fog,0
+Indigo,DEL,BOM,21,6,909,Rain,1
+SpiceJet,BOM,HYD,14,0,307,Rain,1
+Indigo,DEL,BLR,7,3,761,Clear,0
+Air India,HYD,MAA,0,6,1299,Fog,1
+Indigo,BOM,DEL,17,2,1634,Rain,1
+Indigo,DEL,BOM,12,6,433,Rain,1
+Air India,DEL,BOM,0,5,2732,Rain,1
+Vistara,DEL,BLR,4,6,355,Fog,1
+Vistara,BOM,HYD,17,6,1292,Rain,1
+Indigo,BLR,MAA,15,6,1683,Clear,0
+Air India,BOM,BLR,9,1,2294,Clear,0
+Indigo,MAA,DEL,3,0,1411,Fog,1
+SpiceJet,BOM,DEL,0,5,2485,Clear,0
+SpiceJet,DEL,DEL,22,2,1823,Rain,1
+Indigo,HYD,BLR,7,1,2882,Fog,1
+Vistara,BOM,MAA,4,0,443,Clear,0
+Vistara,BOM,BOM,1,4,2403,Fog,1
+Indigo,DEL,HYD,23,2,919,Rain,1
+Indigo,HYD,BOM,16,0,2186,Clear,0
+SpiceJet,HYD,MAA,6,1,1329,Rain,0
+Vistara,MAA,BOM,16,1,2889,Clear,0
+Indigo,BOM,BLR,5,4,2794,Fog,1
+SpiceJet,HYD,DEL,21,2,2320,Clear,1
+Vistara,HYD,MAA,14,2,1708,Clear,0
+Air India,BLR,MAA,4,5,938,Clear,0
+SpiceJet,BLR,BOM,14,0,1956,Fog,1
+Vistara,HYD,BLR,17,5,2958,Clear,0
+Vistara,MAA,BOM,17,1,1136,Rain,0
+SpiceJet,HYD,BOM,20,1,1885,Fog,1
+Air India,DEL,MAA,20,6,1079,Fog,1
+SpiceJet,BOM,BOM,22,4,1136,Rain,1
+Vistara,MAA,DEL,5,4,2857,Fog,1
+Indigo,DEL,BOM,1,2,2911,Clear,0
+Indigo,MAA,DEL,16,5,564,Fog,1
+SpiceJet,DEL,MAA,20,1,1516,Rain,1
+Vistara,BOM,BLR,3,6,1697,Fog,1
+Indigo,BOM,DEL,11,0,2357,Rain,1
+Vistara,BLR,BLR,18,6,601,Fog,1
+SpiceJet,DEL,BLR,1,3,2277,Rain,1
+Indigo,BLR,DEL,1,0,1104,Fog,1
+Vistara,DEL,MAA,13,4,1375,Clear,0
+Indigo,BLR,HYD,14,0,2075,Rain,1
+SpiceJet,BOM,BLR,19,1,398,Rain,1
+Vistara,MAA,BLR,1,5,2940,Fog,1
+Indigo,BLR,MAA,3,6,1713,Fog,1
+SpiceJet,DEL,MAA,18,2,2277,Fog,1
+Indigo,DEL,BOM,8,5,656,Clear,0
+Indigo,BOM,MAA,6,3,1963,Fog,1
+Air India,DEL,BLR,12,2,310,Rain,0
+Air India,HYD,DEL,11,3,380,Fog,0
+SpiceJet,MAA,HYD,2,3,2353,Clear,0
+Air India,BLR,BOM,12,1,2720,Fog,1
+SpiceJet,MAA,DEL,14,1,2828,Fog,1
+Air India,BOM,HYD,13,4,521,Rain,0
+Indigo,BLR,HYD,23,4,2240,Fog,1
+SpiceJet,BLR,HYD,8,3,2246,Clear,0
+SpiceJet,HYD,DEL,12,5,814,Fog,1
+Indigo,BOM,BOM,22,4,520,Fog,1
+SpiceJet,DEL,BOM,21,1,2696,Rain,1
+SpiceJet,HYD,HYD,3,4,527,Fog,0
+Air India,HYD,DEL,20,3,2637,Rain,1
+SpiceJet,MAA,HYD,7,6,592,Rain,1
+Vistara,MAA,MAA,2,2,1255,Fog,0
+Indigo,MAA,BOM,1,5,1797,Rain,1
+Air India,HYD,BLR,18,5,1580,Rain,1
+Air India,DEL,HYD,22,0,2278,Fog,1
+Vistara,BLR,MAA,7,4,1829,Fog,1
+Indigo,MAA,BOM,16,5,687,Clear,0
+Indigo,DEL,DEL,12,6,2962,Clear,0
+Air India,BOM,BOM,6,6,2713,Rain,1
+SpiceJet,MAA,DEL,8,1,2637,Rain,1
+Air India,BLR,DEL,11,2,488,Fog,0
+Indigo,BOM,HYD,13,1,1217,Clear,0
+Vistara,BOM,HYD,13,4,1501,Clear,0
+Air India,BLR,BOM,14,3,1223,Fog,0
+Indigo,MAA,MAA,2,6,2722,Fog,1
+Air India,HYD,BOM,14,6,1921,Fog,1
+SpiceJet,BLR,BLR,18,0,1059,Fog,1
+Air India,BLR,DEL,23,0,1777,Clear,1
+Air India,BLR,DEL,19,6,2564,Fog,1
+Indigo,BOM,HYD,13,2,1365,Fog,0
+Indigo,DEL,MAA,7,5,493,Clear,0
+Indigo,HYD,HYD,4,5,1650,Fog,1
+Air India,MAA,BLR,18,6,1696,Clear,1
+SpiceJet,MAA,BOM,3,5,1788,Clear,0
+Vistara,DEL,BOM,13,0,462,Fog,1
+Vistara,BLR,MAA,15,3,575,Fog,0
+Indigo,HYD,HYD,19,5,663,Rain,1
+Indigo,MAA,HYD,23,1,1965,Rain,1
+Air India,MAA,BLR,5,6,2827,Clear,0
+Vistara,BLR,BOM,22,5,2302,Clear,1
+Indigo,DEL,HYD,5,3,759,Rain,0
+SpiceJet,HYD,MAA,2,6,2886,Clear,0
+SpiceJet,DEL,BOM,14,2,2432,Rain,1
+Indigo,DEL,BLR,2,2,2031,Fog,1
+Indigo,HYD,MAA,10,0,1639,Fog,1
+Vistara,HYD,DEL,2,3,2590,Fog,1
+Vistara,MAA,BLR,9,1,1665,Clear,0
+Air India,MAA,MAA,17,3,956,Fog,0
+Vistara,HYD,HYD,0,1,1406,Clear,0
+SpiceJet,BOM,DEL,15,1,1683,Fog,1
+SpiceJet,MAA,BLR,15,3,2435,Clear,0
+Indigo,BOM,HYD,9,6,1041,Clear,0
+Vistara,HYD,DEL,0,4,2295,Rain,1
+Air India,MAA,BOM,3,3,2818,Rain,1
+SpiceJet,DEL,HYD,2,6,1821,Rain,1
+SpiceJet,HYD,MAA,4,1,2763,Clear,0
+Air India,BLR,BLR,11,6,1923,Rain,1
+Air India,BOM,DEL,11,6,981,Rain,1
+SpiceJet,HYD,HYD,12,5,1412,Rain,1
+SpiceJet,HYD,BOM,23,2,2024,Clear,1
+Air India,MAA,BLR,11,2,1198,Clear,0
+SpiceJet,MAA,BLR,15,0,900,Rain,1
+Indigo,MAA,HYD,12,2,2167,Rain,1
+Indigo,BLR,BOM,4,4,1499,Clear,0
+Air India,MAA,DEL,23,1,782,Clear,0
+Vistara,HYD,HYD,3,3,2310,Rain,1
+Air India,MAA,DEL,20,3,1442,Rain,1
+Air India,DEL,BLR,14,4,468,Rain,0
+Vistara,MAA,DEL,11,2,2321,Clear,0
+Vistara,BLR,BOM,18,1,2494,Rain,1
+Vistara,DEL,MAA,20,2,738,Clear,0
+Indigo,HYD,BOM,18,6,459,Fog,1
+SpiceJet,HYD,DEL,20,0,1113,Rain,1
+Indigo,BOM,HYD,10,2,2749,Fog,1
+SpiceJet,DEL,BLR,20,0,885,Clear,0
+Indigo,BOM,MAA,5,3,1163,Fog,0
+SpiceJet,DEL,HYD,8,1,1341,Rain,0
+Indigo,DEL,HYD,0,5,439,Fog,1
+Vistara,BLR,BOM,11,6,1438,Fog,1
+Air India,BOM,DEL,13,0,627,Fog,1
+Indigo,BLR,BOM,5,2,524,Clear,0
+SpiceJet,DEL,DEL,0,6,857,Rain,1
+Vistara,HYD,BOM,21,2,2786,Clear,1
+Indigo,DEL,HYD,1,6,1873,Fog,1
+Indigo,BLR,BLR,23,3,2041,Fog,1
+Vistara,BOM,DEL,10,4,685,Clear,0
+Indigo,BOM,MAA,2,6,820,Clear,0
+Air India,BLR,MAA,9,5,1576,Fog,1
+Indigo,BOM,HYD,5,4,2967,Rain,1
+Air India,MAA,BOM,5,2,1421,Clear,0
+Air India,HYD,BOM,19,4,2898,Fog,1
+Vistara,HYD,HYD,20,6,2133,Fog,1
+Indigo,HYD,MAA,1,5,746,Rain,1
+Vistara,BOM,MAA,23,5,1542,Fog,1
+Indigo,BOM,BOM,9,1,406,Clear,0
+Indigo,DEL,DEL,22,4,1799,Fog,1
+SpiceJet,DEL,BLR,5,1,1777,Fog,1
+Indigo,HYD,DEL,22,2,1203,Fog,1
+Vistara,MAA,MAA,16,2,1931,Fog,1
+Air India,DEL,DEL,13,2,2891,Rain,1
+Indigo,DEL,BLR,4,3,1449,Clear,0
+SpiceJet,BOM,DEL,22,4,1470,Fog,1
+Vistara,MAA,DEL,16,0,2627,Clear,0
+Indigo,HYD,DEL,1,5,323,Rain,1
+Vistara,DEL,DEL,8,0,1251,Clear,0
+SpiceJet,MAA,HYD,11,2,2044,Rain,1
+SpiceJet,MAA,MAA,18,6,2339,Clear,1
+Vistara,HYD,BLR,21,6,419,Clear,0
+Indigo,MAA,MAA,6,4,1975,Fog,1
+Air India,MAA,HYD,8,6,1620,Clear,0
+SpiceJet,MAA,HYD,20,1,1154,Fog,1
+Indigo,DEL,HYD,15,0,1315,Fog,1
+Indigo,HYD,HYD,19,6,747,Clear,0
+Air India,MAA,DEL,10,2,2235,Fog,1
+SpiceJet,MAA,MAA,11,0,2043,Clear,0
+SpiceJet,DEL,BOM,14,0,1295,Fog,1
+Indigo,HYD,BLR,17,5,2242,Fog,1
+Indigo,BOM,HYD,18,0,1746,Rain,1
+Air India,DEL,MAA,15,2,1384,Rain,0
+Air India,HYD,HYD,14,5,2024,Clear,0
+SpiceJet,MAA,HYD,4,2,2431,Fog,1
+Vistara,HYD,HYD,10,3,2572,Rain,1
+SpiceJet,HYD,HYD,14,6,485,Rain,1
+Indigo,HYD,HYD,17,3,2722,Rain,1
+SpiceJet,BOM,BLR,12,6,371,Fog,1
+Vistara,HYD,MAA,3,3,373,Clear,0
+Air India,BOM,HYD,16,0,2220,Fog,1
+Vistara,MAA,HYD,3,4,1664,Fog,1
+Vistara,BOM,HYD,15,2,2500,Rain,1
+Vistara,MAA,HYD,22,3,2443,Fog,1
+Air India,MAA,DEL,14,4,2792,Fog,1
+Vistara,BOM,DEL,13,3,1781,Rain,1
+Vistara,DEL,BOM,11,6,2724,Rain,1
+Vistara,BLR,HYD,2,3,1064,Fog,0
+Indigo,HYD,BOM,9,4,1396,Rain,0
+Vistara,BLR,BLR,7,3,511,Clear,0
+Air India,HYD,BOM,5,0,1023,Clear,0
+Vistara,HYD,MAA,21,0,2678,Clear,1
+Vistara,MAA,DEL,13,5,2065,Clear,0
+Air India,HYD,DEL,16,0,1050,Clear,0
+Vistara,HYD,HYD,20,1,1817,Rain,1
+Air India,BOM,HYD,18,5,1768,Rain,1
+Vistara,BLR,BLR,15,3,693,Clear,0
+Air India,BOM,BLR,14,1,811,Clear,0
+Vistara,HYD,MAA,14,2,985,Clear,0
+Vistara,MAA,HYD,0,4,2968,Rain,1
+Indigo,BOM,HYD,23,2,2038,Rain,1
+Indigo,BOM,BLR,22,1,2020,Fog,1
+Vistara,DEL,BLR,22,0,2126,Fog,1
+Vistara,HYD,BLR,11,6,2951,Fog,1
+SpiceJet,MAA,DEL,9,3,1582,Fog,1
+Air India,BOM,BOM,13,5,2157,Rain,1
+SpiceJet,BOM,BOM,9,6,2696,Rain,1
+Indigo,MAA,HYD,9,6,2862,Rain,1
+Indigo,HYD,DEL,19,3,2746,Rain,1
+Indigo,DEL,BLR,10,0,2561,Clear,0
+Indigo,BOM,HYD,21,3,2909,Fog,1
+Vistara,DEL,DEL,15,4,1612,Rain,1
+Indigo,BLR,MAA,8,6,2164,Rain,1
+Vistara,HYD,DEL,14,4,2605,Fog,1
+Vistara,BLR,HYD,13,4,1711,Rain,1
+Indigo,BLR,BOM,18,2,2107,Clear,1
+Indigo,BLR,BLR,8,0,1868,Rain,1
+Air India,HYD,MAA,3,4,1363,Fog,0
+SpiceJet,HYD,DEL,20,1,1297,Clear,0
+Indigo,MAA,HYD,6,4,2557,Clear,0
+Air India,DEL,HYD,21,5,2619,Fog,1
+Air India,DEL,BLR,7,2,898,Fog,0
+SpiceJet,MAA,HYD,23,1,1383,Clear,0
+Vistara,MAA,HYD,7,6,2602,Rain,1
+Indigo,BLR,BLR,18,0,1021,Fog,1
+SpiceJet,MAA,MAA,14,0,2882,Clear,0
+Indigo,BOM,BOM,15,5,1454,Fog,1
+Air India,DEL,BOM,21,6,2008,Rain,1
+Air India,MAA,DEL,22,4,316,Rain,1
+Vistara,BOM,MAA,8,1,1291,Clear,0
+Air India,BOM,DEL,11,5,1177,Rain,1
+Air India,BOM,BOM,15,1,2532,Rain,1
+SpiceJet,BOM,BLR,3,4,1746,Rain,1
+Indigo,BLR,HYD,4,6,1765,Fog,1
+Indigo,BOM,BOM,7,4,1978,Clear,0
+SpiceJet,BLR,MAA,0,3,1843,Clear,0
+Vistara,BLR,BOM,5,3,379,Clear,0
+Indigo,BOM,MAA,14,4,2649,Rain,1
+Air India,DEL,MAA,3,2,1571,Fog,1
+Indigo,BOM,MAA,20,5,1864,Clear,1
+Air India,BOM,DEL,10,3,1595,Fog,1
+Vistara,BOM,BLR,4,4,2480,Clear,0
+SpiceJet,DEL,BOM,17,1,1328,Rain,0
+Indigo,HYD,BLR,23,5,1865,Clear,1
+SpiceJet,HYD,HYD,14,6,2976,Clear,0
+Indigo,BLR,BOM,17,3,2013,Rain,1
+Air India,BLR,BLR,19,6,1309,Rain,1
+SpiceJet,DEL,BLR,12,2,1072,Clear,0
+Indigo,MAA,HYD,4,5,2488,Fog,1
+Air India,HYD,MAA,0,5,782,Rain,1
+SpiceJet,BLR,BOM,21,0,2692,Clear,1
+SpiceJet,HYD,BOM,17,1,1885,Rain,1
+Indigo,DEL,HYD,13,2,1881,Fog,1
+Indigo,DEL,MAA,4,2,2821,Clear,0
+Indigo,MAA,BOM,5,6,1405,Clear,0
+Air India,MAA,BOM,23,2,1407,Fog,1
+Indigo,DEL,BOM,15,1,474,Fog,0
+SpiceJet,BLR,MAA,21,2,2151,Clear,1
+SpiceJet,HYD,HYD,20,0,1141,Fog,1
+Indigo,BOM,BOM,11,3,2172,Fog,1
+Indigo,MAA,BLR,19,1,2816,Clear,1
+Vistara,BOM,MAA,17,2,2186,Rain,1
+SpiceJet,BLR,DEL,1,4,2991,Fog,1
+Air India,MAA,HYD,22,3,1254,Rain,1
+Vistara,BOM,BLR,20,6,1895,Rain,1
+Indigo,BLR,BOM,22,5,2588,Rain,1
+Indigo,HYD,DEL,12,1,639,Fog,0
+SpiceJet,BLR,HYD,16,4,1043,Clear,0
+Indigo,MAA,MAA,16,5,1794,Clear,0
+Air India,DEL,DEL,15,4,2810,Clear,0
+SpiceJet,HYD,DEL,20,2,2148,Clear,1
+Indigo,BOM,BLR,17,1,314,Clear,0
+SpiceJet,MAA,HYD,7,6,2288,Clear,0
+Indigo,DEL,BLR,2,2,507,Rain,0
+Indigo,BLR,BLR,16,5,1383,Rain,1
+Indigo,DEL,BOM,17,6,2712,Rain,1
+Air India,MAA,MAA,22,0,2955,Fog,1
+Air India,MAA,DEL,5,4,2507,Fog,1
+SpiceJet,DEL,HYD,7,0,696,Fog,1
+Indigo,BLR,MAA,22,5,2257,Clear,1
+Indigo,DEL,MAA,12,2,1093,Rain,0
+Air India,MAA,HYD,7,6,2847,Fog,1
+Indigo,MAA,MAA,18,6,508,Rain,1
+Air India,BOM,BOM,5,6,1456,Clear,0
+Indigo,BOM,MAA,22,3,732,Rain,1
+SpiceJet,HYD,BOM,14,4,2956,Clear,0
+Indigo,MAA,DEL,9,3,2054,Fog,1
+Indigo,BOM,DEL,16,1,2736,Clear,0
+Vistara,DEL,BLR,0,4,882,Clear,0
+Air India,BLR,BOM,6,0,731,Rain,1
+Indigo,DEL,DEL,12,3,1597,Clear,0
+Indigo,BLR,MAA,2,5,650,Fog,1
+Vistara,BOM,HYD,18,1,433,Fog,1
+Vistara,HYD,HYD,14,4,938,Clear,0
+Air India,DEL,BOM,4,6,1528,Rain,1
+Vistara,DEL,BLR,10,5,416,Fog,1
+SpiceJet,DEL,MAA,21,1,1590,Fog,1
+Vistara,BLR,BOM,17,0,2117,Clear,0
+SpiceJet,BOM,HYD,2,6,2496,Clear,0
+Air India,DEL,BOM,5,5,2003,Fog,1
+Air India,DEL,MAA,2,4,2147,Clear,0
+Air India,HYD,DEL,4,1,2526,Clear,0
+Air India,HYD,MAA,8,2,2495,Fog,1
+Air India,BOM,DEL,18,4,764,Rain,1
+SpiceJet,BOM,DEL,12,4,1275,Rain,0
+SpiceJet,MAA,DEL,5,6,2916,Fog,1
+Air India,HYD,BOM,10,4,2325,Clear,0
+Vistara,MAA,HYD,20,6,1328,Fog,1
+Indigo,BLR,BOM,20,4,825,Fog,1
+Air India,MAA,HYD,13,2,2627,Clear,0
+Vistara,DEL,MAA,5,5,2846,Rain,1
+Indigo,MAA,BLR,5,5,1135,Rain,1
+Air India,BOM,MAA,16,5,2783,Clear,0
+Air India,BLR,BOM,10,0,1539,Fog,1
+SpiceJet,DEL,BOM,14,2,1838,Clear,0
+Indigo,MAA,HYD,8,2,2210,Fog,1
+Indigo,BLR,BOM,20,1,2959,Clear,1
+Vistara,BLR,DEL,16,3,2942,Clear,0
+SpiceJet,DEL,BOM,23,5,1603,Rain,1
+SpiceJet,MAA,HYD,6,3,431,Rain,0
+SpiceJet,BLR,HYD,6,1,692,Clear,0
+SpiceJet,BLR,DEL,20,2,780,Clear,0
+Indigo,HYD,HYD,0,1,2975,Rain,1
+Indigo,BLR,BLR,7,4,2334,Fog,1
+Air India,HYD,MAA,4,1,2766,Rain,1
+Air India,MAA,BOM,18,1,1525,Fog,1
+SpiceJet,MAA,BLR,7,6,2999,Rain,1
+SpiceJet,MAA,BOM,16,4,761,Rain,0
+SpiceJet,BOM,BLR,18,6,2101,Fog,1
+Air India,MAA,BOM,11,3,451,Clear,0
+Vistara,BLR,DEL,22,4,2569,Rain,1
+Vistara,DEL,HYD,14,0,378,Rain,1
+Air India,HYD,HYD,3,1,1523,Rain,1
+Air India,BOM,DEL,22,1,2085,Clear,1
+Air India,MAA,BLR,11,6,2446,Rain,1
+Air India,MAA,MAA,12,3,2324,Clear,0
+Air India,DEL,BLR,13,6,2560,Rain,1
+Air India,DEL,HYD,4,2,2136,Fog,1
+SpiceJet,BOM,MAA,21,4,1697,Rain,1
+SpiceJet,HYD,BOM,15,2,1375,Rain,0
+SpiceJet,MAA,MAA,6,0,1947,Clear,0
+SpiceJet,BOM,BLR,14,4,2482,Clear,0
+Air India,BLR,DEL,12,0,710,Clear,0
+Vistara,BLR,BOM,15,0,2308,Fog,1
+Indigo,BOM,BLR,11,0,1793,Fog,1
+Air India,MAA,BOM,6,5,1435,Clear,0
+Indigo,BOM,MAA,15,4,1848,Fog,1
+Vistara,MAA,HYD,22,4,1084,Clear,0
+SpiceJet,DEL,BLR,22,5,1367,Fog,1
+Vistara,BOM,DEL,12,3,1720,Clear,0
+Air India,MAA,MAA,22,5,2309,Clear,1
+SpiceJet,BOM,BLR,2,1,1908,Fog,1
+Air India,BOM,DEL,14,2,2608,Rain,1
+SpiceJet,MAA,BLR,2,2,1042,Clear,0
+Indigo,MAA,MAA,6,0,2892,Clear,0
+Indigo,HYD,BLR,17,4,2735,Rain,1
+Indigo,BOM,BOM,13,4,2363,Clear,0
+Vistara,BLR,MAA,17,0,2320,Clear,0
+Air India,BOM,BLR,18,1,961,Fog,1
+Vistara,BOM,HYD,13,2,2127,Rain,1
+Indigo,MAA,BLR,19,5,2449,Clear,1
+Air India,BOM,BOM,5,3,1250,Clear,0
+Indigo,BOM,DEL,7,6,324,Rain,1
+Vistara,BLR,DEL,6,1,1916,Rain,1
+Vistara,MAA,DEL,19,4,317,Fog,1
+Vistara,BOM,HYD,17,6,869,Fog,1
+Indigo,DEL,BOM,17,0,1316,Fog,1
+Air India,HYD,MAA,14,2,1655,Clear,0
+Air India,BLR,DEL,19,6,1892,Rain,1
+Indigo,BOM,BOM,21,0,1130,Fog,1
+Air India,DEL,BLR,18,4,1335,Rain,1
+Indigo,BOM,HYD,21,0,2232,Clear,1
+Air India,BOM,BOM,20,5,2510,Clear,1
+SpiceJet,MAA,BOM,20,6,1606,Rain,1
+SpiceJet,MAA,MAA,1,6,2052,Rain,1
+Vistara,MAA,BOM,7,2,1171,Fog,0
+SpiceJet,DEL,MAA,20,0,1134,Rain,1
+SpiceJet,BOM,HYD,10,2,1156,Fog,0
+SpiceJet,HYD,HYD,17,6,1269,Rain,1
+Indigo,BLR,BLR,22,0,892,Rain,1
+SpiceJet,MAA,MAA,12,0,554,Rain,1
+SpiceJet,MAA,MAA,8,2,2414,Clear,0
+Vistara,BOM,DEL,8,5,2961,Clear,0
+SpiceJet,BOM,DEL,16,0,902,Clear,0
+SpiceJet,DEL,BLR,6,5,1365,Fog,1
+Air India,DEL,HYD,8,1,2111,Fog,1
+Vistara,MAA,DEL,21,3,2139,Clear,1
+Vistara,BOM,BOM,0,1,2109,Clear,0
+Vistara,HYD,HYD,1,3,2731,Rain,1
+Vistara,BLR,BOM,3,1,1557,Rain,1
+Vistara,BOM,MAA,13,3,1265,Fog,0
+Vistara,BOM,HYD,3,0,2037,Fog,1
+Indigo,DEL,BLR,1,2,784,Rain,0
+SpiceJet,BLR,MAA,7,2,338,Fog,0
+Vistara,MAA,MAA,17,4,310,Clear,0
+SpiceJet,BOM,BOM,18,3,923,Rain,1
+SpiceJet,MAA,MAA,13,4,708,Rain,0
+Indigo,BOM,DEL,19,5,2455,Fog,1
+Vistara,MAA,HYD,9,5,2327,Rain,1
+Air India,BLR,DEL,16,4,1417,Rain,0
+Indigo,DEL,BOM,7,3,2431,Clear,0
+Air India,BLR,BOM,13,2,2405,Rain,1
+SpiceJet,HYD,HYD,20,3,904,Rain,1
+SpiceJet,DEL,MAA,22,5,1268,Rain,1
+Indigo,BLR,BLR,7,0,464,Rain,1
+Indigo,HYD,BOM,4,4,736,Clear,0
+Air India,BOM,HYD,15,4,1979,Rain,1
+Vistara,BOM,BLR,7,5,2109,Clear,0
+Air India,MAA,MAA,9,3,2750,Clear,0
+Indigo,DEL,BOM,7,4,1709,Clear,0
+Air India,BOM,HYD,8,2,2277,Fog,1
+Indigo,DEL,HYD,17,4,1461,Fog,0
+Air India,BOM,HYD,2,3,1113,Rain,0
+Indigo,MAA,BOM,16,5,2878,Clear,0
+Indigo,BLR,BLR,19,2,2129,Fog,1
+Indigo,MAA,HYD,14,2,592,Rain,0
+Vistara,HYD,MAA,20,4,1798,Fog,1
+Air India,BOM,HYD,16,3,761,Clear,0
+Air India,HYD,BLR,7,4,2989,Rain,1
+Air India,HYD,BOM,1,6,2391,Clear,0
+Indigo,DEL,HYD,16,0,1406,Clear,0
+Air India,BOM,HYD,17,5,2983,Fog,1
+Air India,HYD,MAA,4,6,2886,Rain,1
+Indigo,BLR,MAA,8,0,2866,Rain,1
+SpiceJet,HYD,HYD,8,2,1734,Rain,1
+Indigo,BLR,HYD,1,4,1010,Fog,0
+Air India,DEL,MAA,1,0,1947,Rain,1
+Indigo,HYD,BLR,18,1,388,Fog,1
+SpiceJet,MAA,DEL,22,0,1963,Rain,1
+Indigo,DEL,DEL,2,4,1341,Fog,0
+Air India,BLR,HYD,16,4,2233,Rain,1
+SpiceJet,DEL,MAA,13,5,721,Fog,1
+Vistara,HYD,BOM,13,0,1175,Clear,0
+Air India,BOM,BOM,13,4,637,Clear,0
+SpiceJet,BOM,DEL,5,4,565,Clear,0
+SpiceJet,BLR,BLR,2,6,1678,Rain,1
+Vistara,BLR,DEL,0,5,2707,Fog,1
+Indigo,BOM,HYD,15,6,2114,Clear,0
+Indigo,BLR,BLR,3,5,2564,Rain,1
+Air India,DEL,BOM,0,5,620,Fog,1
+Vistara,MAA,MAA,16,6,1149,Clear,0
+Indigo,MAA,MAA,17,5,1018,Clear,0
+Vistara,DEL,HYD,7,1,1291,Rain,0
+Indigo,MAA,DEL,1,2,2108,Fog,1
+SpiceJet,HYD,HYD,17,4,1016,Rain,0
+Indigo,DEL,MAA,15,3,1284,Clear,0
+Vistara,BLR,BOM,9,5,2239,Rain,1
+SpiceJet,DEL,MAA,7,2,1195,Rain,0
+SpiceJet,BOM,BLR,11,5,1476,Clear,0
+SpiceJet,BLR,MAA,21,2,2076,Clear,1
+Vistara,BOM,MAA,15,3,2634,Fog,1
+Air India,BLR,BLR,11,0,1759,Fog,1
+Air India,MAA,DEL,10,1,1915,Clear,0
+Air India,DEL,MAA,19,4,2843,Clear,1
+Vistara,HYD,HYD,18,0,1472,Fog,1
+SpiceJet,BLR,MAA,0,6,841,Rain,1
+Air India,BLR,HYD,2,3,934,Clear,0
+Vistara,BOM,BLR,11,1,1649,Clear,0
+Air India,MAA,MAA,8,1,997,Rain,0
+Indigo,BOM,BLR,20,1,2252,Fog,1
+Air India,BOM,BLR,21,3,2422,Fog,1
+Air India,MAA,DEL,4,5,1904,Rain,1
+SpiceJet,HYD,MAA,0,5,797,Clear,0
+Vistara,BOM,HYD,9,6,1021,Rain,1
+SpiceJet,BOM,HYD,16,5,2074,Clear,0
+SpiceJet,BLR,MAA,3,0,1663,Fog,1
+SpiceJet,MAA,DEL,14,4,607,Clear,0
+SpiceJet,DEL,DEL,18,1,1183,Clear,0
+SpiceJet,HYD,DEL,7,6,1564,Clear,0
+Air India,HYD,HYD,22,6,552,Clear,0
+SpiceJet,MAA,BLR,14,1,1235,Clear,0
+SpiceJet,BLR,DEL,6,0,1543,Fog,1
+Vistara,BLR,HYD,14,5,2744,Rain,1
+Indigo,MAA,HYD,7,1,2052,Fog,1
+Air India,BLR,BLR,22,1,2037,Clear,1
+Air India,HYD,MAA,9,3,1352,Rain,0
+Air India,HYD,MAA,17,2,793,Clear,0
+SpiceJet,DEL,DEL,3,6,1258,Fog,1
+SpiceJet,MAA,DEL,14,0,2321,Fog,1
+SpiceJet,BOM,BLR,10,0,2047,Clear,0
+Vistara,BOM,DEL,21,5,1477,Clear,0
+Indigo,DEL,BLR,2,0,1291,Rain,1
+SpiceJet,DEL,HYD,14,5,2449,Rain,1
+Indigo,BLR,DEL,2,3,2524,Clear,0
+Vistara,DEL,HYD,14,3,1226,Rain,0
+Air India,DEL,BOM,5,4,2579,Clear,0
+SpiceJet,BOM,BLR,0,5,2359,Clear,0
+Indigo,BLR,BOM,13,6,1509,Clear,0
+Indigo,DEL,DEL,15,3,1231,Fog,0
+SpiceJet,DEL,HYD,0,5,2613,Clear,0
+Air India,BLR,DEL,20,6,2225,Clear,1
+Air India,MAA,BOM,16,6,1458,Clear,0
+Air India,BLR,DEL,7,0,1056,Rain,1
+Vistara,BOM,MAA,17,4,1354,Clear,0
+Indigo,MAA,BOM,15,2,755,Fog,0
+Indigo,HYD,DEL,5,1,558,Fog,0
+Indigo,BLR,HYD,9,1,730,Clear,0
+Vistara,BOM,DEL,9,4,2816,Clear,0
+Indigo,MAA,HYD,4,5,2264,Clear,0
+Vistara,BLR,MAA,11,5,2273,Fog,1
+Air India,DEL,DEL,19,5,946,Rain,1
+SpiceJet,BLR,MAA,16,2,746,Rain,0
+Indigo,HYD,BOM,13,6,1412,Clear,0
+Indigo,BLR,HYD,13,1,494,Rain,0
+Air India,MAA,BOM,2,4,1737,Fog,1
+SpiceJet,MAA,HYD,11,5,1445,Clear,0
+Vistara,BLR,MAA,19,3,2809,Rain,1
+SpiceJet,MAA,BLR,17,0,1439,Clear,0
+Air India,DEL,DEL,11,2,495,Clear,0
+Air India,BLR,MAA,1,5,2383,Fog,1
+SpiceJet,DEL,HYD,1,1,2414,Fog,1
+Vistara,DEL,HYD,16,0,944,Rain,1
+Vistara,BOM,HYD,9,4,1334,Fog,0
+Indigo,BLR,HYD,17,5,2053,Clear,0
+Vistara,MAA,DEL,21,1,621,Fog,1
+SpiceJet,DEL,BOM,18,0,1991,Rain,1
+Air India,BOM,BLR,20,3,2587,Rain,1
+Indigo,BLR,DEL,0,2,1316,Rain,0
+Indigo,BLR,HYD,23,4,949,Fog,1
+Air India,HYD,DEL,3,1,2909,Fog,1
+Vistara,HYD,MAA,3,6,2002,Fog,1
+Air India,DEL,HYD,1,3,2512,Fog,1
+Vistara,HYD,BLR,18,2,1130,Fog,1
+Air India,DEL,HYD,20,2,488,Rain,1
+SpiceJet,MAA,BLR,11,6,1810,Rain,1
+Vistara,DEL,BLR,9,3,391,Fog,0
+SpiceJet,HYD,BOM,12,1,2211,Clear,0
+Indigo,MAA,BOM,21,2,2636,Rain,1
+Air India,HYD,DEL,22,4,1880,Clear,1
+Indigo,DEL,DEL,19,0,1708,Clear,1
+Indigo,BOM,BLR,22,4,474,Rain,1
+Indigo,BLR,HYD,14,5,1996,Clear,0
+Indigo,HYD,MAA,2,2,773,Clear,0
+Air India,DEL,MAA,22,0,2234,Rain,1
+Indigo,MAA,HYD,19,3,569,Rain,1
+Air India,HYD,HYD,12,0,2344,Fog,1
+Air India,HYD,BOM,7,0,2754,Rain,1
+SpiceJet,BLR,MAA,6,6,993,Clear,0
+Vistara,DEL,BLR,23,0,675,Rain,1
+Vistara,BOM,DEL,7,2,1715,Fog,1
+Air India,MAA,BOM,17,6,2529,Rain,1
+SpiceJet,DEL,MAA,8,6,2383,Clear,0
+Air India,MAA,HYD,5,5,1535,Rain,1
+Air India,HYD,MAA,3,5,2271,Clear,0
+Air India,BLR,BLR,14,6,433,Rain,1
+SpiceJet,BLR,BOM,4,6,1223,Fog,1
+Vistara,BOM,HYD,4,1,989,Fog,0
+SpiceJet,BLR,BLR,6,5,2001,Rain,1
+Indigo,HYD,DEL,8,2,2329,Clear,0
+SpiceJet,BOM,BOM,6,1,2838,Fog,1
+SpiceJet,DEL,BLR,8,3,2172,Clear,0
+SpiceJet,BLR,BLR,19,3,1140,Rain,1
+SpiceJet,BOM,HYD,9,3,1287,Fog,0
+Vistara,HYD,DEL,3,3,1761,Fog,1
+Indigo,MAA,BLR,5,3,1138,Clear,0
+Vistara,MAA,BOM,23,4,2779,Fog,1
+Vistara,HYD,BLR,13,6,1751,Clear,0
+SpiceJet,HYD,MAA,8,2,1047,Clear,0
+Air India,MAA,BOM,0,1,2864,Rain,1
+Air India,BOM,BOM,16,3,2809,Clear,0
+Vistara,MAA,BLR,12,4,1265,Fog,0
+Vistara,HYD,HYD,23,5,2226,Clear,1
+SpiceJet,BLR,BOM,6,4,2338,Fog,1
+Vistara,DEL,MAA,8,4,2528,Clear,0
+SpiceJet,BLR,HYD,10,2,444,Rain,0
+Air India,BLR,HYD,2,3,2150,Rain,1
+Air India,HYD,HYD,11,4,1034,Clear,0
+Indigo,MAA,BOM,20,6,2753,Clear,1
+Air India,BOM,HYD,2,4,2831,Clear,0
+Vistara,BLR,BLR,14,3,2829,Rain,1
+Air India,MAA,HYD,20,2,2686,Clear,1
+SpiceJet,BOM,MAA,9,4,2615,Clear,0
+Air India,BLR,DEL,0,1,2613,Fog,1
+Indigo,BOM,MAA,13,0,827,Rain,1
+Air India,MAA,BOM,19,5,1711,Rain,1
+SpiceJet,DEL,HYD,5,0,1418,Clear,0
+SpiceJet,MAA,HYD,1,0,729,Clear,0
+Vistara,HYD,BLR,22,2,1360,Fog,1
+Air India,BOM,HYD,7,4,1716,Clear,0
+SpiceJet,DEL,MAA,0,0,1896,Rain,1
+Indigo,BOM,BOM,3,0,2197,Fog,1
+Vistara,BOM,DEL,3,5,2650,Rain,1
+Indigo,BLR,HYD,4,3,2079,Clear,0
+Air India,HYD,DEL,19,6,2748,Fog,1
+Air India,BOM,HYD,8,6,2691,Rain,1
+Air India,MAA,BOM,22,4,817,Rain,1
+Vistara,MAA,MAA,12,4,1700,Rain,1
+SpiceJet,BLR,BOM,17,5,464,Clear,0
+Vistara,HYD,DEL,16,3,2372,Clear,0
+Indigo,HYD,HYD,0,4,1446,Clear,0
+Vistara,MAA,DEL,21,6,428,Clear,0
+Indigo,DEL,MAA,14,6,1957,Rain,1
+Vistara,BLR,BOM,1,1,1317,Fog,0
+SpiceJet,BLR,DEL,15,5,894,Clear,0
+Indigo,MAA,DEL,19,2,1632,Fog,1
+Air India,MAA,MAA,21,3,2783,Rain,1
+Air India,DEL,HYD,4,5,481,Clear,0
+Vistara,DEL,DEL,21,0,1911,Rain,1
+Air India,HYD,MAA,18,4,2963,Clear,1
+Indigo,BLR,HYD,4,1,1043,Clear,0
+Air India,BLR,HYD,1,6,2138,Fog,1
+SpiceJet,MAA,BOM,6,1,2390,Rain,1
+SpiceJet,HYD,MAA,2,2,2751,Rain,1
+Vistara,BLR,HYD,16,5,2252,Rain,1
+Indigo,HYD,BOM,23,1,904,Fog,1
+SpiceJet,HYD,BLR,23,5,2089,Fog,1
+SpiceJet,MAA,MAA,2,4,1913,Rain,1
+Indigo,HYD,BLR,12,4,562,Rain,0
+Air India,DEL,HYD,6,6,2417,Clear,0
+Air India,DEL,MAA,23,1,960,Clear,0
+Vistara,BOM,BOM,2,4,1615,Fog,1
+Air India,MAA,HYD,14,5,1121,Clear,0
+Indigo,BOM,MAA,17,6,2494,Rain,1
+SpiceJet,DEL,MAA,9,4,2372,Rain,1
+Air India,BOM,BLR,22,6,1646,Clear,1
+Vistara,MAA,HYD,6,0,2319,Clear,0
+Air India,MAA,BOM,8,5,2598,Fog,1
+Indigo,HYD,BOM,4,6,2829,Clear,0
+Vistara,BLR,HYD,19,3,1115,Fog,1
+Air India,HYD,HYD,7,4,981,Clear,0
+Vistara,MAA,DEL,13,4,2522,Clear,0
+Indigo,DEL,BLR,3,5,1493,Clear,0
+SpiceJet,DEL,HYD,19,2,301,Clear,0
+Indigo,HYD,HYD,13,3,938,Rain,0
+Indigo,MAA,DEL,11,6,2709,Rain,1
+Indigo,DEL,DEL,1,3,2917,Rain,1
+Indigo,MAA,MAA,12,6,889,Clear,0
+SpiceJet,DEL,BOM,0,3,501,Fog,0
+SpiceJet,MAA,BLR,19,1,1304,Clear,0
+Vistara,BOM,MAA,6,0,1612,Rain,1
+Air India,MAA,HYD,8,0,2325,Fog,1
+SpiceJet,MAA,DEL,16,2,2103,Fog,1
+SpiceJet,HYD,BOM,20,3,425,Rain,1
+Air India,BOM,MAA,22,3,2396,Clear,1
+SpiceJet,BLR,BOM,12,4,1145,Fog,0
+Indigo,HYD,DEL,22,6,2096,Fog,1
+Indigo,BLR,MAA,9,5,478,Rain,1
+Air India,DEL,MAA,15,1,1904,Fog,1
+Vistara,BLR,BOM,5,1,2202,Fog,1
+Vistara,MAA,DEL,15,2,792,Fog,0
+Air India,BLR,HYD,10,0,2919,Clear,0
+Air India,HYD,MAA,19,3,2649,Clear,1
+Indigo,HYD,HYD,2,5,1263,Rain,1
+Vistara,BLR,DEL,8,2,1492,Clear,0
+SpiceJet,HYD,MAA,14,6,2286,Fog,1
+Indigo,HYD,MAA,12,1,568,Clear,0
+Air India,BLR,HYD,9,1,1687,Fog,1
+Vistara,BOM,BLR,19,1,923,Fog,1
+SpiceJet,BOM,HYD,23,3,2447,Clear,1
+SpiceJet,DEL,HYD,12,3,2562,Clear,0
+Indigo,HYD,BLR,16,3,2972,Clear,0
+Vistara,BLR,DEL,6,4,2444,Clear,0
+Vistara,HYD,DEL,5,0,1118,Rain,1
+Air India,MAA,MAA,12,6,2977,Clear,0
+Vistara,HYD,BOM,16,1,847,Rain,0
+Vistara,HYD,BOM,14,1,636,Fog,0
+Indigo,BOM,MAA,3,4,658,Rain,0
+Vistara,BLR,BOM,14,1,1719,Fog,1
+SpiceJet,HYD,HYD,13,6,2224,Rain,1
+Indigo,BOM,HYD,20,1,1115,Rain,1
+Indigo,DEL,BLR,10,3,659,Fog,0
+Air India,BOM,BLR,23,3,646,Rain,1
+Vistara,BOM,MAA,3,0,1447,Fog,1
+Air India,BOM,MAA,2,6,851,Clear,0
+SpiceJet,HYD,MAA,1,6,2885,Fog,1
+Indigo,HYD,HYD,19,1,2187,Rain,1
+Indigo,DEL,BOM,9,2,2230,Clear,0
+Indigo,MAA,MAA,12,1,721,Rain,0
+SpiceJet,MAA,MAA,19,1,635,Clear,0
+SpiceJet,MAA,HYD,20,0,1826,Fog,1
+Air India,DEL,HYD,22,2,356,Clear,0
+Air India,MAA,HYD,17,1,1985,Clear,0
+Air India,MAA,BOM,20,5,2632,Clear,1
+Vistara,BOM,MAA,15,5,1021,Rain,1
+Indigo,HYD,DEL,10,6,685,Clear,0
+Indigo,HYD,DEL,9,6,1249,Fog,1
+Air India,BOM,MAA,8,2,1800,Fog,1
+Indigo,BOM,MAA,11,5,2019,Fog,1
+Air India,BOM,MAA,18,3,2358,Clear,1
+Vistara,HYD,MAA,0,3,559,Fog,0
+Vistara,MAA,BOM,17,2,692,Rain,0
+SpiceJet,BOM,DEL,13,1,899,Fog,0
+Vistara,DEL,BLR,21,6,1339,Clear,0
+Air India,BOM,DEL,20,2,1055,Fog,1
+Vistara,BLR,DEL,0,5,776,Clear,0
+SpiceJet,BOM,HYD,16,2,1487,Clear,0
+Indigo,HYD,MAA,10,5,2371,Fog,1
+Air India,BOM,MAA,19,6,1899,Rain,1
+Indigo,BLR,MAA,14,3,2659,Rain,1
+SpiceJet,DEL,HYD,3,2,2809,Fog,1
+SpiceJet,MAA,BOM,14,6,1561,Clear,0
+SpiceJet,BOM,BOM,21,6,2369,Fog,1
+Indigo,BLR,BLR,21,4,2527,Clear,1
+Indigo,BLR,BOM,13,5,2141,Clear,0
+Indigo,DEL,BOM,21,4,1882,Clear,1
+Indigo,HYD,MAA,0,3,2059,Rain,1
+SpiceJet,BOM,DEL,8,6,1029,Rain,1
+SpiceJet,BLR,BOM,6,6,1798,Fog,1
+Air India,DEL,BOM,22,1,1048,Rain,1
+Air India,MAA,HYD,10,5,1015,Clear,0
+Indigo,BLR,BLR,22,1,2686,Clear,1
+Vistara,DEL,HYD,1,3,830,Fog,0
+Vistara,HYD,MAA,1,1,991,Clear,0
+SpiceJet,HYD,DEL,5,6,2509,Fog,1
+SpiceJet,BLR,BLR,22,5,1408,Fog,1
+SpiceJet,BLR,HYD,18,0,1870,Clear,1
+Air India,BOM,BOM,19,5,789,Rain,1
+Air India,DEL,BOM,13,5,304,Clear,0
+SpiceJet,BLR,BLR,2,4,375,Clear,0
+SpiceJet,BOM,BOM,6,0,1576,Fog,1
+SpiceJet,BOM,HYD,6,0,2354,Rain,1
+Vistara,BLR,HYD,3,0,772,Fog,1
+Air India,HYD,BOM,22,5,1681,Clear,1
+Vistara,DEL,BOM,4,3,1137,Fog,0
+Vistara,DEL,MAA,16,0,902,Fog,1
+SpiceJet,HYD,DEL,3,2,1486,Clear,0
+SpiceJet,BLR,BLR,22,1,2665,Fog,1
+Indigo,DEL,HYD,12,3,1781,Clear,0
+Indigo,BLR,BLR,15,2,2064,Fog,1
+Vistara,BLR,MAA,15,5,1998,Rain,1
+Air India,BOM,HYD,1,5,531,Clear,0
+SpiceJet,HYD,MAA,17,2,627,Rain,0
+SpiceJet,BLR,MAA,0,4,2585,Fog,1
+Vistara,MAA,BOM,17,4,1443,Rain,0
+Indigo,HYD,BLR,7,2,1249,Rain,0
+Air India,DEL,BLR,10,4,2186,Rain,1
+Indigo,BOM,BOM,23,1,2966,Fog,1
+Indigo,DEL,BLR,23,1,2597,Clear,1
+Indigo,DEL,BOM,14,5,1659,Fog,1
+Indigo,HYD,HYD,15,4,1607,Fog,1
+SpiceJet,DEL,MAA,16,0,497,Fog,1
+SpiceJet,BLR,MAA,16,2,715,Clear,0
+Indigo,DEL,BLR,11,1,1718,Fog,1
+Air India,BOM,DEL,9,6,1237,Fog,1
+Vistara,BOM,MAA,19,4,1543,Clear,1
+Air India,MAA,BOM,5,6,1539,Clear,0
+Air India,BOM,DEL,7,4,1638,Clear,0
+Air India,DEL,DEL,12,1,1991,Rain,1
+Indigo,BOM,MAA,1,1,515,Clear,0
+SpiceJet,HYD,MAA,18,0,1949,Rain,1
+Air India,BOM,MAA,21,4,1484,Rain,1
+Indigo,BLR,BOM,9,4,909,Fog,0
+Air India,HYD,DEL,3,3,2858,Rain,1
+Air India,MAA,BLR,11,5,1217,Fog,1
+Indigo,BLR,BOM,17,0,456,Rain,1
+SpiceJet,DEL,HYD,6,1,461,Clear,0
+SpiceJet,DEL,MAA,19,6,341,Fog,1
+Vistara,DEL,DEL,23,1,2650,Rain,1
+Indigo,BLR,BOM,23,2,1653,Fog,1
+Vistara,BLR,HYD,22,5,1886,Clear,1
+Vistara,BLR,BOM,3,1,1752,Rain,1
+Vistara,HYD,BOM,6,4,419,Rain,0
+SpiceJet,HYD,BLR,9,1,1398,Clear,0
+Indigo,DEL,BLR,14,4,2337,Rain,1
+Vistara,BOM,BOM,11,4,422,Rain,0
+Indigo,DEL,HYD,0,0,1088,Fog,1
+Indigo,MAA,DEL,19,1,556,Rain,1
+SpiceJet,HYD,DEL,17,0,2160,Clear,0
+Vistara,BLR,MAA,15,6,2945,Rain,1
+Vistara,HYD,MAA,4,6,1592,Fog,1
+Indigo,BLR,DEL,18,5,1472,Rain,1
+Air India,MAA,BOM,3,4,1471,Fog,0
+SpiceJet,MAA,BOM,5,6,979,Rain,1
+SpiceJet,HYD,BLR,16,5,1501,Fog,1
+SpiceJet,BLR,BLR,6,1,907,Fog,0
+SpiceJet,MAA,MAA,23,5,630,Rain,1
+Vistara,DEL,DEL,22,5,2403,Clear,1
+Vistara,DEL,BOM,6,1,1530,Clear,0
+Air India,BLR,DEL,8,0,2452,Rain,1
+SpiceJet,HYD,HYD,12,0,846,Rain,1
+SpiceJet,MAA,DEL,19,4,1092,Rain,1
+Indigo,HYD,HYD,13,4,2204,Rain,1
+Vistara,DEL,BLR,15,1,1678,Rain,1
+SpiceJet,MAA,BLR,22,1,1982,Clear,1
+Air India,HYD,MAA,8,3,788,Fog,0
+Air India,BOM,DEL,14,3,2122,Fog,1
+Vistara,BLR,DEL,4,2,1826,Clear,0
+Air India,BLR,HYD,17,6,2650,Clear,0
+Air India,BOM,BLR,20,4,949,Fog,1
+Vistara,DEL,HYD,19,5,947,Clear,0
+SpiceJet,MAA,BLR,7,6,1685,Rain,1
+SpiceJet,BLR,HYD,14,2,680,Clear,0
+Air India,BOM,BLR,20,6,2509,Clear,1
+Air India,BOM,HYD,8,2,2366,Clear,0
+SpiceJet,DEL,BLR,18,0,2163,Clear,1
+Vistara,DEL,HYD,21,5,2590,Fog,1
+Air India,HYD,DEL,5,0,428,Fog,1
+Indigo,BLR,MAA,3,3,1499,Fog,0
+Vistara,HYD,HYD,10,2,708,Fog,0
+Air India,BOM,MAA,9,6,1091,Rain,1
+Air India,MAA,DEL,2,3,1407,Rain,0
+Indigo,MAA,DEL,0,5,521,Fog,1
+Indigo,DEL,BLR,11,5,1739,Fog,1
+SpiceJet,MAA,MAA,22,4,2792,Fog,1
+Vistara,MAA,BOM,14,1,917,Clear,0
+Vistara,MAA,BLR,14,0,1648,Rain,1
+SpiceJet,BOM,MAA,20,4,2870,Rain,1
+Vistara,MAA,HYD,13,6,2513,Clear,0
+Vistara,MAA,HYD,6,4,1336,Clear,0
+Vistara,MAA,DEL,16,6,2712,Clear,0
+Vistara,HYD,BOM,23,0,524,Rain,1
+Vistara,BOM,HYD,18,0,2541,Clear,1
+Indigo,DEL,MAA,6,5,356,Clear,0
+Vistara,HYD,MAA,2,5,2560,Clear,0
+Indigo,BLR,HYD,2,2,1703,Fog,1
+Vistara,BOM,MAA,17,3,416,Clear,0
+SpiceJet,BOM,MAA,19,5,2946,Fog,1
+Air India,BLR,DEL,21,4,709,Rain,1
+Indigo,BLR,BOM,13,2,2216,Rain,1
+Vistara,BLR,DEL,2,6,2283,Rain,1
+SpiceJet,DEL,BOM,6,2,2351,Fog,1
+Air India,MAA,MAA,6,4,322,Clear,0
+Indigo,BOM,BOM,4,5,1044,Rain,1
+Air India,MAA,MAA,2,6,901,Clear,0
+SpiceJet,MAA,MAA,17,4,2816,Fog,1
+Indigo,BLR,DEL,14,1,1269,Rain,0
+Air India,DEL,DEL,19,5,1478,Clear,0
+Vistara,HYD,BLR,13,3,2142,Clear,0
+Indigo,DEL,HYD,3,6,2974,Rain,1
+Air India,MAA,BLR,23,4,2554,Clear,1
+SpiceJet,DEL,BLR,7,5,380,Fog,1
+SpiceJet,BLR,BOM,20,0,2962,Rain,1
+Indigo,HYD,MAA,12,1,782,Rain,0
+Air India,BLR,MAA,21,6,2939,Rain,1
+Indigo,HYD,MAA,7,6,1730,Rain,1
+Indigo,MAA,HYD,14,3,332,Fog,0
+Air India,HYD,BOM,16,5,2382,Fog,1
+Air India,HYD,BOM,4,0,1572,Clear,0
+Vistara,HYD,MAA,19,5,579,Fog,1
+Air India,DEL,BLR,3,0,2307,Clear,0
+SpiceJet,DEL,HYD,10,3,2499,Clear,0
+Indigo,MAA,BLR,17,1,1982,Rain,1
+Indigo,HYD,DEL,9,6,1874,Clear,0
+SpiceJet,BOM,BOM,16,0,1000,Rain,1
+Air India,MAA,BOM,14,2,2079,Clear,0
+SpiceJet,HYD,BLR,5,3,1318,Fog,0
+SpiceJet,HYD,HYD,22,3,1553,Rain,1
+Vistara,DEL,BOM,20,4,964,Clear,0
+SpiceJet,MAA,BLR,15,1,1611,Fog,1
+Indigo,HYD,HYD,14,2,1718,Fog,1
+SpiceJet,HYD,BLR,7,2,2800,Rain,1
+Indigo,MAA,HYD,8,4,2967,Rain,1
+Indigo,BOM,MAA,10,0,1356,Rain,1
+Indigo,MAA,HYD,1,0,2238,Clear,0
+Air India,MAA,DEL,12,2,1686,Rain,1
+Vistara,BOM,MAA,3,1,1434,Fog,0
+Indigo,MAA,BLR,8,0,1444,Fog,1
+Indigo,HYD,MAA,4,3,2363,Rain,1
+Air India,MAA,MAA,18,5,1038,Rain,1
+Indigo,BOM,BLR,21,4,1846,Fog,1
+SpiceJet,BLR,BLR,2,1,2445,Clear,0
+SpiceJet,MAA,DEL,20,0,2463,Fog,1
+Vistara,DEL,BLR,2,5,1794,Fog,1
+Indigo,HYD,BOM,5,2,1762,Fog,1
+Air India,HYD,BOM,9,4,648,Rain,0
+SpiceJet,DEL,DEL,4,0,531,Clear,0
+Air India,DEL,HYD,2,2,2296,Clear,0
+Air India,MAA,HYD,21,0,1856,Rain,1
+SpiceJet,DEL,BOM,23,4,2986,Fog,1
+Air India,BLR,BLR,6,3,2632,Rain,1
+SpiceJet,BOM,DEL,21,6,2270,Rain,1
+Air India,DEL,HYD,17,3,1956,Clear,0
+SpiceJet,DEL,HYD,22,6,2983,Clear,1
+Indigo,BLR,MAA,7,5,2242,Rain,1
+Vistara,HYD,BOM,0,2,844,Rain,0
+SpiceJet,HYD,BLR,3,6,691,Clear,0
+SpiceJet,MAA,DEL,23,3,1493,Clear,0
+Vistara,BLR,HYD,6,4,2424,Fog,1
+SpiceJet,BOM,MAA,13,2,2288,Rain,1
+SpiceJet,BOM,BOM,12,0,596,Fog,1
+Air India,BLR,BOM,9,6,2677,Fog,1
+Vistara,BOM,DEL,22,6,1386,Fog,1
+Indigo,HYD,HYD,17,1,569,Clear,0
+SpiceJet,BOM,DEL,0,6,2563,Fog,1
+Vistara,BOM,DEL,3,6,1398,Clear,0
+Air India,BLR,MAA,15,0,2009,Clear,0
+Indigo,BLR,BOM,15,4,809,Clear,0
+Vistara,BOM,BLR,17,5,2926,Rain,1
+Indigo,DEL,BOM,7,2,1416,Fog,0
+Indigo,BLR,BOM,9,0,1376,Clear,0
+Indigo,MAA,MAA,15,2,795,Rain,0
+SpiceJet,MAA,BLR,22,3,393,Rain,1
+SpiceJet,HYD,HYD,23,1,924,Rain,1
+Air India,BOM,BLR,10,4,528,Clear,0
+Air India,DEL,HYD,5,0,2597,Clear,0
+Vistara,HYD,BLR,0,1,1714,Clear,0
+Air India,BOM,DEL,11,6,1020,Rain,1
+Indigo,BLR,BLR,5,4,1279,Clear,0
+Indigo,MAA,MAA,12,4,2529,Fog,1
+SpiceJet,DEL,HYD,16,5,566,Clear,0
+Indigo,MAA,BOM,0,3,1303,Clear,0
+Vistara,BLR,MAA,7,5,580,Fog,1
+Indigo,BOM,HYD,21,5,1261,Clear,0
+Indigo,BLR,HYD,7,2,1406,Clear,0
+Vistara,BLR,BOM,23,2,1509,Clear,1
+Air India,MAA,DEL,10,6,2878,Clear,0
+Air India,DEL,MAA,13,1,1671,Rain,1
+Vistara,BLR,BOM,23,3,722,Clear,0
+SpiceJet,MAA,BOM,9,4,2305,Fog,1
+Indigo,DEL,DEL,14,6,753,Fog,1
+Vistara,BOM,MAA,6,3,2614,Rain,1
+Indigo,BOM,BOM,6,3,806,Clear,0
+SpiceJet,HYD,DEL,9,1,1465,Fog,0
+Indigo,MAA,MAA,3,2,615,Rain,0
+Vistara,DEL,BLR,17,3,1999,Clear,0
+Indigo,BLR,HYD,9,3,1063,Rain,0
+Air India,BOM,DEL,18,3,1555,Clear,1
+SpiceJet,DEL,HYD,13,0,1197,Rain,1
+SpiceJet,MAA,BLR,12,3,1252,Rain,0
+SpiceJet,HYD,BOM,14,3,1895,Fog,1
+Vistara,BOM,BOM,15,4,2369,Fog,1
+SpiceJet,DEL,MAA,1,5,683,Rain,1
+Air India,DEL,DEL,3,0,402,Clear,0
+Vistara,DEL,DEL,20,3,1199,Clear,0
+Air India,MAA,MAA,17,5,409,Clear,0
+Indigo,MAA,HYD,16,3,1795,Clear,0
+Indigo,MAA,BOM,9,1,969,Clear,0
+Indigo,BLR,BOM,20,1,683,Fog,1
+Indigo,DEL,DEL,8,5,2320,Rain,1
+Air India,BOM,DEL,14,0,2537,Fog,1
+Vistara,MAA,MAA,11,4,1061,Clear,0
+Vistara,MAA,BLR,20,0,2707,Rain,1
+SpiceJet,DEL,HYD,8,0,1185,Clear,0
+Air India,MAA,BLR,13,1,2426,Clear,0
+Indigo,BLR,BLR,12,1,2943,Rain,1
+Air India,BLR,DEL,5,4,1535,Clear,0
+SpiceJet,MAA,DEL,18,6,1314,Fog,1
+SpiceJet,DEL,DEL,3,6,1768,Fog,1
+Air India,DEL,BLR,19,6,2496,Fog,1
+Air India,DEL,HYD,16,3,309,Clear,0
+Air India,HYD,DEL,18,4,1865,Fog,1
+Vistara,MAA,BOM,2,3,1091,Clear,0
+Indigo,DEL,HYD,13,5,2267,Clear,0
+Air India,BLR,BOM,16,5,1378,Fog,1
+Air India,BOM,HYD,12,2,1962,Fog,1
+Air India,BOM,DEL,8,6,2527,Clear,0
+SpiceJet,DEL,MAA,0,1,1043,Clear,0
+SpiceJet,BOM,DEL,16,2,2728,Clear,0
+Vistara,BOM,BLR,15,2,750,Clear,0
+Indigo,HYD,BLR,17,1,1416,Fog,0
+Vistara,BLR,HYD,1,2,2741,Clear,0
+Indigo,BLR,BLR,13,6,1654,Clear,0
+SpiceJet,HYD,DEL,21,0,2031,Clear,1
+SpiceJet,HYD,BOM,22,3,2780,Clear,1
+SpiceJet,BOM,DEL,16,6,1486,Clear,0
+Vistara,MAA,HYD,2,4,1207,Rain,0
+Air India,BOM,BLR,1,1,2432,Rain,1
+Air India,HYD,BOM,7,0,2048,Rain,1
+SpiceJet,BLR,MAA,1,5,1414,Fog,1
+Air India,BOM,BOM,1,4,1807,Clear,0
+Air India,MAA,BOM,8,4,1576,Fog,1
+Vistara,BOM,DEL,19,4,2113,Clear,1
+Indigo,DEL,MAA,20,2,1978,Rain,1
+SpiceJet,BOM,HYD,5,2,1567,Clear,0
+SpiceJet,HYD,HYD,11,2,2617,Fog,1
+Vistara,BLR,BOM,8,6,1363,Fog,1
+Vistara,BLR,BOM,6,2,1933,Clear,0
+Air India,HYD,BLR,11,0,2863,Fog,1
+SpiceJet,DEL,MAA,4,2,1356,Rain,0
+Indigo,HYD,BOM,15,1,749,Clear,0
+Vistara,BOM,BLR,4,4,2172,Rain,1
+Indigo,HYD,MAA,11,0,924,Rain,1
+Indigo,HYD,HYD,23,5,2269,Fog,1
+SpiceJet,DEL,BLR,19,2,1184,Clear,0
+SpiceJet,BOM,MAA,8,5,618,Rain,1
+Vistara,MAA,BLR,22,4,1695,Rain,1
+SpiceJet,MAA,BOM,6,0,1674,Clear,0
+SpiceJet,BLR,DEL,18,4,1646,Fog,1
+SpiceJet,HYD,HYD,19,5,787,Rain,1
+Indigo,BLR,BOM,22,6,750,Clear,0
+Vistara,DEL,BOM,10,0,652,Clear,0
+Air India,MAA,MAA,20,3,1439,Rain,1
+Indigo,HYD,BLR,11,6,2240,Rain,1
+SpiceJet,DEL,HYD,2,0,2667,Rain,1
+Indigo,DEL,BOM,16,2,2432,Fog,1
+SpiceJet,HYD,MAA,6,5,547,Fog,1
+SpiceJet,DEL,HYD,21,4,867,Clear,0
+Indigo,HYD,BLR,9,4,983,Clear,0
+Vistara,HYD,BOM,22,4,943,Rain,1
+SpiceJet,BOM,BOM,14,1,778,Clear,0
+Vistara,BLR,BOM,1,1,667,Fog,0
+Air India,DEL,HYD,12,2,2144,Clear,0
+SpiceJet,DEL,HYD,3,3,656,Clear,0
+Vistara,BOM,HYD,17,1,2755,Rain,1
+Vistara,BOM,HYD,23,0,1668,Rain,1
+Air India,BOM,MAA,22,6,2526,Fog,1
+Vistara,MAA,DEL,0,5,1766,Clear,0
+Vistara,MAA,MAA,1,2,2142,Clear,0
+Air India,MAA,BOM,1,6,2714,Clear,0
+SpiceJet,HYD,MAA,3,3,1359,Rain,0
+Vistara,DEL,BLR,2,6,2810,Fog,1
+Vistara,BLR,HYD,16,0,1944,Clear,0
+Vistara,HYD,BLR,13,4,1127,Clear,0
+Indigo,DEL,BLR,1,1,1469,Clear,0
+Air India,DEL,BOM,15,0,2111,Clear,0
+Indigo,BOM,HYD,10,3,2224,Fog,1
+Air India,BOM,BLR,12,2,2493,Fog,1
+SpiceJet,HYD,BOM,0,6,2727,Fog,1
+SpiceJet,BOM,HYD,22,0,467,Rain,1
+Vistara,DEL,DEL,1,2,386,Clear,0
+Air India,BOM,BOM,1,4,453,Clear,0
+SpiceJet,MAA,MAA,20,3,2844,Clear,1
+Air India,BOM,HYD,4,3,614,Clear,0
+SpiceJet,DEL,BLR,3,6,2154,Fog,1
+Indigo,HYD,BLR,11,1,1022,Rain,0
+SpiceJet,BLR,MAA,2,5,2281,Rain,1
+Indigo,BOM,MAA,19,3,2153,Clear,1
+SpiceJet,DEL,BLR,9,0,2029,Fog,1
+Vistara,BLR,HYD,19,0,2609,Rain,1
+Indigo,BLR,BOM,17,0,2834,Rain,1
+SpiceJet,MAA,MAA,20,4,2801,Clear,1
+Vistara,BLR,MAA,20,3,2790,Rain,1
+Indigo,DEL,MAA,20,3,2890,Clear,1
+Vistara,DEL,DEL,9,0,1428,Fog,1
+Air India,BOM,HYD,0,6,2323,Clear,0
+Air India,BOM,HYD,5,1,649,Rain,0
+Indigo,BOM,HYD,10,6,1123,Clear,0
+SpiceJet,BLR,HYD,1,1,737,Clear,0
+Indigo,BLR,HYD,6,3,2304,Clear,0
+Vistara,MAA,BLR,19,6,468,Clear,0
+SpiceJet,BOM,MAA,20,3,322,Clear,0
+Air India,HYD,BLR,20,2,580,Clear,0
+SpiceJet,MAA,DEL,20,3,2600,Rain,1
+Air India,HYD,BOM,17,6,703,Clear,0
+SpiceJet,BLR,MAA,20,0,2480,Rain,1
+SpiceJet,MAA,DEL,18,5,2965,Clear,1
+SpiceJet,MAA,BLR,3,4,531,Fog,0
+Vistara,DEL,BOM,12,3,2892,Clear,0
+Vistara,BLR,DEL,17,3,378,Rain,0
+Indigo,BLR,BOM,19,0,1358,Rain,1
+Indigo,MAA,DEL,23,2,2842,Fog,1
+Air India,BLR,BLR,12,5,1433,Clear,0
+Vistara,MAA,BOM,18,3,1644,Fog,1
+Air India,DEL,DEL,16,1,2675,Clear,0
+Indigo,MAA,BLR,0,1,2731,Clear,0
+Air India,BLR,MAA,5,1,1687,Rain,1
+Indigo,BLR,BLR,18,4,1939,Fog,1
+Vistara,MAA,BLR,19,4,1737,Fog,1
+SpiceJet,MAA,MAA,0,5,846,Rain,1
+Vistara,MAA,BLR,7,3,2029,Rain,1
+Air India,BOM,MAA,16,3,2739,Fog,1
+Air India,BLR,MAA,20,3,1616,Rain,1
+Vistara,BLR,MAA,21,4,1408,Clear,0
+Vistara,BOM,DEL,14,5,1208,Fog,1
+Indigo,MAA,BOM,17,3,1524,Fog,1
+Air India,DEL,DEL,6,0,984,Rain,1
+Air India,MAA,MAA,15,2,2888,Clear,0
+Vistara,MAA,BOM,6,6,2644,Fog,1
+SpiceJet,BOM,BOM,16,1,2403,Fog,1
+Air India,BLR,MAA,3,1,1975,Clear,0
+SpiceJet,MAA,BOM,11,0,2413,Rain,1
+Vistara,BLR,BOM,12,3,1257,Rain,0
+Vistara,HYD,DEL,3,5,1982,Rain,1
+Indigo,BLR,BOM,20,5,2232,Rain,1
+Air India,DEL,MAA,0,4,1904,Clear,0
+SpiceJet,DEL,HYD,0,3,1001,Clear,0
+Indigo,MAA,HYD,6,5,2833,Fog,1
+Air India,BLR,HYD,8,3,1120,Fog,0
+Indigo,MAA,MAA,0,1,1187,Clear,0
+Vistara,BOM,HYD,15,6,2219,Fog,1
+Air India,DEL,DEL,17,6,1628,Clear,0
+Indigo,MAA,MAA,21,6,2524,Rain,1
+Indigo,BOM,MAA,14,1,2542,Clear,0
+SpiceJet,MAA,MAA,5,4,1175,Clear,0
+Indigo,BLR,BOM,1,6,465,Fog,1
+Air India,BLR,BOM,8,1,1473,Clear,0
+Air India,BLR,BOM,3,3,856,Rain,0
+SpiceJet,BLR,BLR,12,6,1497,Rain,1
+Air India,HYD,DEL,22,0,2514,Fog,1
+Vistara,BOM,MAA,21,4,1008,Fog,1
+Air India,BOM,MAA,10,0,1017,Clear,0
+Air India,BLR,BOM,12,3,1903,Fog,1
+Indigo,HYD,MAA,10,4,2444,Rain,1
+Indigo,BLR,MAA,18,0,2751,Fog,1
+Air India,HYD,HYD,7,4,1400,Fog,0
+SpiceJet,BLR,MAA,6,3,2319,Rain,1
+Indigo,DEL,BLR,15,5,1560,Clear,0
+SpiceJet,DEL,BOM,2,6,590,Clear,0
+Air India,MAA,DEL,16,4,2483,Fog,1
+Air India,BLR,DEL,17,6,2714,Rain,1
+Vistara,BOM,HYD,14,6,2895,Rain,1
+Indigo,MAA,DEL,16,5,2595,Rain,1
+Air India,DEL,DEL,10,3,1537,Clear,0
+Vistara,BLR,BOM,4,4,2417,Rain,1
+Indigo,MAA,BOM,15,4,1045,Rain,0
+Air India,BLR,BLR,14,5,2676,Clear,0
+Air India,DEL,HYD,9,1,1497,Rain,0
+Indigo,MAA,DEL,13,5,998,Clear,0
+Indigo,DEL,BLR,1,5,2621,Fog,1
+Indigo,HYD,HYD,15,5,823,Fog,1
+Air India,DEL,DEL,18,3,2145,Fog,1
+Air India,BLR,DEL,7,2,2566,Fog,1
+Vistara,BOM,BOM,14,5,1323,Fog,1
+SpiceJet,DEL,MAA,9,4,2860,Clear,0
+Indigo,BOM,HYD,4,0,2310,Clear,0
+Air India,HYD,DEL,19,1,763,Clear,0
+Air India,MAA,HYD,15,5,1964,Rain,1
+Indigo,MAA,BLR,20,5,750,Fog,1
+SpiceJet,BOM,BLR,21,1,1719,Rain,1
+Indigo,MAA,MAA,11,5,2215,Rain,1
+SpiceJet,DEL,DEL,22,4,1223,Rain,1
+Air India,BOM,BOM,12,2,2826,Fog,1
+SpiceJet,BLR,DEL,8,5,615,Rain,1
+Vistara,DEL,HYD,16,1,970,Fog,0
+Air India,DEL,BLR,19,5,997,Fog,1
+Vistara,DEL,HYD,11,3,1292,Fog,0
+Indigo,BLR,MAA,4,4,1676,Rain,1
+Indigo,HYD,BLR,23,4,1562,Fog,1
+Indigo,MAA,BOM,11,2,1427,Fog,0
+SpiceJet,BOM,BLR,0,3,1206,Clear,0
+Air India,HYD,DEL,19,3,1352,Rain,1
+Indigo,BOM,DEL,15,2,388,Clear,0
+Indigo,MAA,BLR,11,6,2722,Clear,0
+Air India,BLR,MAA,8,6,1886,Rain,1
+Indigo,DEL,DEL,12,0,663,Clear,0
+Vistara,DEL,DEL,16,6,2494,Fog,1
+Air India,BLR,BOM,16,5,613,Clear,0
+Air India,HYD,BLR,3,3,847,Clear,0
+Air India,HYD,DEL,13,0,1095,Fog,1
+Vistara,BOM,MAA,18,0,1829,Clear,1
+Air India,BLR,HYD,6,4,1809,Fog,1
+Vistara,HYD,BLR,2,5,2448,Rain,1
+Air India,BLR,BOM,0,4,406,Clear,0
+SpiceJet,MAA,DEL,11,1,1156,Rain,0
+Indigo,DEL,MAA,14,6,590,Clear,0
+SpiceJet,DEL,BLR,10,4,1672,Fog,1
+Indigo,DEL,MAA,9,3,916,Clear,0
+Vistara,BLR,MAA,1,3,2056,Rain,1
+SpiceJet,BLR,BOM,3,5,2935,Fog,1
+Air India,BOM,BLR,16,0,1550,Fog,1
+Indigo,DEL,DEL,16,3,2943,Rain,1
+Indigo,BOM,BOM,7,6,1276,Rain,1
+SpiceJet,DEL,DEL,22,4,2336,Clear,1
+Vistara,BOM,HYD,13,6,1911,Clear,0
+SpiceJet,BOM,MAA,23,4,2090,Fog,1
+Vistara,MAA,HYD,3,5,1167,Rain,1
+Vistara,BOM,MAA,5,6,457,Rain,1
+Indigo,BLR,BOM,18,4,627,Clear,0
+SpiceJet,BOM,DEL,23,6,2980,Clear,1
+SpiceJet,DEL,DEL,3,2,1777,Fog,1
+Vistara,BOM,BOM,2,5,2674,Rain,1
+SpiceJet,HYD,BLR,19,5,2855,Rain,1
+Air India,DEL,HYD,5,3,1169,Rain,0
+Air India,HYD,HYD,22,5,1430,Rain,1
+SpiceJet,DEL,DEL,6,1,540,Clear,0
+SpiceJet,BLR,DEL,13,3,2782,Clear,0
+Vistara,BLR,DEL,11,3,1687,Clear,0
+Air India,BLR,BOM,15,6,2048,Fog,1
+Air India,HYD,BLR,19,2,1856,Rain,1
+Indigo,MAA,HYD,7,3,1990,Clear,0
+Vistara,DEL,MAA,22,0,1862,Rain,1
+Indigo,BLR,BOM,1,4,2936,Clear,0
+Air India,DEL,HYD,12,4,712,Fog,0
+Vistara,HYD,BLR,7,5,2258,Clear,0
+SpiceJet,MAA,BOM,20,6,868,Fog,1
+Vistara,HYD,HYD,19,2,1954,Rain,1
+SpiceJet,DEL,BOM,15,4,1899,Clear,0
+SpiceJet,MAA,HYD,3,0,2831,Clear,0
+Vistara,MAA,HYD,15,2,450,Clear,0
+SpiceJet,HYD,BLR,19,1,2572,Rain,1
+Indigo,BLR,MAA,5,4,1583,Fog,1
+Air India,DEL,BLR,3,3,555,Fog,0
+SpiceJet,BOM,HYD,15,0,2408,Clear,0
+Indigo,BOM,BOM,22,6,2095,Rain,1
+SpiceJet,HYD,BLR,22,6,2743,Fog,1
+Air India,DEL,MAA,20,0,1720,Fog,1
+Indigo,DEL,HYD,12,4,1485,Fog,0
+Air India,HYD,BLR,4,5,2727,Fog,1
+Air India,DEL,BLR,14,1,648,Fog,0
+Indigo,BLR,BLR,7,3,2378,Clear,0
+Indigo,HYD,BLR,6,1,2418,Clear,0
+Indigo,BLR,BOM,13,1,696,Clear,0
+Vistara,DEL,MAA,6,4,2349,Fog,1
+Indigo,HYD,MAA,21,3,2909,Fog,1
+Indigo,DEL,HYD,6,4,1458,Fog,0
+Indigo,HYD,DEL,22,4,445,Clear,0
+Indigo,DEL,BOM,17,5,2526,Fog,1
+SpiceJet,BLR,HYD,9,0,563,Clear,0
+Vistara,BLR,HYD,17,6,1634,Fog,1
+Air India,DEL,BLR,13,5,503,Clear,0
+Indigo,HYD,DEL,9,6,2134,Rain,1
+SpiceJet,BOM,DEL,6,5,2406,Fog,1
+SpiceJet,BLR,BOM,6,4,1287,Fog,0
+SpiceJet,BLR,DEL,6,5,1647,Clear,0
+Air India,BOM,HYD,4,6,2514,Fog,1
+Indigo,DEL,DEL,0,5,1660,Clear,0
+Vistara,HYD,DEL,13,2,2026,Clear,0
+Vistara,DEL,MAA,17,3,2589,Rain,1
+SpiceJet,MAA,HYD,12,0,2280,Rain,1
+Air India,BLR,DEL,7,6,1989,Fog,1
+Air India,MAA,DEL,7,3,1207,Fog,0
+Air India,BLR,BLR,9,0,1483,Clear,0
+Vistara,BLR,DEL,16,2,1558,Clear,0
+SpiceJet,MAA,DEL,5,4,1776,Clear,0
+Indigo,MAA,MAA,14,6,498,Clear,0
+Vistara,DEL,HYD,14,0,1800,Fog,1
+SpiceJet,MAA,BOM,15,0,1356,Rain,1
+SpiceJet,DEL,HYD,7,0,2755,Fog,1
+Indigo,DEL,BLR,18,2,1412,Fog,1
+Indigo,DEL,HYD,19,3,2568,Fog,1
+Indigo,BLR,DEL,14,2,1560,Rain,1
+Air India,BLR,BLR,2,0,1483,Fog,1
+Indigo,MAA,HYD,5,5,2155,Rain,1
+SpiceJet,BLR,BLR,7,0,1613,Clear,0
+Indigo,MAA,BOM,15,5,2202,Fog,1
+SpiceJet,BLR,HYD,14,4,2901,Clear,0
+Vistara,HYD,DEL,12,2,877,Clear,0
+Air India,HYD,BLR,19,5,2880,Clear,1
+Vistara,MAA,MAA,14,2,634,Fog,0
+Vistara,BLR,BLR,17,1,1320,Clear,0
+SpiceJet,BLR,MAA,12,3,2593,Fog,1
+Vistara,DEL,DEL,23,1,1646,Clear,1
+SpiceJet,BOM,BOM,7,5,2262,Fog,1
+Indigo,MAA,MAA,13,1,910,Fog,0
+Indigo,BOM,BOM,10,6,628,Fog,1
+SpiceJet,BOM,BLR,5,3,846,Clear,0
+Indigo,MAA,DEL,23,5,638,Fog,1
+Air India,BLR,MAA,0,4,1106,Clear,0
+Vistara,MAA,BLR,1,4,1333,Rain,0
+Air India,BOM,HYD,12,3,729,Clear,0
+Vistara,BLR,BLR,0,3,1830,Clear,0
+Indigo,HYD,BOM,23,5,1105,Fog,1
+Air India,MAA,DEL,23,2,1996,Clear,1
+Indigo,MAA,DEL,3,6,2959,Rain,1
+Vistara,BLR,BLR,23,5,1912,Fog,1
+SpiceJet,HYD,HYD,22,2,2382,Clear,1
+SpiceJet,HYD,BOM,1,2,2298,Clear,0
+Air India,BLR,BLR,20,2,856,Fog,1
+Indigo,DEL,BLR,19,5,1985,Fog,1
+Indigo,MAA,DEL,15,0,790,Clear,0
+Air India,MAA,BOM,2,0,1903,Clear,0
+SpiceJet,BOM,HYD,16,4,553,Fog,0
+Vistara,BLR,DEL,4,0,316,Fog,1
+Air India,BOM,BLR,7,0,560,Rain,1
+Vistara,BOM,DEL,11,2,2148,Rain,1
+SpiceJet,HYD,DEL,22,2,1579,Rain,1
+Indigo,MAA,MAA,11,3,2186,Fog,1
+SpiceJet,BOM,DEL,0,2,1747,Fog,1
+Air India,HYD,DEL,0,5,800,Fog,1
+Indigo,BLR,BOM,14,3,1315,Clear,0
+Air India,BOM,DEL,16,6,2633,Fog,1
+Air India,MAA,HYD,1,3,2354,Clear,0
+SpiceJet,BOM,BLR,16,0,1522,Fog,1
+Air India,BLR,BOM,19,2,2339,Fog,1
+SpiceJet,BOM,DEL,8,0,1985,Clear,0
+Indigo,MAA,HYD,11,2,2399,Fog,1
+SpiceJet,HYD,BLR,3,0,2590,Fog,1
+Indigo,MAA,BOM,12,6,1542,Fog,1
+SpiceJet,HYD,HYD,3,0,2865,Rain,1
+Vistara,DEL,DEL,6,0,408,Fog,1
+Vistara,MAA,MAA,13,5,1220,Clear,0
+Air India,MAA,MAA,8,6,365,Clear,0
+SpiceJet,BLR,BOM,22,4,501,Clear,0
+SpiceJet,BOM,HYD,0,6,2117,Fog,1
+Indigo,HYD,BLR,0,0,513,Clear,0
+Air India,HYD,HYD,19,1,2415,Rain,1
+SpiceJet,BLR,MAA,3,1,626,Clear,0
+Air India,BLR,BOM,0,1,1373,Fog,0
+Vistara,BOM,DEL,21,5,1340,Rain,1
+SpiceJet,BOM,HYD,9,3,822,Clear,0
+SpiceJet,MAA,MAA,1,0,1287,Rain,1
+Air India,DEL,BLR,20,6,1303,Clear,0
+SpiceJet,BOM,BOM,23,1,803,Fog,1
+Air India,BLR,DEL,14,5,1548,Rain,1
+SpiceJet,BOM,HYD,2,3,1055,Clear,0
+Indigo,HYD,BLR,22,1,1641,Clear,1
+Air India,DEL,DEL,8,2,2820,Rain,1
+SpiceJet,MAA,MAA,16,4,2167,Rain,1
+Vistara,HYD,MAA,20,0,2214,Rain,1
+SpiceJet,HYD,BLR,12,4,2888,Rain,1
+Vistara,DEL,MAA,2,4,1681,Clear,0
+Vistara,MAA,BOM,3,2,1806,Clear,0
+Indigo,BLR,BLR,3,2,1752,Clear,0
+Air India,MAA,MAA,10,2,1820,Fog,1
+SpiceJet,BOM,HYD,6,3,2819,Rain,1
+Indigo,HYD,MAA,10,1,1894,Clear,0
+SpiceJet,BOM,BOM,23,6,2187,Rain,1
+Vistara,BLR,DEL,10,0,1623,Rain,1
+Air India,BOM,DEL,9,2,2431,Clear,0
+SpiceJet,MAA,MAA,4,5,2724,Rain,1
+SpiceJet,BOM,DEL,12,0,1952,Rain,1
+Vistara,BLR,MAA,11,6,1643,Rain,1
+SpiceJet,BLR,BOM,9,0,2551,Rain,1
+SpiceJet,BLR,DEL,6,0,1678,Rain,1
+Vistara,MAA,HYD,18,2,1308,Clear,0
+Indigo,BLR,MAA,18,2,1617,Clear,1
+Vistara,HYD,DEL,18,1,2851,Rain,1
+Indigo,BLR,BOM,11,6,838,Rain,1
+Air India,BOM,BOM,19,2,316,Rain,1
+Indigo,BOM,HYD,21,2,874,Fog,1
+Indigo,BOM,BOM,14,0,2102,Rain,1
+Air India,MAA,BOM,4,1,2923,Fog,1
+Indigo,BOM,DEL,23,4,1362,Fog,1
+Vistara,MAA,MAA,13,2,429,Fog,0
+Indigo,MAA,BLR,11,5,2462,Clear,0
+Air India,BLR,BOM,20,2,1773,Fog,1
+Vistara,HYD,BOM,10,4,1249,Rain,0
+Air India,BLR,BLR,4,0,1368,Rain,1
+Air India,BLR,BOM,15,6,515,Clear,0
+SpiceJet,MAA,DEL,17,1,1923,Clear,0
+SpiceJet,MAA,DEL,11,0,1738,Rain,1
+Air India,BOM,BLR,4,6,1302,Clear,0
+Air India,BOM,BOM,15,3,2612,Clear,0
+Air India,BLR,BOM,11,2,2246,Fog,1
+SpiceJet,DEL,MAA,22,6,1763,Fog,1
+SpiceJet,DEL,BOM,1,5,916,Clear,0
+Indigo,BOM,DEL,5,6,2169,Rain,1
+Indigo,DEL,HYD,22,3,600,Fog,1
+Air India,BOM,HYD,20,2,1284,Rain,1
+Vistara,MAA,HYD,3,3,1494,Clear,0
+Vistara,BLR,HYD,12,4,705,Rain,0
+SpiceJet,HYD,BOM,9,2,460,Rain,0
+SpiceJet,BLR,BOM,16,5,2118,Rain,1
+SpiceJet,BOM,MAA,13,2,1875,Rain,1
+Air India,BOM,BOM,23,3,325,Clear,0
+Vistara,BLR,HYD,14,1,382,Clear,0
+Indigo,BOM,BLR,7,3,472,Fog,0
+Air India,DEL,BLR,22,2,1298,Fog,1
+Indigo,DEL,DEL,23,2,2008,Fog,1
+Indigo,BOM,DEL,17,6,305,Fog,1
+Air India,BOM,BOM,2,1,824,Rain,0
+Indigo,DEL,BLR,16,0,2410,Fog,1
+Vistara,BOM,HYD,23,1,2345,Fog,1
+Indigo,BOM,HYD,23,0,1060,Rain,1
+Vistara,BLR,HYD,6,5,504,Clear,0
+Vistara,HYD,BOM,12,2,1196,Fog,0
+Vistara,DEL,BOM,15,6,2088,Clear,0
+SpiceJet,BLR,MAA,4,4,2387,Fog,1
+Indigo,HYD,HYD,3,4,1488,Clear,0
+Air India,BOM,HYD,9,3,2335,Fog,1
+Air India,BOM,BOM,12,1,1852,Clear,0
+Indigo,BLR,BOM,9,1,1176,Clear,0
+SpiceJet,BOM,MAA,13,4,1124,Fog,0
+SpiceJet,MAA,MAA,21,0,2745,Clear,1
+Vistara,BLR,DEL,11,1,1782,Fog,1
+Indigo,HYD,BLR,0,0,2116,Fog,1
+Indigo,BLR,HYD,20,0,2981,Rain,1
+Air India,DEL,HYD,19,0,1401,Fog,1
+Indigo,BLR,MAA,19,0,1138,Fog,1
+SpiceJet,BOM,MAA,6,6,899,Fog,1
+Indigo,BOM,DEL,8,3,2972,Fog,1
+Air India,MAA,BLR,7,3,2261,Rain,1
+Vistara,MAA,DEL,12,6,1237,Rain,1
+Air India,MAA,BLR,13,4,724,Rain,0
+Air India,HYD,HYD,11,3,2734,Rain,1
+Vistara,MAA,DEL,7,5,2970,Clear,0
+Air India,HYD,MAA,20,6,2437,Fog,1
+Air India,MAA,DEL,21,1,2732,Rain,1
+Indigo,HYD,DEL,17,5,1296,Fog,1
+Indigo,BLR,HYD,15,6,2994,Rain,1
+Vistara,BLR,MAA,10,3,1567,Fog,1
+Indigo,BOM,MAA,15,1,721,Clear,0
+Indigo,HYD,BOM,13,1,1505,Rain,1
+Air India,DEL,BOM,2,0,1957,Clear,0
+SpiceJet,BOM,BOM,20,4,2400,Clear,1
+Indigo,BLR,HYD,1,0,1313,Fog,1
+SpiceJet,HYD,DEL,2,6,984,Rain,1
+Indigo,MAA,MAA,3,0,2526,Clear,0
+Indigo,DEL,MAA,21,5,592,Fog,1
+Vistara,BLR,DEL,4,3,2722,Fog,1
+Vistara,BOM,MAA,9,5,1377,Fog,1
+Vistara,HYD,DEL,19,3,315,Clear,0
+SpiceJet,DEL,HYD,1,5,475,Fog,1
+Air India,HYD,HYD,11,1,1863,Fog,1
+Indigo,MAA,HYD,4,3,1729,Fog,1
+Indigo,BOM,DEL,4,3,1790,Clear,0
+Indigo,HYD,DEL,22,5,2203,Fog,1
+SpiceJet,BLR,BLR,0,2,428,Clear,0
+Vistara,BOM,MAA,3,1,1183,Fog,0
+Air India,BLR,MAA,20,6,1567,Clear,1
+SpiceJet,HYD,BLR,23,1,725,Clear,0
+Vistara,BOM,BLR,11,6,2701,Rain,1
+SpiceJet,BLR,HYD,11,2,1049,Rain,0
+Air India,MAA,BLR,15,5,1043,Rain,1
+Vistara,MAA,DEL,23,5,1326,Clear,0
+SpiceJet,HYD,BOM,16,1,778,Fog,0
+Air India,BOM,DEL,20,5,1275,Fog,1
+Indigo,DEL,BLR,9,4,343,Clear,0
+Air India,BOM,MAA,16,4,2502,Fog,1
+Indigo,MAA,DEL,16,6,1246,Clear,0
+SpiceJet,BLR,MAA,17,2,1859,Fog,1
+Vistara,DEL,DEL,1,3,2239,Clear,0
+Vistara,HYD,MAA,3,4,398,Rain,0
+SpiceJet,DEL,DEL,18,6,470,Rain,1
+Vistara,HYD,MAA,10,5,447,Fog,1
+Vistara,DEL,BOM,16,2,2470,Fog,1
+Indigo,HYD,HYD,11,6,411,Fog,1
+SpiceJet,HYD,DEL,1,6,1322,Fog,1
+Air India,DEL,BOM,5,4,367,Rain,0
+Indigo,DEL,HYD,8,0,1127,Rain,1
+SpiceJet,HYD,DEL,4,2,2052,Clear,0
+Indigo,MAA,BOM,19,1,1931,Fog,1
+Air India,DEL,BOM,20,6,1609,Rain,1
+Air India,BOM,BOM,8,4,2577,Clear,0
+SpiceJet,BLR,BLR,22,1,459,Clear,0
+Air India,HYD,MAA,7,2,2084,Clear,0
+Indigo,HYD,HYD,19,4,2108,Rain,1
+Air India,BLR,MAA,7,1,2533,Clear,0
+Indigo,MAA,MAA,21,3,1313,Fog,1
+Indigo,BLR,MAA,20,6,1176,Clear,0
+Air India,DEL,BOM,22,3,851,Clear,0
+SpiceJet,BLR,MAA,5,0,1475,Rain,1
+Vistara,HYD,BLR,2,5,1463,Clear,0
+Air India,BLR,DEL,4,2,1690,Rain,1
+Indigo,BOM,BOM,8,5,1451,Rain,1
+Indigo,DEL,HYD,6,5,2494,Fog,1
+Air India,BLR,DEL,3,1,1608,Clear,0
+SpiceJet,HYD,DEL,6,0,1792,Fog,1
+SpiceJet,DEL,DEL,4,2,1541,Fog,1
+Indigo,HYD,MAA,10,3,735,Clear,0
+Indigo,MAA,MAA,14,5,1031,Clear,0
+SpiceJet,BOM,BOM,1,1,1468,Rain,0
+Vistara,MAA,MAA,12,5,2164,Clear,0
+Air India,BOM,MAA,21,4,1600,Rain,1
+Indigo,BLR,MAA,15,3,2077,Fog,1
+Indigo,DEL,BOM,6,5,359,Fog,1
+SpiceJet,BLR,BOM,7,4,1933,Rain,1
+Air India,BOM,BLR,5,4,2751,Clear,0
+SpiceJet,BOM,BLR,23,1,1437,Clear,0
+Air India,BOM,BLR,6,1,1818,Rain,1
+Air India,HYD,BLR,17,4,2962,Fog,1
+Air India,DEL,DEL,21,0,635,Rain,1
+Indigo,BLR,DEL,21,5,1130,Clear,0
+Vistara,BLR,BLR,19,4,1892,Clear,1
+SpiceJet,MAA,BLR,6,4,584,Rain,0
+Vistara,BOM,HYD,2,1,2476,Clear,0
+SpiceJet,BOM,DEL,4,5,2215,Fog,1
+Air India,BOM,HYD,0,2,2301,Rain,1
+Indigo,BLR,HYD,14,3,2662,Fog,1
+Vistara,MAA,MAA,2,1,1259,Fog,0
+Indigo,HYD,BOM,7,5,1921,Rain,1
+SpiceJet,DEL,DEL,8,5,370,Rain,1
+Indigo,HYD,BLR,14,6,2692,Clear,0
+Indigo,BLR,BLR,9,0,1421,Clear,0
+Vistara,BOM,BOM,1,3,1623,Rain,1
+Air India,DEL,DEL,19,1,2523,Rain,1
+Indigo,BLR,BLR,4,1,1183,Clear,0
+Air India,BLR,BLR,18,2,1398,Clear,0
+SpiceJet,BLR,MAA,12,6,442,Clear,0
+Indigo,DEL,HYD,10,6,1346,Rain,1
+Vistara,DEL,BLR,0,0,2528,Rain,1
+SpiceJet,MAA,DEL,21,6,1368,Clear,0
+SpiceJet,MAA,BOM,14,0,391,Fog,1
+Vistara,HYD,MAA,17,5,2381,Fog,1
+Indigo,DEL,DEL,15,5,977,Clear,0
+Indigo,DEL,MAA,8,1,681,Rain,0
+SpiceJet,DEL,HYD,0,2,2003,Rain,1
+Indigo,MAA,BLR,10,1,1265,Fog,0
+Air India,BLR,DEL,8,6,1479,Clear,0
+Vistara,BOM,BOM,22,4,2734,Fog,1
+Air India,MAA,HYD,10,5,2882,Fog,1
+Indigo,DEL,HYD,12,4,2547,Clear,0
+SpiceJet,MAA,MAA,1,6,2622,Fog,1
+Vistara,HYD,HYD,13,2,800,Rain,0
+Indigo,DEL,DEL,5,1,758,Fog,0
+Indigo,HYD,MAA,7,5,349,Clear,0
+SpiceJet,DEL,HYD,17,2,1269,Rain,0
+SpiceJet,MAA,BOM,15,1,1287,Rain,0
+Air India,BLR,DEL,20,1,831,Fog,1
+Vistara,BOM,BOM,11,4,1303,Rain,0
+Vistara,HYD,BOM,10,3,2975,Clear,0
+SpiceJet,MAA,MAA,5,6,1415,Fog,1
+Air India,BLR,BLR,2,0,1779,Rain,1
+Vistara,MAA,MAA,13,5,638,Clear,0
+SpiceJet,HYD,DEL,1,0,1958,Fog,1
+Indigo,BOM,DEL,10,2,2176,Clear,0
+Vistara,MAA,MAA,21,0,2173,Rain,1
+Air India,DEL,BLR,2,4,2351,Fog,1
+Air India,BLR,MAA,17,3,2004,Fog,1
+Air India,MAA,DEL,0,5,580,Rain,1
+Indigo,BLR,BLR,23,6,1613,Clear,1
+Vistara,DEL,DEL,0,1,2420,Rain,1
+Vistara,BOM,BLR,11,1,1460,Fog,0
+Indigo,BOM,BLR,14,6,1270,Fog,1
+Vistara,DEL,MAA,4,4,1297,Rain,0
+Indigo,BLR,MAA,5,5,1716,Clear,0
+Indigo,MAA,MAA,15,0,507,Rain,1
+Indigo,DEL,BLR,11,6,559,Clear,0
+Air India,HYD,BLR,11,1,1229,Clear,0
+Vistara,BLR,DEL,2,0,562,Fog,1
+Indigo,BOM,BOM,22,4,1082,Clear,0
+Vistara,DEL,MAA,1,1,804,Fog,0
+Air India,BOM,DEL,6,2,1873,Clear,0
+Indigo,BLR,DEL,1,3,502,Clear,0
+SpiceJet,BOM,HYD,20,0,2059,Fog,1
+Air India,DEL,MAA,6,6,2313,Clear,0
+SpiceJet,BLR,DEL,10,5,2399,Rain,1
+Vistara,HYD,HYD,10,0,1679,Clear,0
+Vistara,DEL,MAA,13,0,2710,Fog,1
+Air India,MAA,BLR,2,0,344,Fog,1
+Vistara,DEL,HYD,13,6,1701,Rain,1
+SpiceJet,BLR,BLR,10,4,1088,Clear,0
+Indigo,DEL,BOM,3,4,1735,Rain,1
+Indigo,HYD,BOM,16,5,2489,Clear,0
+Indigo,HYD,BOM,15,4,2384,Rain,1
+Air India,MAA,BOM,2,6,2392,Fog,1
+Vistara,BOM,DEL,9,5,1955,Fog,1
+SpiceJet,BLR,BOM,20,5,1369,Rain,1
+Vistara,BLR,DEL,14,4,1975,Clear,0
+Vistara,BOM,DEL,7,1,2912,Clear,0
+Vistara,HYD,MAA,17,4,600,Fog,0
+Indigo,HYD,DEL,2,1,587,Clear,0
+SpiceJet,DEL,DEL,6,2,1085,Rain,0
+SpiceJet,MAA,BOM,9,4,2616,Rain,1
+Vistara,MAA,DEL,19,2,2928,Clear,1
+Indigo,MAA,BLR,8,4,1565,Fog,1
+Indigo,DEL,BOM,13,2,2105,Fog,1
+SpiceJet,MAA,HYD,22,3,2701,Fog,1
+Indigo,BOM,BOM,13,2,2119,Fog,1
+Indigo,DEL,DEL,10,1,370,Fog,0
+Indigo,BOM,BLR,0,0,1134,Rain,1
+Air India,DEL,BOM,3,5,2760,Clear,0
+Vistara,MAA,BLR,5,2,911,Rain,0
+SpiceJet,BOM,HYD,21,0,2962,Fog,1
+SpiceJet,BOM,HYD,21,6,1716,Fog,1
+Air India,BOM,MAA,4,3,2876,Clear,0
+Vistara,DEL,MAA,2,3,1628,Clear,0
+SpiceJet,BLR,BOM,1,6,490,Clear,0
+Indigo,MAA,MAA,2,6,2047,Rain,1
+SpiceJet,BOM,BLR,8,6,2425,Clear,0
+Indigo,BLR,MAA,18,1,1881,Rain,1
+Air India,MAA,BLR,18,6,1928,Fog,1
+Indigo,MAA,MAA,16,1,1188,Rain,0
+SpiceJet,BOM,MAA,17,2,316,Clear,0
+SpiceJet,BOM,MAA,10,4,1114,Rain,0
+SpiceJet,DEL,DEL,11,6,1897,Rain,1
+Air India,BLR,DEL,2,6,2781,Rain,1
+Air India,BLR,MAA,17,3,1366,Clear,0
+Vistara,BOM,BLR,23,0,2559,Rain,1
+SpiceJet,MAA,BOM,5,4,2550,Clear,0
+Indigo,BOM,HYD,6,3,2325,Rain,1
+Air India,MAA,DEL,0,2,408,Rain,0
+SpiceJet,MAA,MAA,5,6,583,Rain,1
+SpiceJet,BOM,HYD,17,3,2260,Clear,0
+Air India,HYD,DEL,12,1,1929,Clear,0
+Vistara,BLR,BOM,21,0,1036,Clear,0
+Air India,MAA,BLR,18,0,1441,Fog,1
+Air India,MAA,MAA,6,1,1231,Clear,0
+Indigo,HYD,BOM,18,6,902,Rain,1
+Indigo,DEL,DEL,8,6,1663,Fog,1
+Vistara,HYD,MAA,2,4,2124,Clear,0
+SpiceJet,HYD,HYD,22,1,790,Clear,0
+Air India,MAA,BLR,11,6,2366,Fog,1
+Vistara,BLR,DEL,19,0,1498,Fog,1
+Indigo,HYD,BLR,23,6,1941,Clear,1
+Air India,DEL,MAA,17,2,1100,Fog,0
+SpiceJet,BOM,BOM,7,6,1059,Rain,1
+Indigo,HYD,BLR,8,4,1465,Rain,0
+Indigo,HYD,HYD,12,5,1786,Rain,1
+Indigo,DEL,DEL,7,3,2645,Clear,0
+Vistara,BLR,HYD,21,5,1793,Rain,1
+SpiceJet,HYD,BLR,9,2,1004,Fog,0
+Air India,HYD,BOM,16,5,1114,Rain,1
+Vistara,BLR,BOM,6,6,1102,Fog,1
+Vistara,DEL,HYD,16,4,672,Rain,0
+Vistara,HYD,MAA,22,0,1791,Fog,1
+Indigo,BLR,MAA,17,0,1761,Rain,1
+SpiceJet,HYD,BOM,23,2,2790,Rain,1
+Vistara,BOM,HYD,1,5,2489,Rain,1
+Air India,MAA,HYD,2,4,2749,Fog,1
+SpiceJet,BOM,HYD,18,3,1122,Fog,1
+Air India,HYD,BLR,0,6,521,Rain,1
+SpiceJet,DEL,MAA,20,5,1687,Fog,1
+Air India,MAA,MAA,20,5,1293,Fog,1
+Indigo,BOM,BLR,9,3,1511,Clear,0
+Vistara,BLR,DEL,20,1,2460,Rain,1
+Air India,DEL,BLR,13,6,1504,Fog,1
+SpiceJet,BOM,HYD,12,2,2225,Fog,1
+Vistara,BLR,BLR,8,6,897,Fog,1
+Vistara,HYD,HYD,5,4,784,Fog,0
+SpiceJet,BLR,BOM,5,2,2898,Clear,0
+Air India,BOM,HYD,18,3,1966,Fog,1
+Indigo,BOM,MAA,20,4,2350,Fog,1
+Indigo,HYD,BLR,9,0,1801,Clear,0
+Air India,BLR,HYD,22,0,961,Rain,1
+Vistara,BLR,DEL,2,6,2414,Rain,1
+Vistara,HYD,BOM,17,4,1854,Clear,0
+Vistara,BLR,DEL,20,2,2319,Rain,1
+Vistara,HYD,DEL,18,2,1641,Rain,1
+Air India,DEL,DEL,4,0,2445,Clear,0
+Vistara,BOM,BOM,10,0,1380,Fog,1
+SpiceJet,DEL,BOM,9,3,387,Clear,0
+Vistara,MAA,BOM,16,4,2718,Clear,0
+Indigo,MAA,BOM,3,2,2722,Clear,0
+Vistara,MAA,DEL,20,3,351,Clear,0
+Air India,HYD,MAA,17,2,2047,Clear,0
+Indigo,BLR,MAA,17,0,340,Fog,1
+Air India,DEL,BOM,0,4,2438,Rain,1
+Air India,DEL,BLR,13,1,338,Clear,0
+Indigo,DEL,HYD,7,4,2968,Fog,1
+Air India,DEL,BLR,1,5,2451,Clear,0
+Air India,MAA,BLR,18,1,2390,Fog,1
+Vistara,DEL,BLR,14,6,508,Rain,1
+SpiceJet,BLR,MAA,1,6,899,Fog,1
+Air India,MAA,HYD,3,3,904,Fog,0
+Air India,DEL,BLR,0,1,2009,Rain,1
+Air India,HYD,BOM,18,1,2823,Rain,1
+Vistara,BOM,MAA,20,3,2456,Fog,1
+SpiceJet,BOM,BOM,9,4,513,Clear,0
+Indigo,BOM,BOM,0,3,1927,Clear,0
+Vistara,MAA,BLR,19,5,2016,Rain,1
+Vistara,DEL,BOM,21,0,2756,Clear,1
+SpiceJet,MAA,HYD,14,6,1876,Rain,1
+SpiceJet,BLR,BOM,3,0,2980,Fog,1
+Vistara,HYD,BLR,6,6,2424,Fog,1
+Indigo,HYD,BOM,6,1,2442,Clear,0
+Vistara,BOM,MAA,21,3,568,Rain,1
+SpiceJet,BOM,MAA,17,3,2708,Clear,0
+Indigo,BOM,MAA,12,3,2877,Clear,0
+SpiceJet,DEL,DEL,9,5,982,Fog,1
+Indigo,BLR,MAA,23,5,461,Clear,0
+Air India,BLR,MAA,7,4,764,Fog,0
+SpiceJet,BLR,DEL,9,2,1122,Rain,0
+SpiceJet,BLR,MAA,13,6,2304,Clear,0
+Vistara,BOM,BLR,13,2,2895,Fog,1
+SpiceJet,HYD,MAA,19,2,2399,Clear,1
+SpiceJet,BOM,MAA,21,6,787,Rain,1
+Air India,BLR,DEL,10,4,2439,Clear,0
+SpiceJet,BOM,BLR,5,3,950,Clear,0
+Air India,BLR,BOM,20,2,2704,Fog,1
+Air India,MAA,HYD,0,3,2055,Rain,1
+Air India,HYD,BLR,18,1,1934,Rain,1
+Air India,MAA,BOM,6,2,2071,Rain,1
+Indigo,DEL,BLR,23,1,1018,Clear,0
+Vistara,BOM,BOM,17,4,1467,Fog,0
+Indigo,DEL,BOM,2,0,498,Clear,0
+SpiceJet,BOM,BLR,19,5,1646,Clear,1
+Indigo,MAA,DEL,10,6,2122,Clear,0
+Indigo,BLR,BLR,4,4,1655,Rain,1
+SpiceJet,BLR,BLR,18,4,2564,Fog,1
+SpiceJet,BOM,BOM,20,4,2024,Rain,1
+SpiceJet,BLR,HYD,23,2,2903,Clear,1
+Indigo,MAA,BOM,23,1,1102,Clear,0
+Indigo,BLR,MAA,1,5,1000,Fog,1
+SpiceJet,MAA,BLR,21,2,802,Rain,1
+Vistara,DEL,BLR,3,0,768,Clear,0
+Vistara,MAA,DEL,9,6,2309,Clear,0
+Air India,HYD,BOM,1,6,2274,Fog,1
+SpiceJet,HYD,DEL,7,5,2029,Clear,0
+Air India,HYD,BLR,0,6,2713,Rain,1
+Vistara,BOM,BOM,5,6,2236,Rain,1
+Air India,BOM,BOM,10,4,923,Clear,0
+SpiceJet,BOM,MAA,9,3,2908,Clear,0
+SpiceJet,MAA,MAA,12,0,1266,Clear,0
+SpiceJet,BOM,HYD,0,1,962,Fog,0
+Indigo,DEL,MAA,1,0,1050,Fog,1
+Air India,HYD,BOM,2,2,2172,Rain,1
+Vistara,MAA,MAA,8,6,1718,Rain,1
+Vistara,HYD,HYD,4,3,1398,Clear,0
+Vistara,BOM,BLR,9,2,682,Clear,0
+Indigo,MAA,MAA,9,5,1693,Clear,0
+Indigo,BLR,BOM,11,4,2656,Fog,1
+SpiceJet,DEL,BLR,17,6,1952,Fog,1
+Vistara,BOM,BOM,20,4,475,Clear,0
+Indigo,BOM,BLR,20,0,527,Clear,0
+SpiceJet,DEL,BOM,0,4,2694,Rain,1
+Vistara,DEL,MAA,2,4,2338,Fog,1
+Air India,BLR,MAA,4,5,1665,Clear,0
+SpiceJet,BOM,HYD,16,1,2285,Fog,1
+Indigo,BOM,BLR,7,1,1562,Clear,0
+Indigo,HYD,HYD,16,2,1935,Clear,0
+SpiceJet,MAA,DEL,8,6,1320,Rain,1
+SpiceJet,MAA,MAA,5,2,2011,Rain,1
+Indigo,HYD,BLR,16,1,649,Rain,0
+Air India,MAA,HYD,7,0,2802,Clear,0
+Vistara,DEL,HYD,20,1,740,Rain,1
+Air India,MAA,DEL,6,2,1911,Clear,0
+SpiceJet,MAA,HYD,6,3,2862,Fog,1
+Air India,HYD,BOM,14,6,1684,Fog,1
+Indigo,BLR,MAA,6,4,587,Clear,0
+SpiceJet,MAA,HYD,21,5,2355,Rain,1
+Vistara,MAA,HYD,7,3,2434,Rain,1
+Indigo,BLR,DEL,8,3,1297,Fog,0
+Indigo,HYD,BOM,14,4,2633,Clear,0
+Vistara,BLR,HYD,1,1,1722,Clear,0
+Vistara,HYD,MAA,6,6,373,Clear,0
+Air India,DEL,MAA,14,0,1762,Fog,1
+SpiceJet,HYD,HYD,17,3,2505,Fog,1
+Vistara,DEL,BOM,21,0,729,Rain,1
+Vistara,DEL,MAA,17,5,1771,Clear,0
+SpiceJet,HYD,MAA,9,5,1145,Clear,0
+Vistara,BOM,BOM,21,5,2030,Clear,1
+Vistara,HYD,BOM,17,2,335,Clear,0
+Air India,MAA,HYD,0,3,1413,Fog,0
+Indigo,MAA,BLR,6,5,1320,Rain,1
+Indigo,BOM,DEL,2,2,1738,Fog,1
+Indigo,DEL,BLR,13,5,2297,Rain,1
+Indigo,BOM,BLR,11,1,1619,Clear,0
+Vistara,MAA,MAA,13,3,2835,Clear,0
+SpiceJet,BOM,BOM,3,2,918,Clear,0
+SpiceJet,HYD,MAA,12,5,469,Clear,0
+Air India,BOM,DEL,15,6,445,Clear,0
+Air India,DEL,HYD,15,2,1167,Fog,0
+Vistara,HYD,DEL,21,5,719,Rain,1
+SpiceJet,BLR,MAA,4,1,2295,Fog,1
+SpiceJet,MAA,MAA,19,0,2013,Clear,1
+Indigo,MAA,MAA,5,5,872,Rain,1
+Vistara,BOM,MAA,5,0,2259,Rain,1
+Vistara,HYD,BLR,17,3,1326,Clear,0
+Indigo,BLR,HYD,5,1,1586,Rain,1
+Vistara,HYD,BLR,6,6,620,Fog,1
+Vistara,MAA,MAA,23,3,1899,Fog,1
+Air India,HYD,BOM,23,6,2593,Fog,1
+SpiceJet,BLR,BLR,15,0,1912,Fog,1
+Vistara,BOM,MAA,8,1,776,Rain,0
+Air India,DEL,MAA,12,4,2126,Fog,1
+SpiceJet,HYD,HYD,11,1,1082,Rain,0
+Indigo,DEL,DEL,18,1,832,Clear,0
+Air India,MAA,BLR,22,6,1662,Fog,1
+Air India,BOM,BLR,22,4,2247,Clear,1
+SpiceJet,BOM,BLR,0,2,2584,Fog,1
+Indigo,HYD,MAA,7,2,1464,Clear,0
+Air India,BOM,HYD,3,2,2270,Clear,0
+Vistara,HYD,MAA,20,0,878,Clear,0
+Vistara,HYD,MAA,21,1,1673,Clear,1
+Vistara,DEL,BOM,18,5,1893,Clear,1
+Indigo,BOM,HYD,20,4,2047,Rain,1
+Air India,HYD,BLR,4,5,2477,Rain,1
+Vistara,DEL,DEL,16,0,2333,Fog,1
+Indigo,BLR,BLR,2,4,2358,Rain,1
+Vistara,DEL,MAA,18,5,556,Clear,0
+SpiceJet,DEL,HYD,0,6,2716,Rain,1
+Air India,HYD,HYD,22,0,1717,Rain,1
+Air India,MAA,HYD,0,0,1742,Clear,0
+Indigo,MAA,BOM,22,0,1181,Rain,1
+Indigo,MAA,BLR,19,4,318,Clear,0
+Air India,DEL,BOM,8,5,409,Rain,1
+Vistara,HYD,DEL,22,5,1760,Clear,1
+Vistara,BOM,MAA,4,3,2852,Fog,1
+SpiceJet,DEL,BOM,6,0,1357,Rain,1
+Vistara,DEL,BOM,5,2,1611,Fog,1
+Indigo,HYD,MAA,16,1,2167,Clear,0
+Indigo,BLR,HYD,21,6,1302,Clear,0
+Vistara,DEL,MAA,16,6,554,Fog,1
+Indigo,BLR,BLR,12,3,937,Clear,0
+Air India,BLR,MAA,11,3,2342,Clear,0
+Air India,MAA,HYD,3,4,2481,Clear,0
+Vistara,HYD,MAA,7,3,2846,Clear,0
+Air India,BLR,BOM,4,5,696,Clear,0
+Air India,HYD,DEL,4,4,1921,Clear,0
+SpiceJet,MAA,BOM,12,4,2994,Clear,0
+SpiceJet,HYD,DEL,10,6,984,Clear,0
+Air India,DEL,MAA,7,6,2156,Fog,1
+Vistara,BLR,BLR,7,2,2366,Rain,1
+SpiceJet,HYD,MAA,0,0,1310,Clear,0
+Indigo,BOM,HYD,12,3,2466,Fog,1
+Indigo,HYD,MAA,4,0,601,Clear,0
+Indigo,BLR,DEL,20,0,526,Rain,1
+Vistara,MAA,BOM,7,0,1830,Clear,0
+Air India,MAA,BLR,16,4,1535,Fog,1
+Indigo,BLR,MAA,22,0,655,Fog,1
+Vistara,DEL,MAA,22,3,1000,Rain,1
+SpiceJet,DEL,BOM,12,4,2834,Clear,0
+Air India,MAA,BLR,8,3,2570,Fog,1
+SpiceJet,MAA,MAA,1,4,2083,Rain,1
+Vistara,BLR,MAA,18,1,1886,Rain,1
+Indigo,DEL,DEL,19,1,1514,Clear,1
+Indigo,MAA,DEL,16,1,2847,Fog,1
+Vistara,DEL,HYD,6,1,1345,Clear,0
+Indigo,MAA,BOM,2,4,1945,Clear,0
+Air India,HYD,BLR,18,0,1650,Clear,1
+Vistara,BOM,MAA,18,2,664,Fog,1
+SpiceJet,HYD,MAA,23,6,1367,Rain,1
+Vistara,MAA,HYD,8,5,818,Clear,0
+Air India,BOM,MAA,9,2,1926,Clear,0
+Air India,BOM,BOM,13,1,2876,Fog,1
+Vistara,MAA,HYD,17,0,1644,Clear,0
+Vistara,MAA,BOM,14,3,2533,Rain,1
+Indigo,DEL,HYD,0,0,1945,Clear,0
+Air India,MAA,MAA,5,3,1281,Rain,0
+Vistara,BLR,HYD,14,2,2695,Clear,0
+Vistara,MAA,DEL,5,0,2336,Clear,0
+Air India,BLR,BLR,17,0,1221,Clear,0
+Vistara,MAA,MAA,0,5,1256,Rain,1
+Indigo,DEL,BLR,23,2,660,Clear,0
+Air India,BLR,MAA,2,0,1610,Clear,0
+Indigo,HYD,BLR,16,3,481,Clear,0
+Indigo,BLR,DEL,15,6,1774,Rain,1
+Indigo,DEL,BLR,7,0,2444,Clear,0
+Indigo,BLR,HYD,16,3,862,Fog,0
+Air India,MAA,BLR,7,1,613,Rain,0
+Indigo,MAA,MAA,16,0,2368,Fog,1
+Indigo,DEL,BOM,8,3,2923,Clear,0
+Vistara,BOM,BLR,11,6,702,Rain,1
+Air India,MAA,BLR,18,2,1447,Rain,1
+Air India,HYD,BLR,3,1,912,Clear,0
+SpiceJet,DEL,MAA,20,0,2176,Fog,1
+Air India,BLR,BLR,21,5,1913,Rain,1
+Air India,BLR,MAA,10,3,992,Rain,0
+SpiceJet,HYD,MAA,3,6,2034,Rain,1
+Air India,MAA,BOM,13,5,2025,Rain,1
+Air India,DEL,HYD,13,0,1139,Rain,1
+Air India,HYD,MAA,5,3,2450,Clear,0
+Air India,MAA,DEL,16,0,2680,Rain,1
+SpiceJet,DEL,BLR,1,1,2110,Fog,1
+Air India,BLR,DEL,7,6,1052,Rain,1
+Air India,DEL,BLR,3,6,2481,Clear,0
+SpiceJet,BOM,BOM,9,1,2772,Clear,0
+Vistara,DEL,MAA,6,0,1758,Fog,1
+Indigo,BOM,HYD,3,0,1236,Rain,1
+Vistara,DEL,MAA,15,4,1641,Fog,1
+SpiceJet,BOM,BLR,13,0,1993,Fog,1
+Indigo,BLR,HYD,15,6,804,Fog,1
+SpiceJet,MAA,MAA,8,0,2537,Fog,1
+SpiceJet,BOM,HYD,3,5,2959,Rain,1
+Air India,BOM,BLR,23,5,2269,Clear,1
+Indigo,BLR,BOM,5,1,351,Clear,0
+Air India,BOM,BOM,0,5,1769,Rain,1
+Indigo,HYD,MAA,6,0,2959,Fog,1
+SpiceJet,BLR,DEL,0,2,1705,Rain,1
+SpiceJet,HYD,BLR,18,0,2721,Fog,1
+Vistara,BLR,MAA,7,6,2299,Fog,1
+Indigo,BOM,MAA,2,4,2722,Rain,1
+Air India,HYD,BOM,0,3,688,Rain,0
+Vistara,BOM,HYD,0,6,1972,Fog,1
+Vistara,BLR,BLR,6,1,973,Fog,0
+Vistara,BOM,HYD,20,5,2189,Fog,1
+Air India,HYD,BLR,12,2,1802,Fog,1
+Vistara,HYD,DEL,0,6,2751,Rain,1
+Air India,BOM,BOM,15,3,892,Clear,0
+Vistara,DEL,DEL,21,2,2852,Clear,1
+Air India,BLR,MAA,21,1,382,Fog,1
+SpiceJet,BLR,BOM,13,5,2666,Clear,0
+SpiceJet,BOM,MAA,3,4,713,Clear,0
+SpiceJet,DEL,DEL,22,6,2800,Clear,1
+SpiceJet,HYD,BLR,22,6,497,Clear,0
+SpiceJet,MAA,MAA,11,6,2606,Clear,0
+Vistara,MAA,HYD,11,1,2012,Clear,0
+Vistara,BOM,BLR,16,2,2645,Fog,1
+Vistara,DEL,BLR,20,2,1603,Fog,1
+Air India,DEL,DEL,14,1,599,Fog,0
+Air India,BLR,DEL,9,6,428,Rain,1
+Air India,HYD,BOM,2,0,2845,Clear,0
+Air India,DEL,BOM,22,1,2206,Clear,1
+SpiceJet,MAA,HYD,19,5,2785,Rain,1
+SpiceJet,HYD,BLR,19,5,2015,Clear,1
+SpiceJet,HYD,HYD,11,4,506,Fog,0
+Indigo,BOM,HYD,0,1,2324,Fog,1
+Vistara,DEL,DEL,0,3,593,Rain,0
+Air India,BOM,HYD,9,5,2263,Fog,1
+Air India,DEL,HYD,17,5,2173,Rain,1
+SpiceJet,BLR,MAA,14,5,2306,Fog,1
+Air India,BOM,BOM,1,0,2376,Clear,0
+Air India,BOM,BOM,16,3,2526,Fog,1
+Vistara,MAA,BLR,7,6,2388,Rain,1
+SpiceJet,BOM,BOM,21,6,1515,Clear,1
+Vistara,DEL,BLR,21,1,2691,Rain,1
+Indigo,MAA,MAA,8,0,2072,Clear,0
+Indigo,BOM,BOM,20,5,925,Clear,0
+Indigo,BOM,MAA,19,6,577,Fog,1
+SpiceJet,BLR,BOM,10,3,828,Fog,0
+Air India,BOM,BOM,5,6,2433,Clear,0
+SpiceJet,HYD,MAA,23,3,2224,Fog,1
+SpiceJet,MAA,HYD,13,0,2664,Fog,1
+Air India,HYD,HYD,0,6,2180,Rain,1
+Vistara,MAA,HYD,6,5,2225,Fog,1
+Indigo,BLR,HYD,23,0,992,Clear,0
+Vistara,BOM,BOM,8,2,1660,Fog,1
+Indigo,BOM,DEL,10,5,1162,Clear,0
+SpiceJet,BOM,MAA,23,0,2662,Clear,1
+Indigo,MAA,DEL,22,1,524,Rain,1
+SpiceJet,BOM,DEL,15,6,2217,Clear,0
+Vistara,HYD,BLR,18,5,2267,Clear,1
+SpiceJet,BOM,HYD,1,4,2256,Rain,1
+Vistara,BLR,BOM,14,5,2139,Clear,0
+Air India,HYD,HYD,2,2,367,Rain,0
+Air India,BOM,HYD,3,0,1942,Clear,0
+Air India,BOM,DEL,19,4,1320,Fog,1
+SpiceJet,DEL,BLR,21,2,1400,Rain,1
+Air India,MAA,HYD,6,1,1862,Rain,1
+Indigo,HYD,MAA,11,5,1824,Clear,0
+Vistara,DEL,MAA,3,6,1770,Rain,1
+Vistara,BLR,HYD,9,4,2015,Clear,0
+Indigo,MAA,DEL,5,6,1882,Rain,1
+SpiceJet,HYD,DEL,21,0,1682,Rain,1
+SpiceJet,BOM,BOM,13,0,1600,Fog,1
+Vistara,HYD,BLR,2,1,1636,Clear,0
+Air India,BOM,DEL,16,2,1542,Fog,1
+SpiceJet,MAA,BOM,10,4,2005,Rain,1
+SpiceJet,BOM,MAA,9,1,2201,Clear,0
+Indigo,BLR,MAA,20,2,2267,Fog,1
+Indigo,BOM,MAA,9,3,2547,Rain,1
+Air India,BLR,HYD,9,3,2679,Fog,1
+SpiceJet,MAA,BLR,2,2,2894,Rain,1
+SpiceJet,MAA,BOM,23,0,1979,Rain,1
+Indigo,HYD,BLR,14,0,1615,Clear,0
+SpiceJet,BLR,HYD,16,3,2413,Clear,0
+Vistara,BLR,BOM,17,0,1030,Clear,0
+Indigo,DEL,BOM,18,6,867,Rain,1
+Air India,DEL,DEL,18,0,2751,Fog,1
+Indigo,DEL,BLR,11,2,2048,Clear,0
+SpiceJet,BOM,BLR,23,5,1929,Clear,1
+Air India,DEL,DEL,4,2,2965,Clear,0
+Indigo,BLR,MAA,23,0,895,Clear,0
+Vistara,BOM,HYD,15,2,947,Rain,0
+Vistara,MAA,BLR,14,4,2493,Fog,1
+Indigo,HYD,DEL,14,3,1853,Rain,1
+Vistara,DEL,BOM,5,5,424,Rain,1
+Vistara,MAA,DEL,11,4,1837,Rain,1
+Vistara,BLR,MAA,1,4,1655,Clear,0
+Air India,HYD,HYD,19,0,779,Fog,1
+Vistara,MAA,MAA,8,0,1301,Rain,1
+Vistara,HYD,BOM,3,4,1011,Rain,0
+Vistara,DEL,BOM,4,4,2270,Rain,1
+Air India,BLR,BOM,20,1,1721,Clear,1
+Indigo,HYD,BOM,7,1,2117,Clear,0
+SpiceJet,MAA,DEL,21,6,1114,Rain,1
+Vistara,DEL,BOM,9,3,355,Clear,0
+Indigo,DEL,BOM,6,4,1954,Fog,1
+Vistara,MAA,DEL,21,2,431,Clear,0
+Air India,MAA,BOM,13,5,530,Rain,1
+Indigo,HYD,MAA,4,1,694,Fog,0
+Air India,BOM,MAA,15,0,1281,Clear,0
+Vistara,DEL,BLR,14,4,1232,Rain,0
+Vistara,HYD,MAA,4,2,1829,Fog,1
+Air India,MAA,HYD,2,5,1709,Fog,1
+SpiceJet,HYD,HYD,22,2,832,Fog,1
+Air India,MAA,HYD,9,6,1264,Clear,0
+Vistara,BLR,DEL,4,2,2795,Fog,1
+Air India,MAA,MAA,22,0,2473,Clear,1
+SpiceJet,MAA,HYD,14,1,854,Rain,0
+Air India,MAA,BLR,17,2,2836,Clear,0
+SpiceJet,BOM,DEL,7,5,2959,Clear,0
+SpiceJet,MAA,BLR,20,1,2793,Rain,1
+Air India,DEL,MAA,1,6,1793,Clear,0
+Air India,DEL,BOM,21,6,2855,Clear,1
+Indigo,HYD,BLR,7,3,2804,Rain,1
+Vistara,BOM,BOM,22,0,684,Fog,1
+SpiceJet,HYD,DEL,7,1,1011,Rain,0
+Indigo,DEL,BLR,3,6,1771,Fog,1
+Air India,DEL,BLR,18,6,2799,Clear,1
+Vistara,BLR,DEL,22,1,953,Rain,1
+Indigo,MAA,DEL,17,2,1442,Fog,0
+SpiceJet,DEL,HYD,20,5,1416,Clear,0
+Indigo,HYD,MAA,22,2,2868,Clear,1
+SpiceJet,HYD,BLR,0,5,1908,Clear,0
+Air India,MAA,BLR,19,6,837,Fog,1
+Vistara,MAA,DEL,14,6,1756,Fog,1
+Vistara,BLR,DEL,17,0,2197,Fog,1
+Vistara,BOM,MAA,21,1,2492,Clear,1
+Air India,HYD,DEL,11,4,1391,Fog,0
+SpiceJet,MAA,BOM,0,6,999,Rain,1
+Air India,HYD,BOM,6,5,2201,Fog,1
+Vistara,MAA,BOM,18,5,2478,Fog,1
+Air India,DEL,BOM,0,2,1032,Clear,0
+Air India,HYD,MAA,23,2,1604,Rain,1
+Air India,DEL,BLR,6,6,2112,Rain,1
+SpiceJet,HYD,BOM,1,6,1975,Rain,1
+Indigo,BOM,DEL,6,3,812,Fog,0
+Indigo,BLR,BOM,18,5,2987,Clear,1
+Air India,DEL,MAA,12,0,300,Fog,1
+Indigo,MAA,DEL,23,1,2265,Clear,1
+Indigo,BOM,BOM,4,1,731,Rain,0
+Air India,HYD,BLR,22,1,2738,Fog,1
+Air India,DEL,DEL,18,5,1589,Clear,1
+Vistara,HYD,DEL,0,2,698,Fog,0
+Indigo,HYD,BLR,0,0,1107,Clear,0
+SpiceJet,HYD,DEL,17,1,1579,Rain,1
+Air India,BLR,BOM,23,5,2742,Fog,1
+Vistara,BLR,DEL,0,4,1251,Rain,0
+SpiceJet,MAA,BOM,4,6,2521,Fog,1
+Indigo,DEL,BLR,8,3,1368,Fog,0
+Vistara,BOM,HYD,11,3,1154,Clear,0
+Air India,BOM,BLR,8,1,2886,Clear,0
+SpiceJet,BOM,BOM,17,2,1044,Clear,0
+Air India,HYD,MAA,22,3,2397,Rain,1
+Indigo,BLR,BLR,10,3,542,Rain,0
+SpiceJet,DEL,MAA,0,3,1463,Fog,0
+Indigo,HYD,MAA,18,3,2944,Clear,1
+Indigo,BLR,BOM,21,1,1919,Rain,1
+Vistara,BLR,BOM,9,5,575,Fog,1
+Air India,DEL,HYD,1,0,307,Rain,1
+SpiceJet,DEL,DEL,6,0,1014,Fog,1
+Indigo,DEL,BLR,19,2,2258,Clear,1
+Indigo,HYD,BOM,1,5,2380,Fog,1
+SpiceJet,MAA,BLR,18,6,1109,Fog,1
+Indigo,DEL,MAA,5,4,1772,Clear,0
+Vistara,MAA,DEL,9,0,1227,Clear,0
+Vistara,HYD,HYD,8,4,1161,Fog,0
+Vistara,MAA,BLR,7,0,336,Rain,1
+Vistara,BOM,DEL,10,0,2381,Clear,0
+Indigo,MAA,HYD,8,2,754,Fog,0
+SpiceJet,DEL,BLR,19,3,743,Clear,0
+SpiceJet,HYD,DEL,19,2,511,Clear,0
+SpiceJet,DEL,BOM,8,0,2955,Rain,1
+SpiceJet,BOM,BLR,7,5,2029,Clear,0
+Air India,DEL,DEL,14,3,1281,Fog,0
+SpiceJet,DEL,HYD,1,5,2708,Fog,1
+Air India,DEL,DEL,23,5,2651,Clear,1
+Air India,BLR,BOM,0,5,595,Clear,0
+Vistara,BOM,BLR,8,3,451,Rain,0
+Air India,DEL,BLR,8,5,2269,Rain,1
+Indigo,DEL,BLR,12,3,1519,Rain,1
+Air India,DEL,BOM,7,4,899,Fog,0
+Vistara,HYD,HYD,20,6,1622,Rain,1
+Air India,BLR,BLR,4,0,1852,Fog,1
+Indigo,HYD,HYD,2,1,1811,Rain,1
+Indigo,BLR,DEL,20,5,2558,Fog,1
+Indigo,DEL,HYD,3,2,531,Clear,0
+Vistara,BOM,HYD,16,4,666,Fog,0
+Vistara,MAA,BLR,15,2,780,Clear,0
+SpiceJet,MAA,MAA,15,1,871,Fog,0
+Vistara,DEL,MAA,19,3,1502,Fog,1
+Indigo,HYD,BOM,2,1,1807,Clear,0
+Indigo,BOM,BOM,5,2,1912,Fog,1
+Vistara,BLR,MAA,0,1,1870,Fog,1
+Air India,DEL,DEL,20,0,1229,Rain,1
+Vistara,BOM,BLR,15,1,1339,Clear,0
+Vistara,BOM,BLR,14,5,2813,Clear,0
+Indigo,BLR,DEL,6,0,1725,Rain,1
+SpiceJet,BOM,DEL,1,5,2641,Rain,1
+Indigo,HYD,MAA,9,6,470,Clear,0
+SpiceJet,HYD,BOM,14,6,1355,Clear,0
+Indigo,HYD,DEL,5,1,2610,Clear,0
+Vistara,BOM,BOM,1,0,1538,Rain,1
+Indigo,HYD,HYD,23,0,2306,Rain,1
+Indigo,BLR,BLR,23,6,2905,Fog,1
+Indigo,BOM,MAA,16,1,488,Rain,0
+Vistara,MAA,BLR,0,4,1085,Fog,0
+Vistara,BOM,MAA,0,3,882,Fog,0
+Vistara,BLR,HYD,3,3,2131,Rain,1
+Vistara,MAA,BLR,19,3,899,Rain,1
+SpiceJet,BOM,HYD,15,0,1145,Rain,1
+SpiceJet,HYD,MAA,7,6,2329,Rain,1
+Air India,DEL,DEL,0,3,1505,Clear,0
+Vistara,DEL,BLR,18,6,2689,Rain,1
+SpiceJet,HYD,HYD,10,0,1253,Fog,1
+Indigo,DEL,BLR,16,6,2369,Fog,1
+Vistara,DEL,BLR,9,4,1397,Clear,0
+Air India,HYD,BLR,11,1,1925,Clear,0
+Air India,HYD,BOM,8,6,2170,Rain,1
+Air India,BOM,HYD,6,6,465,Clear,0
+Indigo,BOM,HYD,11,1,2324,Rain,1
+SpiceJet,HYD,BLR,14,0,533,Rain,1
+Indigo,BLR,DEL,7,0,1698,Clear,0
+Vistara,DEL,BLR,16,6,1756,Clear,0
+Air India,BOM,BOM,4,4,940,Fog,0
+Indigo,DEL,MAA,13,3,1657,Clear,0
+Indigo,MAA,BOM,1,4,2127,Clear,0
+SpiceJet,HYD,DEL,15,1,906,Clear,0
+SpiceJet,BLR,BLR,16,1,839,Fog,0
+Air India,MAA,HYD,2,5,1767,Rain,1
+Indigo,MAA,BLR,22,3,2665,Fog,1
+Indigo,MAA,DEL,0,6,642,Clear,0
+SpiceJet,HYD,HYD,17,1,936,Clear,0
+Indigo,BOM,BOM,17,5,378,Clear,0
+Indigo,HYD,MAA,3,0,2920,Rain,1
+Indigo,BOM,MAA,14,1,2796,Fog,1
+SpiceJet,MAA,BLR,18,2,2629,Fog,1
+Air India,MAA,BOM,18,3,2404,Rain,1
+Vistara,BLR,DEL,9,5,490,Fog,1
+Air India,BOM,MAA,4,3,943,Rain,0
+Vistara,MAA,BOM,18,3,1786,Rain,1
+Indigo,DEL,BLR,10,2,2389,Fog,1
+Air India,BLR,HYD,6,4,1809,Fog,1
+Vistara,HYD,BLR,4,0,2849,Rain,1
+SpiceJet,BLR,BLR,19,3,1516,Fog,1
+SpiceJet,DEL,BOM,11,1,1089,Rain,0
+Air India,BOM,MAA,18,0,1041,Fog,1
+Air India,HYD,BOM,14,1,2512,Fog,1
+Indigo,HYD,HYD,11,0,389,Fog,1
+Air India,BOM,BOM,3,6,2014,Fog,1
+Indigo,BLR,DEL,11,0,1286,Fog,1
+Indigo,MAA,BLR,17,5,947,Clear,0
+SpiceJet,BLR,MAA,16,1,1118,Clear,0
+SpiceJet,DEL,HYD,18,1,542,Fog,1
+Vistara,MAA,BLR,15,6,2199,Fog,1
+SpiceJet,BLR,BOM,10,0,518,Fog,1
+SpiceJet,BOM,DEL,1,3,308,Rain,0
+Air India,DEL,BOM,15,1,729,Clear,0
+SpiceJet,DEL,BLR,0,6,312,Rain,1
+Vistara,DEL,HYD,16,2,2098,Clear,0
+Air India,MAA,MAA,17,2,989,Clear,0
+Vistara,HYD,BLR,12,0,2082,Fog,1
+SpiceJet,MAA,HYD,4,4,976,Fog,0
+Vistara,BLR,BLR,23,0,2531,Rain,1
+Air India,HYD,DEL,5,6,1304,Rain,1
+Indigo,BLR,BOM,0,0,507,Fog,1
+Vistara,HYD,MAA,9,3,2875,Fog,1
+Vistara,MAA,HYD,4,3,1623,Clear,0
+Air India,DEL,MAA,0,5,1302,Clear,0
+Air India,BOM,MAA,22,6,2802,Fog,1
+Vistara,DEL,MAA,10,4,2065,Clear,0
+SpiceJet,MAA,HYD,23,6,1853,Rain,1
+Vistara,HYD,HYD,23,6,1982,Clear,1
+Air India,DEL,MAA,6,4,2591,Fog,1
+Indigo,MAA,BOM,17,6,2285,Clear,0
+Indigo,BLR,BLR,20,4,1070,Fog,1
+SpiceJet,BOM,MAA,19,4,537,Clear,0
+Vistara,DEL,DEL,20,4,2692,Rain,1
+Indigo,HYD,MAA,9,6,2657,Rain,1
+Vistara,BLR,HYD,14,6,1884,Fog,1
+Air India,MAA,BLR,3,0,1607,Fog,1
+Indigo,BOM,DEL,15,6,2385,Fog,1
+SpiceJet,HYD,BLR,14,0,2119,Clear,0
+Air India,MAA,BLR,14,5,331,Clear,0
+SpiceJet,MAA,DEL,11,2,591,Clear,0
+Air India,DEL,MAA,7,2,591,Rain,0
+Indigo,DEL,MAA,7,5,1942,Fog,1
+SpiceJet,HYD,MAA,17,5,1705,Clear,0
+SpiceJet,MAA,BOM,5,1,877,Rain,0
+Air India,DEL,MAA,4,0,1461,Fog,1
+SpiceJet,BOM,DEL,1,4,1523,Rain,1
+Air India,BOM,BOM,11,1,2952,Fog,1
+Air India,MAA,MAA,3,3,746,Clear,0
+Air India,DEL,BOM,22,0,577,Rain,1
+Air India,HYD,DEL,12,6,2879,Rain,1
+Indigo,HYD,MAA,16,5,2124,Rain,1
+Air India,HYD,HYD,15,2,1722,Fog,1
+Vistara,BOM,DEL,8,0,1283,Fog,1
+SpiceJet,DEL,BLR,0,5,2949,Rain,1
+Vistara,DEL,BLR,14,0,2909,Fog,1
+Indigo,BOM,DEL,11,6,2938,Rain,1
+Vistara,HYD,BLR,4,0,1872,Clear,0
+SpiceJet,HYD,DEL,22,6,358,Rain,1
+Vistara,MAA,HYD,23,0,758,Rain,1
+Indigo,BLR,DEL,17,3,403,Fog,0
+Air India,DEL,MAA,19,2,1130,Fog,1
+Vistara,DEL,MAA,1,0,1088,Fog,1
+Indigo,DEL,BOM,3,5,2451,Clear,0
+Indigo,BLR,BLR,14,3,1041,Clear,0
+SpiceJet,MAA,BLR,5,1,1872,Clear,0
+SpiceJet,BLR,DEL,21,0,2648,Fog,1
+Vistara,HYD,BLR,11,6,854,Rain,1
+Air India,HYD,MAA,17,3,927,Rain,0
+Indigo,DEL,HYD,19,4,1407,Rain,1
+Vistara,BOM,DEL,3,1,2707,Fog,1
+Indigo,DEL,BLR,0,2,2434,Fog,1
+Indigo,BOM,MAA,14,0,727,Clear,0
+Air India,BLR,BOM,17,0,2714,Fog,1
+Air India,HYD,BLR,13,3,2690,Rain,1
+Vistara,BOM,HYD,2,2,2694,Clear,0
+Air India,BLR,HYD,14,4,2126,Clear,0
+Air India,HYD,BLR,4,1,2244,Fog,1
+Vistara,BOM,BLR,23,5,2443,Clear,1
+Air India,DEL,MAA,21,2,2177,Clear,1
+SpiceJet,DEL,BLR,2,0,1459,Fog,1
+Indigo,DEL,BOM,21,3,1571,Clear,1
+Indigo,BLR,MAA,6,4,1183,Rain,0
+Indigo,DEL,DEL,5,3,785,Fog,0
+Indigo,MAA,BOM,21,1,1725,Rain,1
+Vistara,HYD,MAA,0,6,903,Rain,1
+Indigo,BLR,MAA,18,6,711,Rain,1
+Indigo,DEL,HYD,6,2,2294,Rain,1
+Indigo,HYD,MAA,3,3,2231,Clear,0
+Indigo,BOM,BOM,11,5,2795,Clear,0
+SpiceJet,DEL,BLR,19,5,546,Fog,1
+Indigo,HYD,BOM,22,6,2768,Fog,1
+SpiceJet,MAA,DEL,17,6,2471,Rain,1
+Vistara,BOM,MAA,8,3,1922,Rain,1
+Air India,MAA,MAA,18,0,2360,Fog,1
+Indigo,HYD,MAA,21,3,1099,Fog,1
+Air India,MAA,MAA,3,4,1244,Fog,0
+Air India,HYD,HYD,0,2,2547,Fog,1
+Vistara,HYD,HYD,8,1,1565,Rain,1
+Air India,MAA,BLR,14,5,1562,Fog,1
+SpiceJet,HYD,MAA,21,3,2650,Clear,1
+Air India,DEL,DEL,7,4,1488,Rain,0
+Air India,HYD,BLR,14,6,475,Clear,0
+Air India,BLR,MAA,14,5,1352,Fog,1
+Indigo,HYD,HYD,17,5,2882,Clear,0
+Indigo,BLR,DEL,6,1,1617,Fog,1
+SpiceJet,HYD,BLR,21,5,776,Clear,0
+SpiceJet,HYD,DEL,17,4,2730,Rain,1
+Indigo,MAA,MAA,15,5,2903,Clear,0
+SpiceJet,DEL,BOM,1,5,2015,Rain,1
+Indigo,DEL,DEL,3,3,1974,Clear,0
+Vistara,BOM,DEL,19,3,633,Clear,0
+Air India,MAA,HYD,15,6,1571,Rain,1
+Air India,MAA,MAA,2,2,1564,Rain,1
+SpiceJet,DEL,DEL,23,0,1230,Fog,1
+Indigo,MAA,MAA,22,4,984,Rain,1
+Indigo,DEL,HYD,1,0,860,Rain,1
+SpiceJet,MAA,MAA,2,0,422,Fog,1
+Indigo,HYD,HYD,4,5,1358,Rain,1
+Vistara,DEL,HYD,1,6,2965,Rain,1
+Air India,DEL,BLR,18,1,1139,Clear,0
+SpiceJet,BLR,MAA,23,1,715,Fog,1
+SpiceJet,MAA,BOM,19,5,1007,Fog,1
+Indigo,MAA,BLR,1,6,2984,Clear,0
+SpiceJet,DEL,HYD,1,4,646,Fog,0
+Vistara,HYD,BOM,21,0,2384,Clear,1
+Indigo,HYD,DEL,23,2,2023,Rain,1
+Indigo,HYD,DEL,22,6,2859,Fog,1
+Indigo,MAA,BLR,19,0,1148,Rain,1
+Indigo,BLR,BOM,17,1,834,Fog,0
+Vistara,DEL,MAA,19,0,2029,Rain,1
+Indigo,BOM,BOM,20,3,2201,Fog,1
+SpiceJet,BLR,BLR,13,3,963,Fog,0
+Vistara,BOM,MAA,14,2,1341,Rain,0
+Air India,BLR,MAA,11,4,326,Clear,0
+Air India,HYD,DEL,10,0,2883,Fog,1
+SpiceJet,MAA,BOM,10,3,1352,Clear,0
+SpiceJet,BOM,MAA,6,4,1974,Clear,0
+Vistara,BLR,BLR,11,6,1958,Clear,0
+Air India,MAA,DEL,15,6,939,Clear,0
+Air India,BOM,MAA,4,3,2041,Clear,0
+Air India,DEL,BOM,1,4,341,Clear,0
+Air India,BLR,DEL,21,4,2014,Fog,1
+Air India,DEL,BOM,15,3,2560,Clear,0
+Indigo,HYD,BOM,22,5,2286,Fog,1
+SpiceJet,DEL,BOM,14,1,1001,Fog,0
+Indigo,DEL,DEL,10,4,1754,Fog,1
+Air India,BLR,MAA,5,6,2427,Rain,1
+Vistara,HYD,HYD,12,5,1551,Clear,0
+Vistara,DEL,MAA,18,0,2771,Rain,1
+Air India,MAA,DEL,9,5,2296,Clear,0
+Air India,BOM,HYD,23,3,1218,Rain,1
+Vistara,DEL,HYD,18,5,2863,Fog,1
+Indigo,HYD,HYD,4,1,464,Rain,0
+Indigo,DEL,BLR,20,3,1749,Fog,1
+Air India,BOM,DEL,6,2,1365,Rain,0
+Indigo,HYD,BLR,10,0,2120,Clear,0
+Vistara,BLR,HYD,13,6,2763,Clear,0
+Indigo,HYD,BLR,22,2,635,Rain,1
+Air India,BLR,BLR,20,5,2224,Rain,1
+Vistara,HYD,DEL,15,4,1180,Clear,0
+Indigo,BOM,BOM,17,5,1753,Rain,1
+SpiceJet,BOM,BLR,20,6,1271,Rain,1
+Vistara,HYD,BLR,22,6,329,Clear,0
+Vistara,DEL,HYD,22,4,1840,Fog,1
+SpiceJet,BOM,HYD,3,2,874,Clear,0
+SpiceJet,BLR,HYD,0,2,520,Clear,0
+Vistara,BLR,MAA,21,4,1126,Rain,1
+SpiceJet,MAA,BLR,14,1,2313,Clear,0
+Air India,BLR,HYD,13,0,2941,Clear,0
+Air India,MAA,DEL,18,3,1817,Rain,1
+Air India,HYD,MAA,4,2,1053,Rain,0
+Vistara,HYD,BOM,3,0,1576,Fog,1
+SpiceJet,HYD,BLR,12,3,1887,Clear,0
+SpiceJet,DEL,BLR,17,5,1320,Fog,1
+Indigo,DEL,DEL,11,3,1788,Fog,1
+Indigo,MAA,BOM,22,2,2261,Fog,1
+SpiceJet,BLR,BOM,20,1,2162,Fog,1
+SpiceJet,BLR,MAA,14,1,2839,Clear,0
+SpiceJet,HYD,BLR,22,0,737,Clear,0
+Vistara,BOM,HYD,8,5,778,Clear,0
+SpiceJet,DEL,DEL,3,0,1082,Fog,1
+Indigo,DEL,DEL,4,4,1307,Rain,0
+Vistara,HYD,DEL,8,1,371,Clear,0
+SpiceJet,DEL,DEL,12,0,881,Fog,1
+Indigo,HYD,HYD,9,4,519,Fog,0
+Vistara,MAA,HYD,15,5,1327,Fog,1
+SpiceJet,BLR,MAA,12,6,589,Fog,1
+SpiceJet,BOM,BLR,3,3,679,Fog,0
+SpiceJet,BLR,HYD,20,0,1678,Fog,1
+Vistara,BLR,MAA,12,4,2258,Clear,0
+Indigo,MAA,BOM,20,1,2427,Rain,1
+Indigo,DEL,BLR,7,3,365,Clear,0
+Air India,BOM,HYD,12,0,2483,Clear,0
+SpiceJet,DEL,BOM,14,1,698,Fog,0
+Air India,BLR,MAA,19,6,646,Clear,0
+Air India,HYD,HYD,19,3,2284,Rain,1
+Indigo,BLR,HYD,12,2,2406,Rain,1
+Vistara,DEL,BOM,22,1,1077,Fog,1
+Vistara,BLR,HYD,4,2,2866,Rain,1
+Indigo,HYD,DEL,21,5,2203,Fog,1
+Vistara,MAA,HYD,21,0,378,Rain,1
+Air India,DEL,BLR,5,6,1881,Rain,1
+SpiceJet,BLR,BOM,4,4,2078,Clear,0
+Indigo,DEL,BLR,12,0,2462,Rain,1
+SpiceJet,MAA,MAA,4,1,1285,Fog,0
+Vistara,BLR,BLR,12,2,1785,Rain,1
+SpiceJet,BLR,DEL,23,2,1949,Rain,1
+Vistara,DEL,DEL,19,3,2473,Clear,1
+Vistara,DEL,BLR,22,0,1925,Fog,1
+Air India,HYD,MAA,7,0,2920,Fog,1
+Vistara,MAA,HYD,8,1,1264,Fog,0
+Air India,HYD,DEL,20,2,2847,Clear,1
+Air India,BLR,BLR,18,1,1128,Rain,1
+Air India,DEL,BLR,19,1,2973,Fog,1
+Indigo,BLR,BLR,14,5,1497,Rain,1
+Indigo,BLR,HYD,21,2,2799,Rain,1
+Vistara,BOM,BOM,9,1,2018,Rain,1
+Air India,BOM,MAA,10,2,2732,Clear,0
+Indigo,BLR,BOM,4,1,1528,Rain,1
+Air India,DEL,MAA,8,4,2710,Clear,0
+SpiceJet,BLR,MAA,10,1,2140,Clear,0
+SpiceJet,BOM,BLR,18,1,797,Clear,0
+SpiceJet,DEL,DEL,1,6,836,Fog,1
+Vistara,BLR,BLR,5,4,2363,Clear,0
+Air India,MAA,HYD,22,0,1464,Fog,1
+SpiceJet,MAA,MAA,20,2,2271,Clear,1
+Indigo,BLR,DEL,0,6,2967,Clear,0
+SpiceJet,DEL,MAA,2,3,599,Clear,0
+SpiceJet,BLR,MAA,2,4,2686,Clear,0
+SpiceJet,BLR,BLR,13,6,602,Rain,1
+Vistara,BOM,DEL,19,0,891,Rain,1
+Indigo,MAA,DEL,21,1,375,Clear,0
+Air India,BOM,MAA,4,5,1213,Rain,1
+Indigo,BOM,DEL,16,0,1079,Fog,1
+Air India,BLR,DEL,14,4,1220,Rain,0
+Vistara,BOM,BLR,5,5,1823,Rain,1
+Vistara,MAA,BOM,13,1,2049,Rain,1
+Vistara,BOM,HYD,13,0,2335,Clear,0
+Vistara,MAA,BOM,16,3,2713,Fog,1
+Air India,BOM,DEL,7,2,1305,Clear,0
+SpiceJet,MAA,MAA,7,2,2001,Fog,1
+Air India,BOM,HYD,18,4,2743,Clear,1
+Indigo,BOM,HYD,8,6,1103,Rain,1
+Vistara,DEL,MAA,10,1,1351,Fog,0
+Vistara,MAA,HYD,12,1,1171,Rain,0
+Indigo,MAA,MAA,12,2,414,Fog,0
+Air India,MAA,HYD,23,0,672,Fog,1
+SpiceJet,HYD,BOM,18,1,1149,Clear,0
+SpiceJet,BOM,HYD,20,3,2437,Clear,1
+Indigo,MAA,BLR,18,3,1056,Rain,1
+SpiceJet,HYD,MAA,4,1,1621,Rain,1
+Air India,DEL,HYD,15,1,330,Fog,0
+Air India,MAA,MAA,8,2,2152,Fog,1
+Indigo,MAA,BLR,19,4,2705,Clear,1
+Air India,HYD,HYD,21,2,2817,Clear,1
+Vistara,BOM,HYD,2,4,2105,Clear,0
+Indigo,DEL,BLR,18,3,2617,Clear,1
+Air India,MAA,BLR,4,4,1736,Clear,0
+Indigo,BOM,BLR,7,2,2556,Fog,1
+SpiceJet,DEL,MAA,13,1,989,Fog,0
+Air India,BLR,BLR,23,4,1514,Rain,1
+Vistara,BLR,MAA,2,2,756,Fog,0
+Air India,DEL,BOM,23,3,748,Clear,0
+Indigo,HYD,HYD,12,5,367,Fog,1
+Indigo,DEL,HYD,10,4,2162,Fog,1
+Air India,DEL,DEL,7,3,2102,Fog,1
+Vistara,HYD,BOM,18,3,2105,Rain,1
+Vistara,HYD,BLR,9,0,1173,Rain,1
+Vistara,BOM,BLR,17,5,766,Fog,1
+Indigo,BOM,BOM,17,4,427,Fog,0
+Air India,HYD,BLR,6,2,2099,Clear,0
+SpiceJet,BLR,DEL,15,4,1032,Rain,0
+Indigo,BLR,MAA,5,4,1567,Clear,0
+Vistara,DEL,HYD,15,5,2228,Clear,0
+Air India,MAA,BOM,15,6,1342,Fog,1
+Vistara,DEL,HYD,22,3,1719,Fog,1
+SpiceJet,DEL,MAA,23,3,667,Fog,1
+Vistara,MAA,BOM,0,3,2405,Clear,0
+Vistara,HYD,MAA,23,3,2904,Clear,1
+SpiceJet,BLR,BLR,18,5,2395,Clear,1
+Air India,DEL,BLR,2,2,2909,Fog,1
+Indigo,MAA,BLR,5,1,2940,Fog,1
+Air India,BOM,MAA,3,0,1111,Fog,1
+SpiceJet,DEL,MAA,3,6,358,Clear,0
+Vistara,BLR,MAA,3,6,460,Clear,0
+Air India,HYD,HYD,9,3,402,Rain,0
+Indigo,DEL,MAA,8,3,1145,Fog,0
+SpiceJet,DEL,BLR,7,0,711,Clear,0
+Air India,MAA,DEL,18,3,1085,Rain,1
+Indigo,BOM,MAA,16,1,482,Clear,0
+SpiceJet,BOM,DEL,16,6,2764,Clear,0
+Indigo,HYD,BLR,0,4,2346,Fog,1
+SpiceJet,BLR,MAA,19,0,2746,Rain,1
+Vistara,HYD,HYD,13,6,1256,Clear,0
+Air India,DEL,HYD,21,2,736,Rain,1
+Indigo,DEL,DEL,19,6,2665,Rain,1
+SpiceJet,BOM,HYD,10,0,2139,Fog,1
+Indigo,BLR,HYD,2,1,905,Rain,0
+Indigo,MAA,HYD,23,5,1770,Fog,1
+Air India,BLR,BLR,7,2,796,Fog,0
+Vistara,DEL,HYD,21,4,1666,Fog,1
+Indigo,MAA,BOM,9,3,2774,Rain,1
+SpiceJet,BLR,MAA,16,0,2151,Clear,0
+SpiceJet,BLR,HYD,7,2,1322,Fog,0
+Vistara,MAA,HYD,21,0,2587,Clear,1
+SpiceJet,DEL,HYD,0,4,2550,Rain,1
+Vistara,BLR,BOM,19,0,2072,Clear,1
+SpiceJet,MAA,HYD,20,6,1789,Clear,1
+Air India,DEL,HYD,6,6,1619,Fog,1
+Indigo,MAA,MAA,23,2,2634,Fog,1
+Air India,MAA,BOM,8,1,2420,Fog,1
+Indigo,BLR,BOM,11,5,636,Rain,1
+Indigo,DEL,HYD,21,2,502,Clear,0
+Indigo,BLR,BOM,8,0,530,Rain,1
+Air India,HYD,DEL,19,4,2991,Rain,1
+Indigo,HYD,BOM,23,6,2627,Rain,1
+Air India,DEL,BOM,2,3,1108,Rain,0
+Vistara,MAA,BOM,3,3,1628,Fog,1
+SpiceJet,BLR,BLR,9,4,765,Clear,0
+SpiceJet,BLR,BLR,3,0,1497,Fog,1
+Indigo,DEL,BLR,21,5,1103,Fog,1
+Air India,DEL,BOM,8,4,565,Rain,0
+SpiceJet,HYD,DEL,21,0,2594,Fog,1
+Air India,BOM,BOM,0,2,2425,Clear,0
+Air India,DEL,HYD,4,5,1970,Rain,1
+Indigo,BOM,DEL,8,1,2600,Fog,1
+SpiceJet,DEL,BLR,4,0,2822,Rain,1
+Indigo,MAA,MAA,5,3,475,Clear,0
+Indigo,MAA,DEL,18,3,1744,Rain,1
+SpiceJet,HYD,BLR,7,6,1895,Fog,1
+SpiceJet,HYD,DEL,9,5,553,Fog,1
+Vistara,BOM,DEL,10,1,1843,Clear,0
+Vistara,DEL,BOM,12,0,1202,Clear,0
+Air India,BLR,HYD,19,1,2454,Rain,1
+SpiceJet,HYD,MAA,3,6,1494,Fog,1
+Vistara,BLR,BLR,10,2,2405,Clear,0
+Air India,BLR,DEL,11,1,1660,Clear,0
+Air India,DEL,MAA,4,2,383,Fog,0
+Air India,BOM,DEL,9,3,1440,Clear,0
+Vistara,DEL,HYD,23,2,1011,Clear,0
+SpiceJet,HYD,MAA,6,0,1857,Fog,1
+Indigo,BLR,BLR,20,5,2061,Clear,1
+Air India,DEL,DEL,8,5,2240,Fog,1
+Vistara,DEL,HYD,8,0,2106,Fog,1
+Vistara,DEL,MAA,9,0,1200,Rain,1
+Indigo,HYD,DEL,9,0,956,Fog,1
+Indigo,BOM,DEL,1,4,2803,Clear,0
+Vistara,DEL,BLR,3,6,958,Rain,1
+SpiceJet,HYD,HYD,7,2,1150,Rain,0
+Indigo,BLR,BOM,13,0,2873,Clear,0
+Vistara,MAA,DEL,16,5,2613,Rain,1
+Indigo,HYD,MAA,12,1,440,Clear,0
+SpiceJet,MAA,BLR,20,1,2753,Rain,1
+Air India,DEL,BLR,23,4,2640,Clear,1
+Indigo,DEL,DEL,17,2,2229,Fog,1
+SpiceJet,HYD,DEL,17,2,1354,Fog,0
+Vistara,MAA,DEL,12,6,2702,Rain,1
+Indigo,DEL,BOM,7,2,2552,Rain,1
+Indigo,BLR,DEL,11,5,1801,Fog,1
+Vistara,BOM,HYD,22,5,2638,Clear,1
+Air India,BOM,MAA,23,6,410,Rain,1
+Vistara,DEL,DEL,20,4,1391,Fog,1
+Indigo,MAA,BOM,0,2,2018,Rain,1
+Vistara,DEL,MAA,19,2,2720,Fog,1
+SpiceJet,MAA,BLR,17,0,495,Fog,1
+Vistara,BLR,DEL,2,2,425,Fog,0
+Indigo,MAA,MAA,11,5,561,Clear,0
+Vistara,DEL,BLR,18,0,1223,Rain,1
+Air India,BLR,BOM,12,0,2121,Clear,0
+Vistara,HYD,HYD,9,2,2502,Clear,0
+Air India,BOM,DEL,14,1,1904,Fog,1
+SpiceJet,DEL,HYD,19,3,407,Clear,0
+Air India,DEL,BOM,1,5,2382,Rain,1
+Vistara,DEL,MAA,18,1,954,Rain,1
+Indigo,BLR,MAA,2,2,2313,Fog,1
+Air India,HYD,BOM,13,2,1297,Fog,0
+SpiceJet,MAA,BOM,6,1,2763,Rain,1
+Air India,HYD,DEL,7,2,584,Rain,0
+Air India,BLR,BLR,10,5,1770,Fog,1
+Air India,DEL,HYD,21,6,2865,Clear,1
+SpiceJet,BOM,HYD,19,0,326,Rain,1
+Vistara,DEL,MAA,5,4,2574,Fog,1
+Air India,MAA,MAA,10,2,1891,Fog,1
+Air India,BOM,DEL,16,2,1691,Rain,1
+Indigo,DEL,BOM,9,1,1147,Fog,0
+SpiceJet,BOM,HYD,23,0,1428,Rain,1
+Air India,HYD,DEL,16,1,317,Fog,0
+SpiceJet,BLR,MAA,20,6,2390,Fog,1
+Air India,DEL,MAA,1,5,2436,Clear,0
+Vistara,MAA,HYD,5,1,2933,Fog,1
+Vistara,HYD,MAA,4,2,456,Rain,0
+Air India,DEL,MAA,3,0,1589,Rain,1
+Vistara,HYD,BLR,1,5,2481,Clear,0
+Air India,MAA,BOM,11,2,2811,Rain,1
+Vistara,DEL,MAA,2,5,1924,Fog,1
+Indigo,MAA,BLR,5,2,2071,Clear,0
+Indigo,BOM,DEL,23,2,1455,Rain,1
+Indigo,MAA,MAA,13,2,1357,Fog,0
+SpiceJet,BOM,DEL,7,4,2430,Clear,0
+SpiceJet,DEL,MAA,20,3,1455,Fog,1
+Indigo,BOM,HYD,20,0,503,Rain,1
+SpiceJet,DEL,BLR,13,6,2122,Rain,1
+Vistara,DEL,BLR,2,4,1659,Rain,1
+Air India,BLR,HYD,15,3,1261,Rain,0
+Air India,DEL,BOM,14,5,2844,Clear,0
+Air India,BOM,BLR,6,3,741,Rain,0
+Indigo,BLR,DEL,14,3,1615,Clear,0
+SpiceJet,BLR,BLR,12,4,1448,Clear,0
+Vistara,DEL,BOM,5,0,1986,Fog,1
+Vistara,MAA,DEL,14,1,1170,Rain,0
+Indigo,MAA,DEL,16,3,1498,Fog,0
+Vistara,BLR,HYD,3,1,2207,Fog,1
+Vistara,DEL,MAA,21,1,1815,Fog,1
+Vistara,MAA,HYD,21,2,379,Fog,1
+Vistara,DEL,MAA,13,1,1628,Fog,1
+SpiceJet,DEL,HYD,14,5,1667,Rain,1
+Vistara,BLR,MAA,11,5,869,Fog,1
+Air India,BLR,BLR,18,2,1414,Clear,0
+Indigo,HYD,DEL,21,0,2516,Clear,1
+SpiceJet,MAA,MAA,9,6,2583,Rain,1
+Vistara,MAA,BLR,5,0,698,Clear,0
+SpiceJet,MAA,BOM,8,5,2935,Fog,1
+Vistara,BOM,HYD,1,6,1120,Clear,0
+Air India,DEL,BOM,3,2,2824,Fog,1
+Indigo,BLR,BLR,8,0,1144,Rain,1
+Vistara,MAA,BOM,14,6,2932,Clear,0
+Vistara,HYD,BOM,12,6,2962,Clear,0
+Vistara,MAA,BLR,19,3,2953,Clear,1
+Vistara,DEL,DEL,7,0,1576,Rain,1
+Indigo,DEL,MAA,18,2,657,Rain,1
+Indigo,BLR,HYD,18,6,1722,Clear,1
+Air India,BOM,MAA,15,5,820,Rain,1
+Indigo,BLR,HYD,10,3,2872,Fog,1
+Vistara,MAA,MAA,9,1,692,Rain,0
+Air India,HYD,BOM,7,1,1966,Clear,0
+Air India,BLR,DEL,0,1,1695,Fog,1
+Air India,BOM,BOM,9,5,2500,Clear,0
+Vistara,BLR,DEL,17,6,1192,Clear,0
+SpiceJet,DEL,BLR,2,2,1283,Clear,0
+Vistara,MAA,HYD,10,1,2827,Rain,1
+Indigo,MAA,HYD,17,0,882,Clear,0
+Indigo,MAA,BLR,2,1,2255,Fog,1
+Vistara,MAA,MAA,7,6,319,Fog,1
+Vistara,MAA,BLR,13,4,2940,Fog,1
+Air India,MAA,BLR,5,5,2273,Clear,0
+Vistara,HYD,DEL,14,4,2575,Fog,1
+Air India,BOM,BLR,13,1,318,Fog,0
+Indigo,MAA,HYD,6,6,2791,Fog,1
+Air India,BOM,BOM,9,1,2715,Fog,1
+Vistara,MAA,DEL,14,4,1942,Rain,1
+Indigo,BLR,DEL,9,6,1188,Clear,0
+SpiceJet,MAA,MAA,21,5,2183,Clear,1
+Air India,DEL,BOM,16,5,1025,Fog,1
+Indigo,HYD,DEL,18,1,446,Clear,0
+Air India,BLR,BLR,16,5,2016,Fog,1
+Indigo,BLR,DEL,11,3,1827,Fog,1
+Indigo,DEL,DEL,14,6,2777,Fog,1
+Air India,MAA,DEL,11,6,1147,Clear,0
+SpiceJet,HYD,MAA,8,5,1763,Rain,1
+Indigo,BLR,DEL,4,6,2545,Clear,0
+Indigo,HYD,DEL,3,4,1610,Clear,0
+Indigo,BLR,MAA,11,2,864,Rain,0
+SpiceJet,MAA,BOM,15,4,668,Clear,0
+SpiceJet,BLR,HYD,8,0,1563,Rain,1
+Vistara,BLR,MAA,2,3,1610,Fog,1
+Air India,BOM,MAA,20,2,2865,Rain,1
+SpiceJet,MAA,DEL,2,1,2118,Fog,1
+Air India,DEL,DEL,17,6,2908,Rain,1
+Vistara,DEL,HYD,16,0,2187,Fog,1
+Air India,MAA,DEL,9,0,359,Clear,0
+SpiceJet,DEL,BLR,1,3,844,Rain,0
+Air India,MAA,DEL,23,2,2650,Clear,1
+SpiceJet,DEL,DEL,10,0,1567,Fog,1
+Air India,BOM,BLR,23,2,2007,Rain,1
+SpiceJet,DEL,HYD,2,2,1530,Rain,1
+SpiceJet,BLR,BLR,22,5,2630,Rain,1
+Air India,MAA,MAA,22,0,2825,Clear,1
+Vistara,HYD,BLR,1,2,1345,Fog,0
+Indigo,HYD,BOM,8,3,858,Clear,0
+Vistara,MAA,MAA,18,0,2696,Rain,1
+Air India,BOM,DEL,1,3,1812,Fog,1
+Vistara,DEL,MAA,18,3,2267,Fog,1
+SpiceJet,BOM,HYD,1,2,969,Clear,0
+Indigo,HYD,HYD,14,2,557,Clear,0
+Air India,MAA,BLR,23,5,1370,Rain,1
+Air India,MAA,MAA,20,6,1350,Rain,1
+Air India,BOM,DEL,2,5,1350,Rain,1
+Indigo,BOM,HYD,4,0,2304,Rain,1
+SpiceJet,DEL,DEL,10,5,444,Fog,1
+Air India,BLR,BOM,23,1,2934,Rain,1
+Vistara,BLR,HYD,6,0,2869,Rain,1
+Air India,DEL,BLR,5,3,1100,Rain,0
+Air India,BLR,BOM,13,5,1785,Clear,0
+Air India,HYD,MAA,0,5,2729,Clear,0
+Air India,BLR,DEL,16,6,972,Clear,0
+SpiceJet,DEL,HYD,16,5,626,Rain,1
+Vistara,BLR,BOM,13,2,1714,Fog,1
+SpiceJet,MAA,BOM,9,3,929,Rain,0
+Vistara,BOM,HYD,7,5,2319,Clear,0
+Air India,HYD,MAA,7,4,2431,Clear,0
+Indigo,MAA,MAA,13,4,2493,Rain,1
+SpiceJet,MAA,BLR,6,3,2328,Fog,1
+Indigo,DEL,MAA,5,5,1494,Fog,1
+SpiceJet,BOM,BLR,3,6,2324,Fog,1
+Air India,BOM,BOM,0,1,1657,Clear,0
+SpiceJet,HYD,HYD,14,6,2771,Clear,0
+Air India,DEL,MAA,14,1,1849,Fog,1
+SpiceJet,HYD,BLR,0,0,868,Rain,1
+Air India,BLR,BOM,19,0,2694,Fog,1
+Air India,MAA,MAA,2,6,2245,Rain,1
+Vistara,HYD,DEL,22,5,646,Clear,0
+Air India,MAA,BOM,4,6,707,Clear,0
+Vistara,DEL,MAA,4,0,432,Clear,0
+Air India,BLR,BOM,3,2,913,Fog,0
+Indigo,DEL,HYD,16,1,405,Fog,0
+Air India,BLR,HYD,20,3,2518,Clear,1
+Indigo,BLR,HYD,19,6,2987,Clear,1
+Indigo,MAA,DEL,13,5,561,Clear,0
+Air India,DEL,HYD,7,5,793,Fog,1
+Indigo,DEL,DEL,1,4,1774,Fog,1
+Vistara,HYD,HYD,7,1,589,Clear,0
+SpiceJet,DEL,BOM,0,1,2168,Fog,1
+Air India,HYD,MAA,3,1,1637,Fog,1
+Indigo,BOM,MAA,18,6,2432,Fog,1
+Air India,BOM,HYD,4,0,1738,Fog,1
+Vistara,BOM,MAA,4,2,1652,Clear,0
+Air India,DEL,HYD,20,6,344,Clear,0
+Air India,DEL,HYD,19,3,1114,Fog,1
+Indigo,HYD,BLR,23,0,2680,Clear,1
+Vistara,BLR,BLR,18,6,764,Clear,0
+SpiceJet,HYD,BLR,11,2,499,Clear,0
+SpiceJet,BOM,DEL,19,1,628,Rain,1
+Indigo,HYD,BLR,0,2,2587,Clear,0
+Air India,BLR,HYD,6,0,2207,Clear,0
+Indigo,DEL,BOM,16,6,1097,Fog,1
+Indigo,HYD,BLR,1,1,1001,Fog,0
+Indigo,BOM,BLR,10,6,2930,Rain,1
+Air India,BOM,BOM,6,0,2321,Rain,1
+Vistara,DEL,HYD,16,3,2224,Clear,0
+Indigo,HYD,DEL,2,1,2707,Clear,0
+Air India,BLR,BLR,21,2,1701,Fog,1
+Vistara,DEL,BOM,5,0,2732,Clear,0
+Indigo,HYD,HYD,21,4,2712,Clear,1
+SpiceJet,MAA,MAA,10,2,2419,Clear,0
+Vistara,BOM,DEL,17,2,2851,Clear,0
+Indigo,BLR,BOM,17,1,1737,Clear,0
+Vistara,BLR,BOM,21,6,426,Clear,0
+Vistara,BLR,BOM,9,5,1810,Clear,0
+Vistara,BOM,BLR,4,2,1920,Clear,0
+Vistara,HYD,MAA,22,0,781,Fog,1
+Vistara,DEL,DEL,22,4,1635,Rain,1
+Vistara,HYD,HYD,20,3,582,Clear,0
+Indigo,DEL,HYD,23,4,2421,Fog,1
+SpiceJet,BLR,MAA,21,0,2694,Clear,1
+Air India,HYD,BOM,14,1,2344,Clear,0
+Vistara,BLR,BOM,20,0,2671,Rain,1
+Air India,MAA,BOM,19,5,538,Fog,1
+Indigo,BLR,BOM,22,5,1720,Clear,1
+Vistara,BLR,BOM,3,5,2684,Rain,1
+SpiceJet,DEL,MAA,20,2,640,Rain,1
+Air India,MAA,BLR,20,1,1191,Clear,0
+Vistara,BLR,DEL,0,6,1786,Clear,0
+Indigo,BLR,BOM,14,5,761,Fog,1
+SpiceJet,MAA,BLR,16,6,1616,Fog,1
+Air India,MAA,HYD,18,3,1097,Clear,0
+Air India,HYD,MAA,13,3,1032,Clear,0
+Vistara,DEL,BLR,18,6,461,Rain,1
+SpiceJet,MAA,BOM,17,0,2795,Fog,1
+SpiceJet,MAA,BOM,1,5,1778,Clear,0
+SpiceJet,BOM,BOM,5,2,2612,Clear,0
+SpiceJet,MAA,BLR,12,3,1309,Fog,0
+Indigo,DEL,BOM,16,4,431,Clear,0
+SpiceJet,BLR,BLR,5,1,2157,Rain,1
+Air India,BLR,BOM,20,4,2467,Rain,1
+Air India,BLR,HYD,21,6,2215,Clear,1
+Indigo,BLR,HYD,4,3,1542,Fog,1
+Air India,BOM,DEL,6,3,971,Rain,0
+Air India,MAA,BOM,0,0,804,Fog,1
+SpiceJet,BLR,BOM,12,0,2456,Fog,1
+Air India,HYD,BLR,18,5,1561,Fog,1
+Indigo,BLR,BLR,21,6,592,Rain,1
+SpiceJet,MAA,BOM,0,1,2310,Rain,1
+Vistara,BLR,DEL,12,5,1127,Clear,0
+SpiceJet,BOM,BOM,10,0,486,Fog,1
+Indigo,DEL,BLR,6,2,1359,Rain,0
+SpiceJet,DEL,BOM,19,1,2603,Rain,1
+SpiceJet,MAA,BLR,2,2,1758,Clear,0
+Indigo,DEL,BOM,0,5,1942,Rain,1
+SpiceJet,DEL,MAA,7,0,1331,Rain,1
+Indigo,HYD,BLR,16,1,1501,Rain,1
+Indigo,MAA,DEL,12,5,2388,Clear,0
+Vistara,MAA,MAA,13,3,2460,Clear,0
+Air India,DEL,BOM,4,5,1153,Fog,1
+Air India,DEL,BLR,23,6,2425,Rain,1
+SpiceJet,DEL,MAA,21,4,1018,Clear,0
+SpiceJet,BOM,DEL,22,3,2146,Clear,1
+Vistara,BLR,BLR,23,2,1177,Clear,0
+Vistara,BOM,MAA,5,3,701,Fog,0
+Vistara,MAA,MAA,21,5,363,Fog,1
+Indigo,HYD,MAA,5,3,2999,Fog,1
+Vistara,BLR,HYD,20,4,1748,Fog,1
+Vistara,HYD,BOM,7,6,672,Fog,1
+SpiceJet,MAA,BLR,12,5,605,Rain,1
+Vistara,MAA,BLR,17,4,2556,Rain,1
+Indigo,HYD,BLR,22,3,2814,Clear,1
+Indigo,HYD,MAA,3,4,1231,Fog,0
+SpiceJet,HYD,BOM,16,3,2290,Fog,1
+Vistara,MAA,DEL,4,1,1715,Clear,0
+Vistara,DEL,BLR,2,3,2994,Rain,1
+Indigo,HYD,BOM,3,0,661,Fog,1
+Vistara,BLR,BOM,22,4,1587,Fog,1
+Vistara,MAA,HYD,4,6,1015,Fog,1
+Vistara,BOM,BLR,13,4,1945,Rain,1
+Air India,BOM,MAA,14,2,842,Rain,0
+SpiceJet,BLR,BOM,19,6,1847,Fog,1
+Air India,DEL,BOM,16,6,1962,Fog,1
+SpiceJet,HYD,DEL,5,2,2541,Clear,0
+Indigo,MAA,HYD,9,0,951,Clear,0
+Vistara,HYD,BOM,21,4,1350,Rain,1
+SpiceJet,MAA,BOM,22,6,1369,Clear,0
+Air India,BOM,MAA,15,4,946,Fog,0
+Vistara,HYD,MAA,16,6,2152,Rain,1
+Indigo,BLR,DEL,13,2,1381,Clear,0
+SpiceJet,DEL,DEL,19,2,1248,Rain,1
+SpiceJet,BLR,DEL,11,3,1260,Fog,0
+SpiceJet,DEL,MAA,8,5,2396,Clear,0
+Vistara,HYD,MAA,14,4,1102,Clear,0
+Air India,HYD,HYD,11,4,2954,Clear,0
+Air India,DEL,BLR,13,6,1980,Fog,1
+SpiceJet,BOM,BLR,21,3,1907,Rain,1
+Indigo,MAA,HYD,17,4,1702,Clear,0
+Indigo,BLR,BLR,19,6,2357,Rain,1
+Air India,BLR,MAA,5,0,1025,Rain,1
+Indigo,BLR,BLR,3,2,2863,Rain,1
+Air India,HYD,MAA,22,2,2571,Fog,1
+SpiceJet,BLR,HYD,11,5,1704,Fog,1
+Air India,MAA,DEL,12,2,502,Clear,0
+Air India,MAA,HYD,18,1,1241,Clear,0
+SpiceJet,DEL,BLR,21,0,888,Rain,1
+Indigo,HYD,MAA,12,0,870,Rain,1
+Air India,MAA,BLR,11,3,495,Rain,0
+Air India,BOM,BLR,19,1,1645,Fog,1
+SpiceJet,HYD,DEL,2,4,717,Fog,0
+Indigo,HYD,BLR,2,5,1942,Clear,0
+Air India,MAA,DEL,13,0,1665,Rain,1
+SpiceJet,BOM,MAA,17,1,308,Rain,0
+Air India,DEL,MAA,18,1,831,Fog,1
+Vistara,MAA,DEL,9,6,448,Clear,0
+SpiceJet,BOM,HYD,16,0,2730,Rain,1
+Indigo,HYD,MAA,14,6,1852,Rain,1
+Indigo,BOM,HYD,18,3,1335,Clear,0
+Indigo,HYD,MAA,8,1,775,Rain,0
+Indigo,MAA,MAA,3,2,1917,Fog,1
+Air India,MAA,BOM,14,1,2926,Clear,0
+Air India,BLR,BLR,18,4,2279,Rain,1
+Indigo,BLR,BLR,15,0,1376,Rain,1
+Indigo,BLR,HYD,7,4,505,Fog,0
+Indigo,MAA,BLR,16,3,1044,Fog,0
+Air India,DEL,HYD,20,5,1212,Fog,1
+Indigo,MAA,MAA,0,2,353,Rain,0
+Indigo,BOM,BOM,6,0,1903,Rain,1
+Vistara,MAA,BOM,20,1,2126,Rain,1
+Vistara,MAA,MAA,17,2,643,Clear,0
+Indigo,HYD,DEL,11,1,1492,Fog,0
+SpiceJet,HYD,DEL,15,3,2232,Clear,0
+Indigo,HYD,BLR,0,5,1484,Fog,1
+Vistara,MAA,HYD,14,0,1002,Rain,1
+SpiceJet,DEL,BOM,6,3,2874,Clear,0
+SpiceJet,BOM,BLR,16,3,1610,Clear,0
+Indigo,BOM,MAA,2,5,2198,Fog,1
+Vistara,DEL,BOM,10,3,2759,Clear,0
+Vistara,DEL,HYD,5,3,2916,Clear,0
+SpiceJet,BOM,HYD,5,1,498,Rain,0
+Indigo,BLR,DEL,14,6,688,Fog,1
+Air India,HYD,BLR,6,4,773,Clear,0
+Air India,HYD,MAA,10,1,1704,Rain,1
+Vistara,BOM,BOM,16,5,1064,Clear,0
+Air India,DEL,HYD,22,2,1954,Rain,1
+Vistara,BLR,BOM,17,5,891,Clear,0
+Vistara,BOM,MAA,21,5,2148,Rain,1
+Vistara,HYD,BOM,23,5,1395,Rain,1
+Air India,MAA,BLR,20,5,1281,Fog,1
+Vistara,DEL,DEL,18,3,467,Rain,1
+SpiceJet,MAA,BOM,7,5,583,Clear,0
+Indigo,BOM,DEL,23,2,1498,Rain,1
+Indigo,HYD,MAA,19,5,1543,Rain,1
+Vistara,BLR,DEL,7,1,1190,Clear,0
+Indigo,MAA,BOM,20,3,2481,Clear,1
+Air India,BLR,BOM,10,1,1954,Rain,1
+Air India,HYD,HYD,20,3,421,Clear,0
+Indigo,MAA,BOM,2,1,1132,Rain,0
+Air India,BLR,DEL,22,0,2222,Rain,1
+Indigo,BLR,HYD,13,4,1321,Rain,0
+Indigo,MAA,BOM,8,4,2293,Clear,0
+Indigo,HYD,BOM,0,3,1194,Fog,0
+Vistara,BLR,MAA,0,0,1815,Fog,1
+Indigo,BOM,HYD,11,2,588,Rain,0
+Vistara,MAA,MAA,10,0,1376,Rain,1
+Indigo,DEL,MAA,20,6,1671,Clear,1
+Indigo,DEL,MAA,0,3,1374,Fog,0
+Indigo,HYD,BLR,19,0,1138,Fog,1
+Air India,BOM,MAA,11,2,339,Fog,0
+Vistara,BLR,DEL,16,3,2597,Clear,0
+Vistara,DEL,BOM,14,4,2565,Clear,0
+Indigo,HYD,BLR,1,5,478,Clear,0
+Indigo,BOM,MAA,17,0,482,Rain,1
+Air India,BOM,BOM,15,4,2059,Clear,0
+Air India,HYD,HYD,3,4,1487,Rain,0
+Air India,HYD,HYD,7,1,2069,Rain,1
+Vistara,BLR,BOM,1,2,1700,Rain,1
+Vistara,HYD,DEL,13,6,1004,Rain,1
+Vistara,BLR,BOM,14,5,796,Clear,0
+Indigo,BLR,BOM,8,0,896,Clear,0
+Vistara,MAA,BLR,1,4,2808,Fog,1
+SpiceJet,BOM,HYD,16,4,773,Fog,0
+SpiceJet,BOM,HYD,9,6,984,Rain,1
+Air India,BOM,MAA,8,2,1360,Fog,0
+Vistara,MAA,BOM,1,5,1922,Fog,1
+SpiceJet,BLR,BOM,23,5,1964,Fog,1
+Air India,BLR,DEL,18,6,618,Rain,1
+Vistara,HYD,HYD,16,4,1735,Fog,1
+Indigo,MAA,DEL,10,4,2703,Clear,0
+SpiceJet,HYD,BLR,16,4,1994,Rain,1
+Indigo,MAA,MAA,9,4,2964,Clear,0
+Vistara,HYD,DEL,17,1,2288,Rain,1
+SpiceJet,DEL,HYD,22,1,528,Clear,0
+Vistara,BOM,BLR,5,6,1028,Fog,1
+Indigo,BOM,BOM,15,5,1587,Rain,1
+SpiceJet,BLR,BLR,17,3,1810,Clear,0
+Indigo,DEL,DEL,19,0,860,Rain,1
+Vistara,BOM,HYD,17,2,1675,Clear,0
+Vistara,BLR,DEL,0,3,1765,Fog,1
+Indigo,DEL,BOM,2,1,2982,Rain,1
+SpiceJet,BOM,BOM,14,1,2806,Rain,1
+Indigo,HYD,HYD,19,1,324,Clear,0
+Vistara,MAA,MAA,9,3,1454,Clear,0
+Indigo,DEL,BLR,20,1,669,Fog,1
+Vistara,BLR,BLR,4,3,1759,Clear,0
+Indigo,DEL,BOM,14,1,1311,Clear,0
+SpiceJet,BLR,DEL,22,4,910,Clear,0
+SpiceJet,DEL,DEL,13,4,1675,Fog,1
+Indigo,BLR,MAA,14,0,2125,Fog,1
+Indigo,BOM,DEL,9,1,2335,Rain,1
+SpiceJet,HYD,BLR,23,6,1520,Fog,1
+Vistara,BOM,DEL,8,0,2456,Clear,0
+SpiceJet,HYD,MAA,11,3,2183,Rain,1
+Vistara,BOM,BLR,6,0,2246,Fog,1
+Indigo,BOM,DEL,4,1,1019,Fog,0
+Indigo,DEL,BLR,23,3,1405,Clear,0
+Vistara,MAA,BOM,9,6,1860,Clear,0
+Indigo,BLR,BOM,7,3,2779,Fog,1
+Vistara,BLR,BOM,21,4,2220,Rain,1
+Air India,BLR,DEL,19,3,935,Clear,0
+SpiceJet,HYD,MAA,15,3,1472,Fog,0
+Air India,BLR,BLR,11,0,2053,Fog,1
+Vistara,BLR,HYD,8,6,2714,Clear,0
+SpiceJet,DEL,BOM,9,5,2761,Rain,1
+Vistara,BOM,BOM,15,3,2226,Rain,1
+SpiceJet,BLR,HYD,9,2,655,Rain,0
+SpiceJet,MAA,HYD,8,5,2358,Clear,0
+SpiceJet,BLR,DEL,2,4,1739,Clear,0
+SpiceJet,HYD,BLR,18,6,1894,Clear,1
+Vistara,HYD,BOM,10,6,1975,Rain,1
+SpiceJet,HYD,MAA,5,4,2170,Rain,1
+SpiceJet,BLR,DEL,5,3,1445,Clear,0
+Air India,DEL,DEL,14,0,2412,Clear,0
+Indigo,MAA,MAA,14,5,424,Clear,0
+Indigo,BLR,MAA,12,4,611,Rain,0
+Air India,DEL,MAA,21,4,1074,Fog,1
+Air India,DEL,HYD,4,2,1773,Fog,1
+Vistara,BLR,BOM,13,3,2131,Rain,1
+Vistara,BLR,HYD,20,5,993,Clear,0
+Vistara,DEL,BOM,1,4,1482,Clear,0
+Air India,DEL,HYD,22,6,1676,Clear,1
+Air India,DEL,BLR,11,4,2143,Clear,0
+SpiceJet,BLR,BOM,19,4,1289,Rain,1
+Vistara,DEL,DEL,13,4,2052,Fog,1
+Vistara,HYD,BOM,18,0,2753,Fog,1
+Vistara,BLR,BOM,23,1,2016,Rain,1
+Indigo,HYD,BOM,19,2,1926,Clear,1
+SpiceJet,BOM,BLR,14,6,2984,Fog,1
+Vistara,BLR,HYD,19,0,1189,Rain,1
+Vistara,BOM,DEL,23,2,1678,Clear,1
+Vistara,DEL,HYD,16,4,788,Fog,0
+Indigo,DEL,HYD,13,2,2586,Rain,1
+Indigo,MAA,MAA,22,3,479,Fog,1
+Air India,DEL,BLR,17,3,1742,Fog,1
+SpiceJet,BOM,MAA,21,1,2007,Rain,1
+Air India,DEL,BLR,23,1,2664,Rain,1
+SpiceJet,BLR,HYD,4,2,1567,Fog,1
+Indigo,DEL,HYD,21,0,531,Fog,1
+Vistara,MAA,BLR,11,0,2112,Rain,1
+Air India,DEL,HYD,9,4,1912,Clear,0
+Vistara,BOM,HYD,7,0,1626,Clear,0
+Air India,BOM,DEL,5,1,630,Clear,0
+Indigo,DEL,MAA,14,0,860,Clear,0
+Indigo,BOM,MAA,11,4,547,Rain,0
+Indigo,BOM,MAA,5,3,582,Clear,0
+Air India,MAA,BOM,11,0,1610,Fog,1
+SpiceJet,BLR,DEL,14,0,1239,Clear,0
+Air India,MAA,MAA,11,1,2379,Rain,1
+SpiceJet,HYD,MAA,8,2,1823,Clear,0
+Air India,MAA,DEL,18,3,829,Clear,0
+Air India,DEL,HYD,20,2,680,Rain,1
+Indigo,BLR,MAA,1,4,362,Clear,0
+Vistara,DEL,HYD,12,4,427,Rain,0
+Vistara,HYD,MAA,12,2,1851,Clear,0
+SpiceJet,BLR,BLR,7,1,2510,Rain,1
+Vistara,BOM,BOM,12,5,594,Clear,0
+Air India,MAA,MAA,3,1,478,Fog,0
+Air India,DEL,BLR,5,5,528,Fog,1
+Indigo,HYD,DEL,5,5,1182,Rain,1
+Indigo,BOM,BLR,20,1,693,Rain,1
+Vistara,MAA,DEL,11,5,371,Rain,1
+SpiceJet,BOM,MAA,11,5,617,Fog,1
+Vistara,MAA,DEL,16,5,894,Rain,1
+Vistara,BLR,BLR,6,3,678,Clear,0
+Vistara,BOM,BOM,14,4,1206,Rain,0
+Vistara,BOM,HYD,23,5,435,Rain,1
+Air India,BOM,HYD,16,4,1701,Clear,0
+SpiceJet,BLR,BOM,9,6,1442,Clear,0
+Air India,HYD,HYD,22,4,1205,Fog,1
+SpiceJet,MAA,MAA,19,6,829,Clear,0
+Indigo,BOM,MAA,5,3,822,Clear,0
+Vistara,BLR,BLR,8,4,686,Rain,0
+Air India,HYD,BLR,14,2,2921,Fog,1
+SpiceJet,MAA,DEL,15,0,2930,Clear,0
+Indigo,BLR,BLR,20,3,872,Fog,1
+Indigo,MAA,MAA,7,0,943,Clear,0
+Vistara,BOM,BLR,15,2,2920,Fog,1
+SpiceJet,HYD,HYD,4,1,1592,Clear,0
+Air India,BLR,DEL,17,1,846,Rain,0
+Vistara,HYD,DEL,19,5,1809,Fog,1
+Air India,BOM,MAA,13,1,2785,Fog,1
+Indigo,HYD,BLR,1,3,1886,Clear,0
+Air India,HYD,HYD,22,1,854,Fog,1
+Air India,DEL,BLR,22,3,2063,Clear,1
+Vistara,HYD,BOM,2,3,2458,Fog,1
+Air India,MAA,BLR,13,0,2874,Fog,1
+Vistara,BLR,MAA,6,1,2524,Rain,1
+Indigo,DEL,BLR,14,4,1874,Rain,1
+Vistara,BLR,DEL,16,6,923,Fog,1
+Vistara,BLR,HYD,0,1,2288,Rain,1
+SpiceJet,BOM,MAA,8,1,1243,Fog,0
+Air India,BOM,BOM,21,1,772,Clear,0
+Indigo,DEL,HYD,13,5,1886,Fog,1
+Vistara,BOM,HYD,15,4,1293,Fog,0
+Indigo,BOM,DEL,20,4,1421,Rain,1
+SpiceJet,BOM,DEL,12,3,1734,Rain,1
+Air India,BLR,DEL,5,4,469,Clear,0
+Vistara,DEL,MAA,21,3,1313,Clear,0
+Air India,BLR,BLR,0,6,355,Clear,0
+SpiceJet,MAA,HYD,20,0,2056,Fog,1
+SpiceJet,BLR,BLR,3,3,2672,Clear,0
+Indigo,MAA,BLR,2,1,957,Clear,0
+Vistara,HYD,DEL,16,2,1256,Rain,0
+Indigo,HYD,BLR,1,2,559,Rain,0
+SpiceJet,MAA,HYD,18,5,940,Clear,0
+Air India,MAA,HYD,19,1,2909,Clear,1
+Indigo,BLR,BOM,22,3,2687,Fog,1
+Indigo,MAA,MAA,21,1,703,Fog,1
+Air India,DEL,BLR,7,5,2879,Rain,1
+Indigo,HYD,MAA,14,4,1094,Clear,0
+Air India,HYD,MAA,5,3,1861,Clear,0
+Vistara,MAA,MAA,22,6,1483,Clear,0
+Air India,BOM,MAA,19,1,2941,Clear,1
+Vistara,BOM,HYD,1,4,2964,Clear,0
+Air India,MAA,BLR,14,5,2999,Fog,1
+SpiceJet,DEL,BOM,19,4,1013,Fog,1
+SpiceJet,BOM,MAA,11,3,2691,Clear,0
+Vistara,MAA,BOM,2,5,1696,Fog,1
+Vistara,DEL,HYD,9,5,2257,Fog,1
+SpiceJet,DEL,HYD,13,5,2393,Clear,0
+Vistara,BLR,DEL,21,0,2052,Fog,1
+Air India,DEL,MAA,13,5,1203,Clear,0
+Air India,BOM,DEL,2,0,2402,Fog,1
+SpiceJet,BOM,BOM,0,4,1401,Clear,0
+Indigo,MAA,BLR,19,6,1994,Clear,1
+Air India,MAA,DEL,0,0,1155,Fog,1
+Vistara,DEL,HYD,1,4,1595,Fog,1
+Indigo,HYD,MAA,18,0,959,Rain,1
+Indigo,BLR,BOM,23,4,410,Clear,0
+Air India,HYD,HYD,9,4,1338,Clear,0
+Air India,DEL,BLR,3,6,2425,Clear,0
+Indigo,DEL,MAA,3,5,800,Clear,0
+Indigo,HYD,BLR,12,6,2935,Fog,1
+SpiceJet,BLR,BLR,8,6,717,Fog,1
+Vistara,HYD,MAA,6,5,2163,Rain,1
+SpiceJet,MAA,MAA,15,4,574,Clear,0
+Air India,BOM,BLR,17,5,1520,Rain,1
+SpiceJet,MAA,BOM,2,4,2054,Rain,1
+SpiceJet,BOM,MAA,19,5,2068,Rain,1
+SpiceJet,DEL,HYD,19,2,1433,Rain,1
+SpiceJet,BLR,DEL,9,0,2541,Rain,1
+Vistara,HYD,BOM,23,6,1842,Fog,1
+Vistara,BLR,MAA,21,4,2267,Fog,1
+Indigo,HYD,MAA,15,1,1098,Rain,0
+Air India,MAA,BOM,2,5,2263,Fog,1
+SpiceJet,MAA,DEL,10,5,2648,Fog,1
+Indigo,HYD,BLR,9,3,2915,Rain,1
+Indigo,BLR,HYD,15,1,2496,Fog,1
+Indigo,HYD,MAA,7,1,1068,Fog,0
+Vistara,DEL,DEL,8,6,1784,Clear,0
+SpiceJet,MAA,HYD,14,2,438,Rain,0
+SpiceJet,DEL,BOM,20,0,1160,Clear,0
+Air India,MAA,MAA,2,2,2159,Clear,0
+SpiceJet,MAA,BLR,3,0,2639,Rain,1
+SpiceJet,BOM,BOM,12,4,634,Clear,0
+Indigo,DEL,MAA,11,6,2158,Clear,0
+Air India,DEL,DEL,20,2,1507,Fog,1
+SpiceJet,BOM,HYD,8,3,2654,Clear,0
+Vistara,BLR,HYD,13,0,1224,Rain,1
+SpiceJet,DEL,MAA,18,2,1280,Fog,1
+Indigo,HYD,BOM,6,6,1585,Fog,1
+Vistara,BOM,BLR,15,3,1633,Fog,1
+Indigo,DEL,DEL,21,6,643,Rain,1
+SpiceJet,BLR,MAA,19,1,956,Rain,1
+Vistara,DEL,DEL,4,5,2096,Rain,1
+Air India,MAA,HYD,9,4,2149,Clear,0
+Air India,HYD,BLR,17,6,560,Clear,0
+Vistara,BOM,DEL,10,4,1685,Fog,1
+Vistara,MAA,MAA,6,6,468,Fog,1
+Indigo,BLR,BLR,13,1,959,Rain,0
+Vistara,MAA,BOM,19,6,499,Rain,1
+Indigo,MAA,MAA,17,6,1708,Clear,0
+SpiceJet,BLR,DEL,10,2,881,Clear,0
+Indigo,MAA,BLR,21,5,865,Rain,1
+Vistara,BOM,MAA,11,1,2742,Rain,1
+Vistara,DEL,BLR,17,3,2698,Clear,0
+SpiceJet,MAA,BLR,1,5,327,Fog,1
+Vistara,BOM,BLR,22,0,2198,Fog,1
+Vistara,DEL,DEL,0,2,931,Clear,0
+Air India,DEL,MAA,22,5,2727,Clear,1
+Air India,MAA,HYD,9,0,1925,Fog,1
+SpiceJet,BOM,HYD,20,1,2875,Clear,1
+Indigo,MAA,DEL,0,6,2336,Fog,1
+Air India,BLR,DEL,5,4,1610,Fog,1
+Indigo,DEL,BLR,6,5,2065,Clear,0
+Vistara,MAA,MAA,16,5,1106,Rain,1
+Air India,DEL,MAA,8,0,2574,Rain,1
+SpiceJet,BOM,BOM,6,0,2374,Rain,1
+SpiceJet,HYD,BOM,16,4,1440,Rain,0
+SpiceJet,MAA,HYD,2,0,388,Rain,1
+Air India,MAA,BOM,15,0,2966,Rain,1
+Indigo,DEL,BOM,4,5,2058,Rain,1
+Vistara,BOM,HYD,19,4,421,Clear,0
+Indigo,BLR,HYD,17,4,2217,Clear,0
+Indigo,BOM,BOM,0,6,1165,Rain,1
+Vistara,MAA,MAA,3,5,332,Clear,0
+Vistara,BLR,BOM,22,6,902,Fog,1
+Air India,BOM,BLR,10,1,995,Rain,0
+Air India,HYD,BLR,19,1,824,Fog,1
+Air India,DEL,BLR,8,5,1347,Clear,0
+Air India,BOM,DEL,7,0,1648,Rain,1
+Air India,BOM,BLR,7,2,2381,Fog,1
+Vistara,HYD,MAA,4,1,546,Clear,0
+Indigo,MAA,DEL,11,1,2396,Rain,1
+Air India,DEL,DEL,0,5,2262,Rain,1
+Air India,BOM,BLR,14,6,2527,Fog,1
+Indigo,BLR,BOM,17,5,1693,Fog,1
+Air India,BOM,HYD,5,2,2207,Fog,1
+Indigo,DEL,BOM,9,2,2323,Clear,0
+Indigo,BOM,BOM,13,4,1037,Fog,0
+Vistara,HYD,DEL,20,5,2268,Fog,1
+SpiceJet,BOM,DEL,7,1,2937,Fog,1
+Vistara,BOM,DEL,2,6,2843,Rain,1
+SpiceJet,BLR,MAA,21,6,2778,Fog,1
+SpiceJet,HYD,MAA,21,3,1736,Fog,1
+SpiceJet,HYD,HYD,18,3,663,Clear,0
+Air India,BOM,DEL,11,0,2657,Clear,0
+Vistara,BLR,BLR,11,1,1281,Fog,0
+SpiceJet,BOM,DEL,14,3,1602,Clear,0
+Indigo,BOM,MAA,6,6,526,Clear,0
+Air India,DEL,DEL,3,1,1566,Clear,0
+Vistara,DEL,MAA,20,5,2357,Rain,1
+SpiceJet,BLR,DEL,8,1,1715,Fog,1
+Indigo,MAA,BLR,21,3,2395,Fog,1
+Vistara,DEL,HYD,15,6,1947,Fog,1
+Vistara,MAA,BLR,12,1,2551,Clear,0
+Air India,HYD,MAA,3,2,456,Clear,0
+Vistara,DEL,BOM,23,0,2373,Clear,1
+Air India,DEL,BLR,8,4,2768,Rain,1
+SpiceJet,BLR,DEL,20,6,2001,Clear,1
+Air India,MAA,HYD,17,3,1060,Rain,0
+Indigo,DEL,DEL,14,5,1073,Fog,1
+Air India,DEL,DEL,14,4,2611,Clear,0
+Indigo,BLR,BLR,5,0,1852,Rain,1
+Air India,BLR,HYD,10,6,2935,Rain,1
+Vistara,MAA,BOM,7,6,1257,Clear,0
+SpiceJet,HYD,DEL,20,2,2817,Rain,1
+Indigo,HYD,HYD,16,2,553,Clear,0
+Air India,BOM,BOM,23,2,1869,Rain,1
+Air India,DEL,DEL,16,2,417,Fog,0
+Air India,MAA,HYD,23,3,849,Fog,1
+Vistara,DEL,BLR,17,6,1210,Fog,1
+Vistara,MAA,DEL,3,3,1169,Clear,0
+Indigo,MAA,DEL,14,1,1107,Fog,0
+Indigo,MAA,HYD,1,5,1972,Fog,1
+Vistara,DEL,DEL,1,1,1120,Fog,0
+Indigo,BLR,BOM,9,5,2081,Clear,0
+SpiceJet,DEL,DEL,2,0,1521,Rain,1
+SpiceJet,MAA,MAA,7,1,1901,Clear,0
+Vistara,BOM,BOM,19,0,2911,Clear,1
+Indigo,HYD,HYD,6,0,2761,Fog,1
+Air India,MAA,BOM,11,0,1179,Rain,1
+SpiceJet,BOM,MAA,18,2,1292,Fog,1
+Vistara,BLR,MAA,14,4,300,Fog,0
+Indigo,MAA,DEL,13,4,466,Clear,0
+Vistara,BOM,DEL,15,3,2363,Clear,0
+Air India,MAA,BLR,13,0,411,Clear,0
+SpiceJet,DEL,BOM,2,2,1425,Fog,0
+Vistara,BOM,BLR,17,1,2941,Rain,1
+Vistara,DEL,MAA,21,1,1729,Rain,1
+Vistara,DEL,DEL,5,3,2305,Fog,1
+Air India,BOM,DEL,16,3,2343,Rain,1
+Vistara,HYD,DEL,22,0,806,Fog,1
+Air India,BOM,HYD,13,0,1934,Rain,1
+Air India,HYD,MAA,13,1,970,Fog,0
+Air India,MAA,DEL,19,1,1990,Rain,1
+SpiceJet,MAA,MAA,12,1,2844,Clear,0
+SpiceJet,BOM,DEL,2,1,1264,Clear,0
+Vistara,MAA,BOM,12,4,580,Clear,0
+Vistara,BLR,MAA,23,0,650,Clear,0
+SpiceJet,DEL,BLR,1,0,2681,Fog,1
+Indigo,DEL,HYD,8,1,2249,Rain,1
+SpiceJet,HYD,BLR,12,2,2266,Fog,1
+Air India,MAA,MAA,7,1,1847,Clear,0
+SpiceJet,HYD,DEL,15,5,1606,Rain,1
+Air India,DEL,MAA,23,6,2264,Fog,1
+Vistara,DEL,HYD,2,6,1027,Clear,0
+Indigo,MAA,MAA,12,3,1122,Rain,0
+Vistara,BLR,DEL,3,5,1737,Rain,1
+Air India,BLR,BLR,17,2,2361,Clear,0
+Air India,MAA,BOM,1,3,1379,Clear,0
+Air India,MAA,BLR,19,6,2689,Rain,1
+Indigo,HYD,DEL,21,2,498,Clear,0
+SpiceJet,MAA,DEL,20,3,2183,Fog,1
+Vistara,BLR,HYD,14,1,977,Clear,0
+Vistara,MAA,MAA,16,1,1764,Clear,0
+SpiceJet,HYD,MAA,9,2,377,Clear,0
+Vistara,HYD,BLR,0,3,2459,Rain,1
+Indigo,HYD,BOM,5,4,834,Rain,0
+Vistara,HYD,BOM,2,2,1698,Clear,0
+Air India,BOM,HYD,18,2,1465,Rain,1
+SpiceJet,MAA,DEL,6,5,1520,Clear,0
+Indigo,DEL,HYD,12,0,1089,Fog,1
+SpiceJet,MAA,MAA,12,2,1863,Rain,1
+Indigo,BOM,DEL,16,4,1622,Clear,0
+Air India,HYD,HYD,0,1,1399,Rain,0
+SpiceJet,BOM,BLR,13,3,2877,Fog,1
+Vistara,BLR,MAA,2,0,2447,Fog,1
+Indigo,BLR,BOM,13,3,1802,Clear,0
+SpiceJet,MAA,HYD,23,1,1791,Rain,1
+Vistara,MAA,MAA,0,2,1959,Fog,1
+SpiceJet,DEL,MAA,15,5,2200,Rain,1
+SpiceJet,DEL,BOM,9,4,1615,Clear,0
+SpiceJet,BLR,BOM,12,0,424,Fog,1
+Indigo,HYD,BOM,3,4,818,Fog,0
+Vistara,BOM,HYD,8,6,2370,Rain,1
+Air India,DEL,BOM,13,4,461,Fog,0
+Indigo,DEL,BLR,3,4,2976,Clear,0
+Indigo,HYD,MAA,9,4,2853,Clear,0
+Indigo,HYD,BOM,7,1,1181,Fog,0
+Air India,MAA,MAA,22,4,1344,Clear,0
+Vistara,BOM,DEL,2,5,2087,Fog,1
+Vistara,HYD,DEL,22,4,2161,Fog,1
+Vistara,DEL,BOM,6,1,782,Fog,0
+SpiceJet,DEL,MAA,9,3,1825,Fog,1
+SpiceJet,BLR,DEL,2,1,2266,Rain,1
+SpiceJet,HYD,BOM,1,6,2656,Fog,1
+Air India,MAA,MAA,14,6,1173,Clear,0
+SpiceJet,BOM,BOM,8,5,1876,Rain,1
+Air India,MAA,MAA,14,5,2550,Clear,0
+Vistara,DEL,DEL,16,2,2987,Fog,1
+SpiceJet,MAA,BOM,6,1,441,Clear,0
+SpiceJet,DEL,DEL,19,3,2179,Rain,1
+Indigo,DEL,BOM,17,2,1303,Clear,0
+Air India,DEL,HYD,14,2,2962,Rain,1
+Vistara,DEL,DEL,17,0,2454,Fog,1
+Indigo,DEL,DEL,23,4,2314,Fog,1
+Indigo,BLR,BLR,22,2,828,Clear,0
+Vistara,MAA,DEL,11,2,2923,Clear,0
+Indigo,BLR,MAA,22,5,1268,Fog,1
+Air India,BLR,BOM,20,3,2072,Fog,1
+Air India,HYD,HYD,7,2,2638,Clear,0
+SpiceJet,HYD,MAA,1,6,1104,Fog,1
+Indigo,HYD,MAA,1,3,1634,Rain,1
+SpiceJet,BOM,MAA,4,4,967,Rain,0
+Indigo,HYD,MAA,0,6,684,Clear,0
+Air India,MAA,HYD,21,5,1908,Clear,1
+Air India,BLR,BLR,3,6,312,Fog,1
+Air India,MAA,DEL,5,0,2507,Fog,1
+Indigo,HYD,MAA,22,0,1607,Rain,1
+Air India,BOM,DEL,12,4,2912,Clear,0
+Indigo,BOM,DEL,18,4,2355,Clear,1
+SpiceJet,BLR,MAA,10,6,371,Clear,0
+Indigo,MAA,BLR,12,5,2445,Clear,0
+SpiceJet,DEL,DEL,7,5,2434,Rain,1
+Indigo,MAA,BOM,6,1,2165,Rain,1
+SpiceJet,HYD,DEL,12,2,400,Clear,0
+Air India,DEL,MAA,0,2,580,Rain,0
+SpiceJet,BOM,HYD,5,2,1182,Clear,0
+Air India,BLR,DEL,6,3,1612,Rain,1
+Air India,BLR,BLR,15,1,2543,Fog,1
+SpiceJet,BOM,BOM,14,6,2738,Rain,1
+Indigo,HYD,BOM,19,2,908,Clear,0
+Indigo,BOM,HYD,1,3,749,Fog,0
+Vistara,HYD,HYD,22,3,1584,Clear,1
+Indigo,DEL,DEL,15,0,1835,Fog,1
+Vistara,BOM,MAA,16,3,420,Fog,0
+Indigo,HYD,BLR,23,4,2679,Rain,1
+Indigo,DEL,BOM,14,5,1375,Rain,1
+Air India,BOM,HYD,2,3,617,Fog,0
+Vistara,BLR,BLR,3,4,1001,Fog,0
+Indigo,BOM,MAA,11,4,1316,Fog,0
+Vistara,MAA,BOM,4,0,320,Clear,0
+Air India,BOM,BOM,16,6,2746,Rain,1
+Air India,MAA,MAA,5,0,2038,Clear,0
+Vistara,DEL,BOM,9,3,2549,Rain,1
+Air India,BOM,MAA,21,0,2813,Clear,1
+SpiceJet,DEL,BOM,17,0,1195,Rain,1
+SpiceJet,DEL,DEL,9,6,1482,Fog,1
+Air India,HYD,MAA,5,5,2657,Fog,1
+SpiceJet,DEL,BLR,23,2,2851,Rain,1
+Indigo,DEL,DEL,5,3,2373,Fog,1
+Vistara,BOM,BLR,19,6,365,Fog,1
+Indigo,BOM,BOM,14,3,562,Clear,0
+Vistara,BLR,BLR,3,3,771,Rain,0
+Air India,HYD,DEL,15,0,2514,Fog,1
+Indigo,DEL,MAA,21,5,642,Rain,1
+Air India,HYD,HYD,23,0,1017,Clear,0
+Air India,MAA,BLR,7,4,2760,Rain,1
+Vistara,DEL,HYD,6,1,1994,Clear,0
+Vistara,HYD,BLR,18,1,1538,Clear,1
+Vistara,BLR,BLR,16,6,2325,Clear,0
+Indigo,BLR,MAA,20,1,2830,Fog,1
+SpiceJet,DEL,BOM,12,6,1355,Clear,0
+Vistara,MAA,DEL,14,2,314,Rain,0
+Vistara,BLR,DEL,1,0,2169,Rain,1
+Indigo,BLR,DEL,9,4,316,Fog,0
+Vistara,MAA,BOM,12,4,2881,Fog,1
+Indigo,HYD,HYD,17,1,2079,Clear,0
+Air India,BLR,DEL,22,5,2249,Clear,1
+Vistara,BOM,HYD,10,2,380,Clear,0
+Vistara,BLR,BOM,12,6,2783,Fog,1
+Air India,HYD,BOM,18,2,1318,Fog,1
+Air India,HYD,MAA,23,1,1079,Rain,1
+Air India,DEL,DEL,23,6,2124,Clear,1
+Vistara,BOM,MAA,21,6,2533,Clear,1
+SpiceJet,HYD,DEL,4,1,2769,Rain,1
+SpiceJet,MAA,BOM,2,0,2813,Rain,1
+SpiceJet,BOM,BOM,18,5,2430,Rain,1
+Vistara,BOM,BLR,22,2,2914,Rain,1
+Air India,MAA,BLR,12,4,2990,Clear,0
+Vistara,BLR,BOM,4,1,624,Fog,0
+Air India,MAA,BOM,11,0,2398,Clear,0
+Vistara,MAA,HYD,13,4,1350,Rain,0
+Vistara,BLR,HYD,5,2,976,Fog,0
+Air India,BLR,MAA,21,1,2329,Clear,1
+SpiceJet,BLR,BLR,8,6,2311,Rain,1
+Air India,BLR,BLR,16,5,1092,Fog,1
+Indigo,BLR,BOM,7,1,1494,Fog,0
+Indigo,MAA,BOM,12,5,2464,Fog,1
+Air India,DEL,MAA,4,0,1204,Clear,0
+Vistara,DEL,BLR,21,0,801,Rain,1
+Indigo,HYD,HYD,21,2,1098,Clear,0
+Indigo,DEL,DEL,16,5,1423,Clear,0
+Vistara,DEL,MAA,2,1,1442,Clear,0
+Vistara,MAA,DEL,5,0,2416,Fog,1
+SpiceJet,BLR,HYD,13,1,520,Rain,0
+Vistara,BLR,HYD,14,2,2570,Clear,0
+Air India,MAA,DEL,13,5,2558,Rain,1
+Air India,DEL,MAA,10,1,1230,Fog,0
+SpiceJet,MAA,DEL,10,4,1185,Clear,0
+Indigo,HYD,MAA,8,1,561,Rain,0
+Indigo,BLR,MAA,5,3,2865,Fog,1
+Vistara,BOM,BOM,14,3,1571,Clear,0
+Air India,HYD,BLR,11,6,1097,Clear,0
+Indigo,HYD,BLR,5,2,1580,Rain,1
+SpiceJet,MAA,HYD,0,2,2887,Rain,1
+SpiceJet,DEL,BOM,15,2,716,Clear,0
+Air India,BLR,BLR,19,4,2400,Clear,1
+SpiceJet,BOM,MAA,14,5,2087,Fog,1
+SpiceJet,HYD,MAA,1,4,337,Fog,0
+Air India,BOM,DEL,16,6,2655,Clear,0
+Vistara,DEL,DEL,2,1,1145,Rain,0
+Vistara,DEL,MAA,2,0,1197,Rain,1
+SpiceJet,BOM,MAA,4,5,352,Clear,0
+Vistara,BLR,DEL,16,3,905,Fog,0
+Vistara,DEL,BLR,22,3,751,Clear,0
+SpiceJet,BOM,HYD,16,6,760,Rain,1
+Vistara,HYD,DEL,19,3,1074,Clear,0
+SpiceJet,BOM,BLR,5,6,2158,Clear,0
+Indigo,BOM,BLR,0,1,1460,Fog,0
+Air India,MAA,BLR,6,1,1695,Rain,1
+Air India,DEL,BOM,14,2,2742,Rain,1
+Vistara,BLR,BOM,6,0,1360,Clear,0
+Vistara,BLR,BLR,18,2,1977,Rain,1
+Vistara,MAA,MAA,19,1,2994,Rain,1
+Air India,BLR,BOM,21,4,2610,Rain,1
+Indigo,BOM,DEL,10,2,2979,Rain,1
+Indigo,MAA,BOM,22,5,1582,Fog,1
+Air India,HYD,MAA,13,1,1646,Fog,1
+Indigo,DEL,HYD,12,1,2877,Fog,1
+Air India,DEL,BOM,19,4,2648,Fog,1
+Indigo,DEL,BLR,8,4,2188,Fog,1
+SpiceJet,BOM,BLR,8,4,784,Rain,0
+SpiceJet,HYD,BLR,15,0,391,Clear,0
+Air India,MAA,HYD,11,5,1487,Clear,0
+Indigo,MAA,MAA,9,1,1658,Fog,1
+Vistara,DEL,DEL,5,4,2662,Rain,1
+Indigo,HYD,MAA,17,0,2237,Fog,1
+SpiceJet,HYD,HYD,1,3,2585,Clear,0
+SpiceJet,HYD,BLR,19,5,2009,Rain,1
+Indigo,BLR,MAA,8,6,2430,Rain,1
+Indigo,BLR,DEL,18,6,2289,Rain,1
+Vistara,DEL,BLR,5,3,477,Clear,0
+Vistara,HYD,DEL,1,3,549,Clear,0
+Indigo,HYD,BOM,14,1,1064,Fog,0
+Indigo,MAA,DEL,16,0,390,Fog,1
+Indigo,MAA,BLR,15,0,638,Clear,0
+Indigo,DEL,BOM,20,3,1961,Fog,1
+Air India,HYD,BLR,7,5,2172,Clear,0
+Indigo,DEL,BLR,9,2,468,Rain,0
+Vistara,MAA,BOM,9,3,2925,Fog,1
+SpiceJet,MAA,DEL,17,1,1079,Clear,0
+Air India,BLR,HYD,9,3,469,Clear,0
+Indigo,DEL,HYD,8,5,2709,Clear,0
+SpiceJet,DEL,HYD,23,5,2591,Fog,1
+Air India,HYD,HYD,18,3,437,Fog,1
+SpiceJet,HYD,MAA,0,0,818,Rain,1
+Indigo,BLR,HYD,3,3,1721,Fog,1
+Indigo,BOM,BOM,23,4,2680,Fog,1
+Vistara,BOM,HYD,2,4,2910,Fog,1
+Indigo,BOM,BLR,9,2,2773,Rain,1
+Indigo,DEL,HYD,11,1,1459,Rain,0
+Air India,DEL,DEL,17,1,2988,Rain,1
+Vistara,MAA,BOM,22,6,1008,Fog,1
+Air India,DEL,BOM,19,0,1590,Clear,1
+SpiceJet,DEL,MAA,5,1,2335,Fog,1
+Indigo,DEL,BLR,20,2,406,Rain,1
+SpiceJet,BLR,BOM,1,4,2907,Fog,1
+Air India,DEL,DEL,9,0,2485,Fog,1
+Indigo,HYD,HYD,1,5,2962,Clear,0
+Indigo,HYD,BOM,8,4,2394,Clear,0
+Air India,MAA,DEL,9,2,2312,Fog,1
+Air India,BLR,HYD,1,0,1988,Rain,1
+Air India,HYD,MAA,7,3,2715,Fog,1
+Air India,BLR,BOM,23,1,305,Fog,1
+Air India,BLR,BOM,16,2,822,Fog,0
+Indigo,MAA,DEL,16,0,2876,Rain,1
+Air India,BLR,BLR,3,4,1978,Rain,1
+Indigo,DEL,MAA,17,0,365,Rain,1
+Indigo,BLR,BLR,11,3,2767,Rain,1
+Air India,MAA,BOM,16,2,797,Rain,0
+Air India,MAA,BLR,8,0,1792,Fog,1
+Vistara,MAA,HYD,18,5,2678,Rain,1
+Indigo,HYD,MAA,13,2,1300,Fog,0
+Air India,DEL,BLR,13,2,1962,Fog,1
+Air India,HYD,HYD,16,4,2317,Fog,1
+Air India,BOM,DEL,1,6,2877,Clear,0
+Vistara,DEL,BLR,7,1,2042,Rain,1
+Vistara,BLR,MAA,4,6,1924,Rain,1
+SpiceJet,MAA,HYD,6,5,2590,Fog,1
+Indigo,BOM,BLR,21,3,2697,Clear,1
+SpiceJet,DEL,DEL,15,0,1340,Rain,1
+Air India,HYD,BLR,15,6,1789,Fog,1
+Vistara,MAA,HYD,16,1,662,Clear,0
+Vistara,HYD,BLR,21,4,1934,Fog,1
+SpiceJet,DEL,MAA,6,1,824,Clear,0
+Vistara,DEL,BOM,19,2,1130,Fog,1
+Air India,BOM,HYD,7,2,2022,Rain,1
+Vistara,BLR,HYD,7,3,719,Fog,0
+SpiceJet,HYD,HYD,22,5,432,Fog,1
+Air India,BOM,HYD,10,0,2361,Clear,0
+SpiceJet,MAA,BLR,14,0,1367,Clear,0
+Vistara,BLR,MAA,17,4,1700,Rain,1
+SpiceJet,BOM,DEL,5,3,2642,Fog,1
+SpiceJet,HYD,MAA,21,0,1719,Clear,1
+Indigo,DEL,HYD,11,5,2792,Rain,1
+Vistara,MAA,BLR,14,2,2144,Rain,1
+Vistara,HYD,BLR,22,3,2759,Clear,1
+SpiceJet,BLR,HYD,5,1,929,Clear,0
+Indigo,BLR,BLR,17,6,620,Fog,1
+Vistara,DEL,HYD,23,6,1454,Rain,1
+Air India,DEL,MAA,19,3,2134,Clear,1
+SpiceJet,MAA,BOM,8,3,1522,Rain,1
+Vistara,MAA,BLR,7,5,1204,Fog,1
+Air India,DEL,HYD,13,5,335,Clear,0
+Vistara,DEL,HYD,18,0,2933,Rain,1
+Air India,BLR,BLR,18,6,2653,Clear,1
+SpiceJet,DEL,DEL,7,4,1890,Fog,1
+Vistara,BOM,HYD,1,4,311,Fog,0
+Vistara,HYD,BLR,3,5,2430,Fog,1
+Indigo,DEL,HYD,5,0,1731,Fog,1
+SpiceJet,MAA,DEL,2,0,2286,Clear,0
+Air India,BOM,BOM,2,0,2067,Clear,0
+Vistara,MAA,DEL,18,5,1734,Rain,1
+Vistara,BOM,MAA,10,4,1256,Rain,0
+Air India,DEL,BLR,9,0,1012,Clear,0
+SpiceJet,HYD,DEL,11,5,2342,Clear,0
+Indigo,MAA,BOM,13,1,1579,Rain,1
+Indigo,BOM,HYD,17,1,540,Clear,0
+Vistara,BLR,BLR,23,2,2255,Fog,1
+Air India,DEL,DEL,8,1,2312,Fog,1
+Vistara,HYD,BOM,14,3,1195,Fog,0
+Air India,DEL,DEL,23,2,1775,Rain,1
+Indigo,BLR,MAA,2,1,1324,Clear,0
+SpiceJet,HYD,BLR,22,3,900,Rain,1
+Air India,BLR,HYD,10,1,2629,Rain,1
+Indigo,DEL,BOM,9,5,2998,Clear,0
+Vistara,BOM,DEL,17,6,898,Rain,1
+Air India,DEL,BLR,3,3,2184,Fog,1
+SpiceJet,DEL,DEL,12,0,1442,Clear,0
+Vistara,DEL,BLR,5,5,1311,Fog,1
+Vistara,MAA,MAA,20,6,1828,Fog,1
+Indigo,BLR,DEL,12,3,1403,Clear,0
+Air India,BLR,MAA,19,5,1946,Fog,1
+Vistara,BLR,BOM,4,0,2000,Fog,1
+SpiceJet,MAA,MAA,19,3,1256,Fog,1
+Air India,BOM,BLR,13,3,518,Clear,0
+SpiceJet,DEL,BOM,12,6,1026,Clear,0
+Vistara,BOM,DEL,13,5,2030,Clear,0
+SpiceJet,MAA,DEL,7,1,1789,Rain,1
+Indigo,BLR,BLR,15,3,2117,Fog,1
+SpiceJet,DEL,HYD,12,1,817,Rain,0
+Air India,HYD,HYD,23,3,1111,Rain,1
+SpiceJet,HYD,DEL,14,4,2849,Fog,1
+SpiceJet,BOM,BLR,18,2,2405,Clear,1
+Indigo,BLR,HYD,0,1,1660,Rain,1
+SpiceJet,HYD,MAA,21,1,1113,Clear,0
+SpiceJet,BOM,DEL,1,6,913,Clear,0
+Vistara,MAA,MAA,17,0,725,Fog,1
+Vistara,BOM,BLR,18,4,1883,Rain,1
+Air India,BOM,MAA,7,0,1734,Rain,1
+Vistara,BOM,HYD,2,4,2111,Clear,0
+Vistara,DEL,HYD,22,4,1182,Fog,1
+Vistara,BOM,BOM,13,5,1998,Rain,1
+Vistara,BOM,DEL,8,5,731,Clear,0
+Indigo,DEL,BLR,7,5,1700,Clear,0
+Vistara,DEL,DEL,16,3,1247,Clear,0
+Indigo,MAA,MAA,22,6,1688,Fog,1
+Indigo,BLR,BLR,22,0,1967,Fog,1
+Vistara,HYD,BLR,23,2,2752,Clear,1
+SpiceJet,HYD,HYD,15,4,2839,Clear,0
+Indigo,BOM,MAA,9,4,2413,Fog,1
+SpiceJet,MAA,HYD,20,6,1211,Clear,0
+SpiceJet,BOM,HYD,9,1,690,Clear,0
+Vistara,HYD,BOM,23,3,382,Fog,1
+Air India,DEL,HYD,5,2,1302,Clear,0
+Vistara,BLR,DEL,21,5,780,Clear,0
+Air India,MAA,BLR,16,4,1076,Clear,0
+Air India,DEL,HYD,15,1,2054,Fog,1
+Vistara,BLR,DEL,14,0,1548,Fog,1
+Vistara,MAA,MAA,21,4,1436,Fog,1
+Air India,MAA,BLR,13,1,2999,Rain,1
+Vistara,HYD,MAA,3,0,1835,Rain,1
+Air India,DEL,DEL,3,3,2211,Rain,1
+SpiceJet,MAA,MAA,1,5,822,Rain,1
+Vistara,MAA,MAA,10,6,2232,Fog,1
+SpiceJet,BLR,MAA,3,0,1994,Clear,0
+Indigo,HYD,HYD,20,4,2552,Fog,1
+SpiceJet,BOM,HYD,20,2,1041,Rain,1
+SpiceJet,HYD,HYD,15,0,2666,Fog,1
+Air India,BOM,BLR,20,2,577,Clear,0
+SpiceJet,DEL,DEL,3,2,447,Rain,0
+Vistara,DEL,HYD,0,0,1077,Clear,0
+Air India,MAA,MAA,23,6,1406,Clear,0
+Indigo,DEL,MAA,18,6,718,Clear,0
+Vistara,MAA,MAA,1,3,2885,Rain,1
+Indigo,HYD,MAA,8,6,2739,Fog,1
+SpiceJet,DEL,BOM,22,0,1456,Rain,1
+Vistara,HYD,BLR,12,6,1239,Rain,1
+Vistara,HYD,DEL,17,1,2319,Fog,1
+Indigo,DEL,DEL,15,5,1927,Fog,1
+Vistara,HYD,HYD,15,2,541,Fog,0
+Vistara,DEL,BOM,9,5,1298,Fog,1
+Vistara,DEL,DEL,8,4,1523,Clear,0
+SpiceJet,DEL,BLR,10,2,1542,Rain,1
+Indigo,BOM,MAA,3,4,2590,Rain,1
+Vistara,HYD,HYD,9,1,2117,Rain,1
+Air India,BLR,BLR,2,1,2152,Fog,1
+Air India,DEL,DEL,5,5,983,Rain,1
+Air India,HYD,BOM,2,1,1711,Clear,0
+Air India,MAA,HYD,8,0,2935,Rain,1
+SpiceJet,DEL,DEL,2,2,1532,Rain,1
+Vistara,DEL,HYD,17,4,916,Clear,0
+Indigo,BLR,DEL,7,6,2327,Clear,0
+Vistara,BOM,MAA,21,5,2373,Rain,1
+SpiceJet,BOM,BOM,7,5,2426,Fog,1
+Air India,DEL,MAA,14,1,1311,Fog,0
+SpiceJet,HYD,DEL,12,1,2317,Rain,1
+Vistara,MAA,BLR,6,4,427,Rain,0
+Indigo,MAA,MAA,18,2,712,Rain,1
+SpiceJet,HYD,BLR,7,2,2484,Rain,1
+Indigo,DEL,DEL,9,5,1657,Fog,1
+SpiceJet,MAA,BOM,16,4,2895,Rain,1
+Indigo,BOM,BLR,0,5,2735,Clear,0
+Indigo,HYD,DEL,12,6,870,Fog,1
+Air India,BLR,BLR,12,3,2768,Fog,1
+Indigo,DEL,MAA,23,2,440,Clear,0
+Air India,HYD,DEL,15,4,2239,Rain,1
+Vistara,MAA,MAA,8,6,350,Rain,1
+Vistara,DEL,HYD,9,4,1728,Rain,1
+Air India,BOM,DEL,5,5,1660,Rain,1
+Air India,DEL,BLR,4,1,665,Rain,0
+SpiceJet,DEL,HYD,1,4,2234,Clear,0
+SpiceJet,BOM,MAA,10,5,2303,Rain,1
+SpiceJet,BOM,MAA,8,0,557,Clear,0
+Vistara,DEL,BLR,5,1,344,Clear,0
+SpiceJet,BOM,HYD,7,1,568,Clear,0
+Indigo,HYD,BOM,8,2,1634,Rain,1
+Indigo,BOM,BLR,8,3,971,Rain,0
+SpiceJet,BOM,MAA,7,2,1601,Fog,1
+Indigo,DEL,DEL,11,0,2492,Fog,1
+Vistara,HYD,HYD,7,5,2289,Clear,0
+Indigo,BLR,BOM,2,1,534,Fog,0
+Vistara,BLR,DEL,12,1,1768,Clear,0
+Air India,MAA,HYD,18,6,2700,Fog,1
+Air India,BOM,BLR,1,4,1717,Rain,1
+Air India,BOM,BLR,16,3,1293,Rain,0
+Air India,HYD,HYD,15,3,574,Clear,0
+Indigo,BLR,BOM,3,4,1209,Clear,0
+SpiceJet,MAA,HYD,17,0,739,Rain,1
+Indigo,HYD,DEL,13,3,1386,Rain,0
+Vistara,BOM,DEL,1,1,2196,Rain,1
+Indigo,BLR,BLR,12,0,2050,Fog,1
+Indigo,MAA,HYD,20,2,1171,Fog,1
+Vistara,DEL,BLR,19,2,950,Fog,1
+Air India,BLR,BOM,16,0,333,Fog,1
+Air India,MAA,DEL,14,1,1166,Clear,0
+Air India,HYD,MAA,19,6,1131,Clear,0
+SpiceJet,DEL,MAA,4,2,1410,Fog,0
+Vistara,MAA,HYD,6,5,761,Clear,0
+Vistara,MAA,HYD,17,1,2428,Fog,1
+Indigo,BOM,MAA,23,4,621,Fog,1
+SpiceJet,BLR,HYD,10,3,714,Rain,0
+Air India,BOM,DEL,17,6,2174,Fog,1
+SpiceJet,DEL,BOM,4,6,2537,Clear,0
+Vistara,MAA,BOM,12,0,1556,Fog,1
+Vistara,BOM,BLR,17,3,2739,Rain,1
+Indigo,BLR,DEL,1,4,467,Clear,0
+Indigo,DEL,HYD,19,2,1473,Rain,1
+Vistara,HYD,HYD,3,6,1709,Fog,1
+Air India,BOM,BLR,12,5,2728,Fog,1
+Air India,DEL,BLR,23,1,2132,Fog,1
+SpiceJet,HYD,HYD,15,6,2324,Fog,1
+Vistara,BOM,HYD,5,6,1940,Clear,0
+Vistara,DEL,DEL,7,1,1197,Fog,0
+Air India,DEL,BLR,15,4,2409,Rain,1
+Air India,BOM,DEL,12,0,2875,Clear,0
+Vistara,DEL,HYD,22,6,1161,Clear,0
+Indigo,MAA,MAA,3,6,449,Clear,0
+Vistara,BOM,MAA,1,3,2463,Rain,1
+Vistara,DEL,HYD,8,5,1123,Rain,1
+Air India,HYD,BLR,17,2,2412,Rain,1
+Air India,HYD,MAA,16,0,1752,Rain,1
+Indigo,MAA,BLR,7,5,2657,Fog,1
+Indigo,BOM,MAA,14,5,1753,Fog,1
+SpiceJet,DEL,BLR,8,4,605,Rain,0
+Vistara,DEL,MAA,16,4,1684,Rain,1
+Air India,HYD,BLR,22,1,1874,Fog,1
+Indigo,MAA,DEL,1,2,1172,Fog,0
+SpiceJet,HYD,BLR,5,0,468,Rain,1
+SpiceJet,HYD,DEL,4,1,1782,Clear,0
+Air India,MAA,DEL,16,6,1903,Clear,0
+Air India,BOM,HYD,1,2,1330,Rain,0
+SpiceJet,DEL,DEL,17,3,2034,Clear,0
+Indigo,BOM,BOM,9,3,2935,Fog,1
+SpiceJet,BLR,DEL,9,1,646,Clear,0
+Vistara,BLR,BLR,5,0,1034,Rain,1
+Vistara,BLR,DEL,11,2,1576,Clear,0
+Air India,MAA,BLR,16,3,2757,Clear,0
+Indigo,HYD,BLR,12,3,842,Clear,0
+Indigo,BOM,BOM,19,0,654,Fog,1
+Vistara,DEL,DEL,15,1,1012,Fog,0
+SpiceJet,BLR,DEL,9,4,883,Fog,0
+Air India,BOM,MAA,20,6,810,Rain,1
+SpiceJet,BLR,MAA,1,5,2880,Clear,0
+SpiceJet,BLR,HYD,1,6,2875,Fog,1
+SpiceJet,DEL,BLR,22,2,1246,Fog,1
+Indigo,MAA,BOM,6,3,1498,Clear,0
+Vistara,HYD,MAA,5,5,377,Rain,1
+Indigo,MAA,DEL,0,5,739,Clear,0
+Vistara,BOM,HYD,11,4,2075,Rain,1
+Air India,MAA,BOM,12,5,2896,Clear,0
+Air India,BOM,DEL,11,0,2747,Fog,1
+SpiceJet,BOM,DEL,18,1,1516,Fog,1
+Vistara,HYD,BLR,8,2,1590,Fog,1
+Vistara,DEL,BLR,9,0,425,Rain,1
+Vistara,HYD,MAA,16,1,2038,Clear,0
+SpiceJet,MAA,MAA,17,0,2891,Rain,1
+SpiceJet,BOM,DEL,7,3,801,Fog,0
+Air India,BLR,DEL,6,3,686,Rain,0
+Indigo,BLR,MAA,8,4,711,Rain,0
+Vistara,BOM,MAA,9,0,1669,Rain,1
+Vistara,HYD,DEL,11,6,2306,Clear,0
+Indigo,DEL,BOM,14,5,1417,Rain,1
+Vistara,HYD,DEL,14,3,2675,Rain,1
+SpiceJet,BOM,BOM,3,1,2447,Rain,1
+SpiceJet,BOM,BOM,3,4,2808,Fog,1
+Vistara,DEL,DEL,22,5,1638,Fog,1
+SpiceJet,MAA,HYD,0,2,2372,Clear,0
+SpiceJet,MAA,MAA,11,0,2241,Fog,1
+Vistara,DEL,BLR,1,6,2841,Clear,0
+Air India,MAA,DEL,14,3,652,Fog,0
+Indigo,BLR,BOM,16,6,1168,Clear,0
+SpiceJet,MAA,DEL,6,5,2546,Clear,0
+Air India,MAA,MAA,5,1,1602,Clear,0
+SpiceJet,MAA,BOM,11,0,1146,Fog,1
+SpiceJet,BLR,BLR,18,6,1402,Rain,1
+Indigo,MAA,BLR,0,1,1747,Fog,1
+SpiceJet,BLR,BLR,20,4,825,Rain,1
+Indigo,DEL,HYD,13,3,2888,Fog,1
+Indigo,HYD,BOM,3,3,1979,Rain,1
+Indigo,DEL,BOM,4,4,2824,Fog,1
+Air India,HYD,HYD,0,1,2178,Clear,0
+Vistara,DEL,BOM,0,6,309,Clear,0
+Air India,HYD,HYD,20,0,1583,Clear,1
+Vistara,HYD,DEL,5,1,2871,Rain,1
+Vistara,BOM,MAA,4,0,1919,Rain,1
+Indigo,HYD,BLR,1,5,2183,Clear,0
+SpiceJet,HYD,HYD,20,4,1358,Rain,1
+Indigo,BOM,HYD,4,2,2522,Clear,0
+SpiceJet,MAA,HYD,8,0,2789,Fog,1
+Vistara,MAA,DEL,18,3,1470,Rain,1
+Indigo,BOM,HYD,20,5,1892,Rain,1
+SpiceJet,BLR,MAA,14,3,2227,Fog,1
+Air India,HYD,MAA,12,5,2593,Rain,1
+SpiceJet,HYD,BLR,11,3,974,Rain,0
+Indigo,BOM,DEL,4,1,2178,Rain,1
+Air India,BOM,MAA,1,6,2461,Fog,1
+SpiceJet,BLR,BOM,3,1,1311,Clear,0
+SpiceJet,MAA,BOM,17,1,1093,Clear,0
+SpiceJet,DEL,BOM,20,6,532,Fog,1
+SpiceJet,MAA,HYD,9,5,2001,Fog,1
+SpiceJet,HYD,HYD,12,5,1645,Fog,1
+Air India,BOM,BOM,11,6,2473,Clear,0
+Vistara,BLR,BLR,1,3,810,Fog,0
+Air India,MAA,BLR,14,0,1807,Clear,0
+Air India,BLR,HYD,13,5,2628,Fog,1
+Air India,MAA,BOM,9,3,1097,Rain,0
+Vistara,HYD,BLR,21,0,1606,Clear,1
+Indigo,DEL,HYD,7,6,2998,Clear,0
+Vistara,BLR,BOM,14,1,691,Fog,0
+Air India,BLR,DEL,12,5,681,Rain,1
+SpiceJet,DEL,BOM,7,2,2563,Clear,0
+SpiceJet,BLR,BOM,20,1,2889,Fog,1
+Air India,BLR,MAA,20,4,905,Rain,1
+SpiceJet,MAA,MAA,21,0,415,Clear,0
+Air India,MAA,DEL,13,2,808,Fog,0
+SpiceJet,DEL,DEL,0,1,2618,Rain,1
+Vistara,HYD,BOM,12,5,1763,Clear,0
+Indigo,BLR,BLR,7,2,1347,Clear,0
+Indigo,HYD,DEL,17,3,1075,Rain,0
+Vistara,DEL,BOM,21,0,1366,Fog,1
+Vistara,DEL,HYD,8,4,1493,Fog,0
+Air India,MAA,MAA,12,3,639,Rain,0
+Air India,BLR,BLR,2,2,468,Clear,0
+Air India,BOM,BOM,17,1,2138,Rain,1
+SpiceJet,DEL,HYD,9,0,1861,Rain,1
+Air India,BLR,MAA,4,5,2490,Rain,1
+Vistara,HYD,HYD,5,4,874,Clear,0
+Indigo,MAA,BOM,7,1,1928,Rain,1
+SpiceJet,HYD,DEL,23,4,2042,Rain,1
+Air India,DEL,MAA,6,5,774,Clear,0
+SpiceJet,DEL,HYD,20,6,2658,Clear,1
+SpiceJet,HYD,DEL,17,0,830,Rain,1
+Air India,DEL,BLR,13,2,1290,Fog,0
+SpiceJet,BLR,BOM,14,4,2420,Rain,1
+Indigo,DEL,BOM,9,0,1717,Clear,0
+Vistara,MAA,MAA,20,4,1168,Clear,0
+Vistara,BLR,HYD,11,1,2741,Clear,0
+Indigo,BOM,BLR,6,4,2081,Fog,1
+SpiceJet,DEL,MAA,6,6,2828,Clear,0
+Air India,DEL,MAA,10,1,2820,Fog,1
+SpiceJet,MAA,HYD,12,1,612,Clear,0
+Indigo,MAA,BLR,14,0,1761,Clear,0
+SpiceJet,HYD,HYD,17,3,1251,Rain,0
+Vistara,HYD,BOM,6,5,2671,Fog,1
+SpiceJet,HYD,DEL,5,4,1312,Rain,0
+Indigo,MAA,BOM,22,2,1264,Fog,1
+Vistara,HYD,BOM,10,1,2434,Clear,0
+SpiceJet,HYD,MAA,7,3,658,Clear,0
+SpiceJet,BOM,BOM,19,1,994,Fog,1
+Vistara,HYD,BLR,0,3,2544,Rain,1
+Air India,DEL,BOM,7,3,1708,Fog,1
+Vistara,MAA,BLR,7,2,1441,Fog,0
+Air India,BLR,HYD,18,3,797,Fog,1
+Indigo,BOM,MAA,2,2,1207,Clear,0
+Indigo,MAA,BLR,4,0,761,Fog,1
+Vistara,MAA,BOM,2,1,1917,Clear,0
+Vistara,DEL,MAA,14,2,2581,Rain,1
+Indigo,HYD,MAA,13,5,716,Clear,0
+Air India,DEL,BLR,20,6,1790,Rain,1
+Indigo,HYD,BLR,14,1,1805,Rain,1
+Vistara,HYD,DEL,23,6,1688,Rain,1
+Indigo,MAA,DEL,16,5,2500,Clear,0
+Vistara,HYD,MAA,17,4,571,Fog,0
+Vistara,BOM,DEL,1,5,691,Clear,0
+Indigo,BOM,BOM,11,0,2894,Rain,1
+Air India,BOM,HYD,15,4,1024,Fog,0
+SpiceJet,MAA,MAA,3,4,2046,Clear,0
+Indigo,DEL,HYD,1,3,1974,Rain,1
+SpiceJet,BLR,DEL,13,5,2536,Rain,1
+Indigo,HYD,BLR,10,3,694,Fog,0
+SpiceJet,BLR,MAA,12,5,961,Clear,0
+Air India,DEL,DEL,6,4,1152,Fog,0
+Air India,DEL,BOM,9,3,2941,Fog,1
+Indigo,MAA,MAA,23,6,2537,Fog,1
+Vistara,BOM,MAA,0,1,2581,Fog,1
+SpiceJet,BOM,BLR,20,5,2011,Clear,1
+Vistara,DEL,MAA,3,5,2579,Fog,1
+Vistara,MAA,BLR,17,3,2705,Rain,1
+Vistara,MAA,DEL,5,5,2825,Rain,1
+Air India,HYD,BOM,1,4,2330,Rain,1
+Indigo,BOM,BOM,2,3,536,Fog,0
+Indigo,DEL,MAA,13,3,1356,Rain,0
+Air India,BLR,MAA,7,2,2560,Clear,0
+Air India,BOM,DEL,15,6,1895,Fog,1
+Indigo,HYD,BLR,18,6,2726,Fog,1
+Vistara,MAA,BOM,17,2,1325,Fog,0
+SpiceJet,DEL,BLR,5,4,1208,Clear,0
+SpiceJet,BOM,DEL,13,1,749,Fog,0
+SpiceJet,BLR,BOM,2,5,868,Fog,1
+Vistara,HYD,BOM,15,0,1973,Rain,1
+Indigo,HYD,HYD,0,5,2626,Rain,1
+Air India,BOM,DEL,11,0,513,Fog,1
+Indigo,BLR,DEL,13,6,2074,Clear,0
+Vistara,HYD,HYD,18,4,1608,Rain,1
+Air India,DEL,BLR,21,1,1017,Fog,1
+Vistara,HYD,HYD,18,1,1269,Rain,1
+SpiceJet,BLR,DEL,8,1,1965,Rain,1
+SpiceJet,MAA,BLR,6,2,2785,Clear,0
+Vistara,MAA,BOM,13,4,1203,Fog,0
+Air India,BOM,HYD,4,0,1750,Rain,1
+Air India,BLR,BLR,17,1,1755,Fog,1
+Indigo,HYD,BLR,8,4,2736,Clear,0
+SpiceJet,HYD,BLR,20,5,434,Clear,0
+Indigo,MAA,HYD,6,0,831,Rain,1
+Indigo,MAA,BOM,8,6,2567,Clear,0
+Vistara,DEL,BLR,3,2,632,Rain,0
+Vistara,MAA,HYD,16,3,1453,Fog,0
+Indigo,DEL,DEL,11,0,1925,Rain,1
+SpiceJet,HYD,HYD,5,6,1748,Rain,1
+Vistara,DEL,HYD,17,6,1621,Clear,0
+Indigo,DEL,HYD,7,6,1827,Fog,1
+Indigo,BOM,BLR,20,5,2008,Fog,1
+Indigo,MAA,HYD,14,0,2704,Rain,1
+Indigo,DEL,DEL,2,0,700,Fog,1
+Indigo,HYD,BLR,1,3,2311,Fog,1
+Indigo,BLR,DEL,23,1,1778,Rain,1
+Vistara,DEL,MAA,22,5,2214,Rain,1
+SpiceJet,MAA,HYD,8,6,1357,Fog,1
+Indigo,BOM,BLR,7,3,2595,Rain,1
+Air India,HYD,BLR,3,0,341,Clear,0
+Vistara,BOM,HYD,1,5,1100,Fog,1
+Vistara,BLR,BOM,13,2,2470,Rain,1
+Indigo,DEL,BOM,1,0,326,Fog,1
+Vistara,DEL,DEL,1,2,2918,Fog,1
+Indigo,MAA,HYD,21,4,1470,Clear,0
+SpiceJet,DEL,HYD,6,2,2843,Clear,0
+SpiceJet,HYD,MAA,11,0,2833,Fog,1
+Vistara,BLR,BOM,5,3,1010,Clear,0
+Vistara,BOM,BOM,17,0,2723,Rain,1
+Air India,BLR,HYD,3,0,2318,Fog,1
+Vistara,DEL,DEL,18,4,964,Clear,0
+Air India,BOM,HYD,12,6,1082,Fog,1
+SpiceJet,MAA,DEL,19,1,2279,Fog,1
+SpiceJet,BLR,BOM,20,0,2347,Rain,1
+Indigo,BOM,MAA,22,4,1406,Rain,1
+SpiceJet,BOM,BLR,1,3,1858,Rain,1
+Air India,BOM,BOM,7,4,2022,Clear,0
+Vistara,HYD,DEL,18,4,1951,Clear,1
+Indigo,BLR,HYD,8,2,1426,Clear,0
+Air India,BOM,BOM,3,1,2078,Rain,1
+Vistara,BLR,MAA,15,1,2709,Fog,1
+Indigo,BOM,DEL,18,5,983,Rain,1
+SpiceJet,MAA,HYD,9,6,1579,Clear,0
+Air India,MAA,BLR,5,3,2594,Clear,0
+Vistara,MAA,DEL,15,5,2310,Clear,0
+Indigo,DEL,HYD,9,6,1515,Rain,1
+Indigo,BOM,BLR,12,6,1949,Clear,0
+SpiceJet,DEL,HYD,8,4,2882,Rain,1
+Vistara,BLR,BLR,6,3,2193,Fog,1
+SpiceJet,DEL,BLR,3,6,613,Rain,1
+SpiceJet,BLR,BLR,18,3,1696,Clear,1
+Vistara,BLR,HYD,3,1,743,Fog,0
+Vistara,BLR,BLR,18,1,1971,Clear,1
+Vistara,DEL,DEL,18,1,2113,Fog,1
+Air India,BOM,MAA,11,0,881,Clear,0
+Vistara,DEL,MAA,12,4,1683,Rain,1
+Indigo,BOM,BLR,3,3,847,Clear,0
+SpiceJet,BOM,MAA,9,4,1431,Rain,0
+Air India,BLR,MAA,20,6,764,Rain,1
+Vistara,DEL,BLR,6,3,1345,Fog,0
+Air India,BOM,BLR,4,3,2849,Rain,1
+Vistara,MAA,DEL,16,5,2164,Rain,1
+Air India,BOM,BOM,17,3,1015,Rain,0
+SpiceJet,MAA,HYD,10,3,1191,Fog,0
+SpiceJet,DEL,BLR,14,2,800,Clear,0
+Indigo,DEL,BLR,20,2,2940,Clear,1
+Indigo,DEL,MAA,21,5,706,Rain,1
+Vistara,BOM,DEL,6,0,1653,Rain,1
+SpiceJet,HYD,MAA,17,1,1002,Clear,0
+Air India,BOM,BLR,5,6,2633,Rain,1
+Air India,BOM,BLR,17,6,2494,Clear,0
+Air India,BLR,MAA,15,3,2309,Fog,1
+Indigo,BLR,BLR,1,4,683,Rain,0
+Air India,BOM,BOM,18,6,2358,Rain,1
+Indigo,MAA,HYD,0,2,2623,Clear,0
+Indigo,BLR,HYD,10,1,1185,Clear,0
+Vistara,BOM,HYD,19,0,1891,Fog,1
+Air India,HYD,BOM,4,1,1263,Rain,0
+Air India,MAA,BLR,15,3,602,Clear,0
+SpiceJet,DEL,MAA,22,1,2551,Fog,1
+Vistara,BOM,DEL,0,3,644,Clear,0
+SpiceJet,BOM,BLR,18,5,2083,Clear,1
+Vistara,MAA,BOM,13,2,1125,Fog,0
+Air India,BLR,BOM,2,2,1589,Fog,1
+Indigo,BLR,HYD,1,3,321,Fog,0
+Indigo,BLR,BLR,23,4,2883,Fog,1
+Indigo,DEL,HYD,4,2,2029,Fog,1
+Indigo,MAA,DEL,16,4,1419,Fog,0
+Indigo,MAA,HYD,17,3,1768,Rain,1
+SpiceJet,BLR,DEL,0,5,562,Fog,1
+Vistara,BLR,BOM,14,3,2931,Rain,1
+Air India,HYD,HYD,21,5,2730,Clear,1
+SpiceJet,HYD,HYD,8,6,1873,Clear,0
+Vistara,BOM,MAA,22,2,691,Fog,1
+Indigo,BOM,BOM,4,4,839,Clear,0
+Vistara,MAA,MAA,12,3,1415,Fog,0
+Vistara,MAA,DEL,18,6,2913,Fog,1
+Indigo,DEL,DEL,23,2,1482,Rain,1
+Indigo,DEL,BOM,9,6,1183,Clear,0
+Indigo,HYD,DEL,19,5,527,Fog,1
+Air India,BOM,BOM,20,3,2820,Clear,1
+Indigo,HYD,DEL,13,6,2719,Rain,1
+Air India,HYD,BLR,21,6,1699,Clear,1
+Indigo,BOM,HYD,20,5,1876,Rain,1
+Air India,DEL,BLR,11,1,2384,Rain,1
+Vistara,BOM,BOM,10,5,2257,Rain,1
+SpiceJet,BLR,BOM,22,1,990,Fog,1
+Vistara,BLR,BLR,6,2,1360,Fog,0
+Vistara,BLR,HYD,16,3,2448,Clear,0
+Indigo,MAA,HYD,17,6,1513,Fog,1
+Air India,DEL,MAA,6,2,1835,Fog,1
+SpiceJet,DEL,DEL,23,0,957,Clear,0
+Indigo,MAA,MAA,19,5,389,Rain,1
+Indigo,HYD,HYD,5,2,1462,Rain,0
+Indigo,BLR,BLR,10,2,394,Clear,0
+Vistara,BLR,DEL,11,6,1954,Fog,1
+Air India,HYD,BLR,15,1,2201,Clear,0
+Air India,BOM,MAA,18,5,2979,Clear,1
+SpiceJet,BOM,BOM,22,1,2470,Fog,1
+Air India,DEL,BLR,18,3,665,Clear,0
+Air India,MAA,MAA,10,2,1813,Fog,1
+Indigo,DEL,MAA,15,5,2672,Fog,1
+Indigo,BOM,MAA,22,2,2754,Clear,1
+Vistara,HYD,BOM,11,3,1295,Rain,0
+Indigo,DEL,BOM,7,4,818,Fog,0
+Indigo,BLR,BOM,2,3,1195,Rain,0
+Indigo,BLR,DEL,1,1,2147,Fog,1
+Indigo,HYD,BOM,5,1,2424,Rain,1
+Vistara,BOM,BOM,15,2,2581,Clear,0
+Indigo,BLR,BOM,19,1,1129,Fog,1
+SpiceJet,BLR,BLR,23,5,2933,Clear,1
+SpiceJet,MAA,BOM,14,3,2831,Clear,0
+SpiceJet,DEL,DEL,13,2,570,Clear,0
+SpiceJet,BOM,MAA,1,3,768,Fog,0
+Indigo,DEL,BLR,19,3,2979,Clear,1
+SpiceJet,BOM,HYD,17,2,2894,Clear,0
+Indigo,BLR,BOM,13,6,1018,Fog,1
+Vistara,MAA,MAA,17,4,1307,Clear,0
+SpiceJet,DEL,MAA,1,6,2617,Fog,1
+Air India,BLR,BLR,0,1,904,Clear,0
+SpiceJet,BOM,HYD,19,0,677,Rain,1
+SpiceJet,DEL,DEL,1,6,476,Clear,0
+Indigo,DEL,MAA,8,0,2621,Rain,1
+SpiceJet,BLR,MAA,8,0,2014,Fog,1
+Air India,DEL,MAA,15,1,936,Rain,0
+Indigo,MAA,MAA,10,4,2374,Fog,1
+Indigo,MAA,BLR,22,3,2923,Clear,1
+Vistara,BLR,HYD,5,2,359,Rain,0
+Vistara,BOM,MAA,11,4,960,Clear,0
+SpiceJet,BLR,DEL,2,0,569,Rain,1
+Vistara,MAA,DEL,11,5,544,Fog,1
+Vistara,HYD,BOM,22,1,959,Fog,1
+Vistara,HYD,MAA,0,6,384,Fog,1
+Indigo,DEL,MAA,8,1,1206,Fog,0
+Indigo,DEL,MAA,19,6,2175,Clear,1
+Indigo,HYD,MAA,21,2,2883,Clear,1
+Vistara,MAA,MAA,5,5,2436,Clear,0
+Indigo,DEL,DEL,10,3,2896,Clear,0
+Vistara,BLR,HYD,2,4,1153,Clear,0
+Indigo,BLR,HYD,3,5,806,Fog,1
+Indigo,MAA,BOM,9,4,707,Clear,0
+Air India,DEL,DEL,18,4,1594,Clear,1
+SpiceJet,BLR,MAA,5,3,823,Clear,0
+Vistara,DEL,HYD,0,3,1817,Fog,1
+Air India,DEL,BLR,7,6,2954,Fog,1
+Indigo,BLR,BLR,7,3,2795,Fog,1
+Vistara,HYD,BLR,5,2,2890,Fog,1
+Indigo,BLR,MAA,16,1,2697,Clear,0
+SpiceJet,MAA,MAA,18,0,627,Clear,0
+Air India,BOM,BOM,0,3,2135,Rain,1
+SpiceJet,BLR,BOM,14,1,1609,Clear,0
+Air India,DEL,BOM,12,6,922,Fog,1
+Indigo,DEL,BLR,20,3,2835,Fog,1
+SpiceJet,BLR,MAA,2,0,2154,Clear,0
+SpiceJet,BOM,BLR,1,5,2341,Rain,1
+Indigo,BLR,BOM,2,3,2183,Fog,1
+SpiceJet,BOM,MAA,8,1,2834,Rain,1
+Vistara,BOM,DEL,15,6,2492,Fog,1
+Air India,MAA,HYD,23,6,1055,Fog,1
+Air India,DEL,HYD,12,2,445,Clear,0
+Air India,DEL,BOM,18,6,1320,Fog,1
+Vistara,BOM,BLR,17,5,1927,Rain,1
+Air India,DEL,DEL,20,6,1127,Rain,1
+Indigo,HYD,MAA,11,6,2158,Clear,0
+SpiceJet,BOM,BLR,11,5,926,Fog,1
+Vistara,DEL,BOM,0,5,1595,Rain,1
+Air India,HYD,BLR,19,0,2881,Clear,1
+Indigo,MAA,BOM,7,1,929,Rain,0
+SpiceJet,DEL,HYD,16,4,2762,Clear,0
+SpiceJet,HYD,HYD,20,6,556,Rain,1
+Vistara,BLR,BLR,19,4,2434,Fog,1
+Vistara,BLR,DEL,21,4,1204,Rain,1
+Vistara,HYD,MAA,6,2,1759,Rain,1
+Indigo,BOM,BOM,8,3,2917,Clear,0
+Indigo,BOM,MAA,16,6,407,Clear,0
+Vistara,DEL,HYD,9,3,1342,Clear,0
+Air India,BLR,DEL,3,3,1688,Rain,1
+SpiceJet,BOM,DEL,21,2,1976,Clear,1
+SpiceJet,BOM,MAA,6,4,1702,Fog,1
+Indigo,BLR,HYD,6,5,459,Clear,0
+SpiceJet,MAA,MAA,7,3,399,Clear,0
+Air India,BOM,BLR,23,5,564,Fog,1
+SpiceJet,HYD,DEL,23,5,976,Clear,0
+Indigo,DEL,DEL,7,2,1098,Clear,0
+Indigo,BOM,BLR,15,2,1382,Rain,0
+Air India,BOM,HYD,11,1,2530,Rain,1
+Air India,MAA,DEL,14,6,1770,Clear,0
+SpiceJet,HYD,BOM,7,3,1624,Fog,1
+SpiceJet,DEL,BOM,21,4,907,Clear,0
+Indigo,BOM,HYD,8,0,1878,Clear,0
+Air India,DEL,BLR,2,2,2092,Clear,0
+Air India,BLR,MAA,21,5,1536,Rain,1
+Air India,BOM,HYD,20,1,2990,Fog,1
+SpiceJet,BOM,MAA,15,0,2694,Fog,1
+Air India,BLR,HYD,14,2,1100,Fog,0
+Indigo,MAA,BOM,23,1,1460,Rain,1
+Indigo,BOM,BLR,3,5,1353,Rain,1
+SpiceJet,DEL,BOM,19,3,2493,Clear,1
+Vistara,HYD,BLR,15,6,2147,Rain,1
+SpiceJet,DEL,MAA,9,6,1791,Clear,0
+Vistara,MAA,HYD,10,1,2321,Rain,1
+Air India,HYD,DEL,4,2,802,Clear,0
+SpiceJet,DEL,DEL,10,6,1514,Rain,1
+Indigo,DEL,BLR,12,6,770,Fog,1
+Air India,BLR,BLR,14,3,1668,Clear,0
+Indigo,MAA,BOM,5,5,2348,Rain,1
+Air India,BLR,DEL,15,4,409,Rain,0
+SpiceJet,HYD,BOM,14,6,2173,Clear,0
+Vistara,BLR,MAA,10,1,1193,Rain,0
+Air India,MAA,DEL,19,0,2069,Fog,1
+Vistara,BOM,MAA,1,5,1387,Clear,0
+Air India,BOM,HYD,1,3,1055,Clear,0
+Indigo,HYD,BOM,11,5,352,Clear,0
+Indigo,BOM,BLR,15,3,2609,Clear,0
+Air India,BLR,DEL,18,5,1625,Clear,1
+Vistara,HYD,BOM,1,4,2328,Fog,1
+SpiceJet,MAA,BLR,16,1,2291,Clear,0
+SpiceJet,HYD,HYD,13,0,2581,Fog,1
+Indigo,HYD,DEL,23,6,372,Fog,1
+SpiceJet,DEL,MAA,15,4,1680,Fog,1
+Indigo,DEL,HYD,4,1,1250,Clear,0
+SpiceJet,HYD,BLR,9,0,1926,Fog,1
+Air India,BOM,DEL,16,5,783,Clear,0
+Indigo,DEL,DEL,12,6,1329,Fog,1
+Indigo,MAA,HYD,15,0,1176,Clear,0
+Air India,BLR,DEL,8,2,2305,Rain,1
+Indigo,DEL,BLR,23,0,2131,Rain,1
+SpiceJet,HYD,HYD,3,1,1158,Fog,0
+SpiceJet,BOM,MAA,23,4,2320,Rain,1
+Indigo,BLR,HYD,15,6,2157,Fog,1
+SpiceJet,DEL,HYD,22,4,2484,Fog,1
+Vistara,BOM,MAA,10,6,1078,Fog,1
+Indigo,BOM,BLR,6,2,927,Rain,0
+Air India,BOM,BOM,16,1,2902,Fog,1
+Vistara,HYD,BOM,21,0,2917,Rain,1
+Indigo,MAA,MAA,12,2,709,Rain,0
+Air India,BOM,BLR,3,5,1359,Clear,0
+SpiceJet,BLR,DEL,13,3,2577,Rain,1
+Air India,DEL,MAA,9,5,2609,Clear,0
+Vistara,BLR,BOM,9,1,1454,Fog,0
+SpiceJet,HYD,BLR,9,2,1900,Fog,1
+Indigo,HYD,HYD,11,4,1191,Clear,0
+SpiceJet,BLR,BLR,1,2,747,Fog,0
+Indigo,MAA,BLR,22,3,2533,Clear,1
+Indigo,HYD,BOM,8,1,1952,Clear,0
+Air India,HYD,BOM,4,2,1597,Fog,1
+Air India,BLR,DEL,7,6,1986,Clear,0
+Air India,HYD,DEL,20,5,651,Clear,0
+Vistara,MAA,MAA,13,0,1736,Clear,0
+Vistara,MAA,HYD,6,5,2731,Fog,1
+Air India,MAA,DEL,6,1,2673,Fog,1
+Vistara,DEL,BOM,8,2,764,Fog,0
+SpiceJet,MAA,BLR,2,5,2813,Fog,1
+SpiceJet,MAA,MAA,13,2,1457,Fog,0
+Vistara,DEL,DEL,16,5,2509,Rain,1
+Vistara,BOM,BLR,17,1,855,Rain,0
+SpiceJet,HYD,BLR,11,4,599,Clear,0
+Indigo,MAA,DEL,21,5,655,Rain,1
+SpiceJet,HYD,HYD,13,0,1563,Fog,1
+SpiceJet,BLR,HYD,12,5,863,Fog,1
+Vistara,HYD,MAA,13,1,1092,Fog,0
+SpiceJet,DEL,HYD,8,5,1322,Clear,0
+Vistara,HYD,MAA,18,0,2933,Clear,1
+Vistara,HYD,BOM,1,6,1490,Clear,0
+Air India,HYD,DEL,10,0,2487,Clear,0
+SpiceJet,BOM,BLR,16,1,2204,Clear,0
+Indigo,BOM,MAA,1,2,2582,Clear,0
+Air India,BLR,HYD,18,5,2336,Rain,1
+Vistara,DEL,MAA,6,4,1326,Fog,0
+Vistara,HYD,MAA,17,0,555,Rain,1
+Indigo,HYD,HYD,12,6,2718,Clear,0
+Vistara,HYD,HYD,4,0,2625,Fog,1
+SpiceJet,HYD,DEL,17,5,2863,Fog,1
+Air India,BOM,BLR,22,2,2105,Fog,1
+Vistara,BLR,DEL,23,5,1535,Rain,1
+Vistara,MAA,DEL,23,6,569,Fog,1
+Indigo,DEL,HYD,15,6,2823,Clear,0
+SpiceJet,HYD,HYD,14,1,1851,Clear,0
+Vistara,BLR,BLR,7,4,1227,Rain,0
+Indigo,MAA,MAA,14,5,363,Rain,1
+Vistara,BLR,DEL,0,0,759,Clear,0
+Indigo,BOM,BLR,16,0,1339,Rain,1
+Indigo,MAA,DEL,14,1,2911,Fog,1
+SpiceJet,BLR,MAA,13,2,1342,Rain,0
+Vistara,BOM,DEL,13,5,1648,Fog,1
+SpiceJet,BLR,BOM,9,3,1207,Fog,0
+Indigo,BLR,BLR,1,2,392,Fog,0
+Air India,MAA,HYD,5,0,1072,Fog,1
+Vistara,BOM,DEL,16,6,1109,Fog,1
+Air India,HYD,BLR,4,5,2341,Clear,0
+Vistara,DEL,BLR,4,6,1946,Clear,0
+SpiceJet,MAA,DEL,14,0,1139,Clear,0
+SpiceJet,BOM,HYD,14,4,787,Fog,0
+SpiceJet,BLR,HYD,19,2,2047,Rain,1
+SpiceJet,BOM,DEL,10,3,1048,Rain,0
+SpiceJet,DEL,BLR,4,4,827,Fog,0
+Air India,DEL,HYD,0,3,1467,Rain,0
+SpiceJet,HYD,DEL,10,4,853,Fog,0
+Indigo,HYD,DEL,10,2,814,Rain,0
+Indigo,DEL,DEL,5,0,676,Fog,1
+Air India,MAA,BLR,22,3,2008,Rain,1
+Vistara,MAA,HYD,7,2,783,Rain,0
+Indigo,BLR,BLR,1,3,751,Clear,0
+Vistara,HYD,BOM,14,2,1859,Rain,1
+Air India,BLR,HYD,22,4,1398,Rain,1
+Vistara,HYD,BLR,21,2,601,Fog,1
+Vistara,DEL,HYD,8,4,1875,Rain,1
+Vistara,MAA,BOM,14,0,2073,Rain,1
+Vistara,MAA,MAA,7,4,1826,Rain,1
+Air India,DEL,DEL,15,1,1298,Rain,0
+Indigo,BLR,BLR,13,0,2365,Rain,1
+SpiceJet,BLR,BOM,14,6,697,Clear,0
+Vistara,BOM,BOM,19,6,1306,Rain,1
+Indigo,HYD,HYD,12,6,2941,Fog,1
+Indigo,BLR,HYD,8,5,2536,Fog,1
+Air India,DEL,DEL,0,5,2103,Rain,1
+Indigo,BLR,HYD,5,2,2451,Rain,1
+Air India,MAA,BLR,7,2,2246,Rain,1
+Vistara,HYD,BLR,19,1,1694,Clear,1
+Vistara,BOM,BLR,17,2,332,Fog,0
+SpiceJet,HYD,MAA,17,0,2721,Clear,0
+SpiceJet,MAA,BLR,16,0,2144,Clear,0
+SpiceJet,MAA,HYD,20,6,2104,Rain,1
+Indigo,MAA,HYD,15,4,1189,Rain,0
+Vistara,MAA,BLR,12,3,2803,Fog,1
+Air India,DEL,BOM,21,2,2193,Rain,1
+SpiceJet,BOM,BOM,3,1,1966,Fog,1
+Air India,MAA,BOM,3,6,548,Clear,0
+Air India,MAA,DEL,20,5,2795,Fog,1
+SpiceJet,BLR,MAA,13,0,1279,Fog,1
+Vistara,BOM,BLR,4,0,1559,Fog,1
+SpiceJet,HYD,DEL,15,0,2520,Clear,0
+Air India,BOM,BOM,13,3,1645,Clear,0
+SpiceJet,BOM,BLR,13,3,2718,Rain,1
+Air India,BOM,DEL,13,2,1871,Rain,1
+Air India,MAA,HYD,23,5,1086,Fog,1
+SpiceJet,MAA,BOM,13,1,1139,Fog,0
+Indigo,DEL,DEL,18,3,2747,Clear,1
+SpiceJet,HYD,HYD,2,4,2198,Clear,0
+Indigo,BLR,BOM,16,3,2895,Clear,0
+Air India,BOM,MAA,13,0,707,Fog,1
+Air India,HYD,BOM,9,1,2988,Fog,1
+Indigo,HYD,MAA,12,2,363,Clear,0
+Air India,DEL,MAA,21,3,2921,Fog,1
+Indigo,BLR,MAA,3,0,2767,Clear,0
+Indigo,BOM,BLR,10,6,2493,Rain,1
+Air India,BLR,BLR,14,4,316,Clear,0
+Vistara,DEL,MAA,14,4,2445,Fog,1
+Indigo,MAA,HYD,23,6,2799,Fog,1
+SpiceJet,HYD,MAA,1,2,1197,Fog,0
+SpiceJet,BOM,DEL,10,2,1315,Fog,0
+Air India,MAA,MAA,1,3,1566,Clear,0
+Vistara,DEL,BLR,22,2,778,Clear,0
+Air India,BLR,BLR,4,5,500,Rain,1
+Vistara,HYD,DEL,12,5,2272,Clear,0
+Indigo,BOM,DEL,0,0,478,Rain,1
+Indigo,MAA,BOM,6,0,2855,Clear,0
+Indigo,MAA,HYD,6,0,752,Clear,0
+Indigo,HYD,HYD,9,5,2617,Fog,1
+SpiceJet,BLR,HYD,5,3,785,Rain,0
+SpiceJet,DEL,BLR,19,3,2323,Fog,1
+Air India,BLR,HYD,11,2,877,Fog,0
+Vistara,BLR,BOM,12,3,637,Clear,0
+Indigo,BLR,BOM,23,0,1160,Clear,0
+Indigo,HYD,HYD,10,1,2303,Rain,1
+Vistara,HYD,DEL,17,0,1771,Rain,1
+Vistara,DEL,BOM,1,5,2931,Clear,0
+Air India,BLR,DEL,15,6,2342,Rain,1
+Vistara,HYD,BLR,1,1,1819,Clear,0
+Indigo,DEL,BOM,18,2,2693,Clear,1
+Indigo,DEL,DEL,5,4,1001,Clear,0
+Indigo,BLR,HYD,0,6,592,Rain,1
+Indigo,BOM,BLR,10,3,1473,Fog,0
+Indigo,BLR,MAA,17,3,1905,Rain,1
+Air India,BOM,MAA,9,5,1868,Fog,1
+Indigo,DEL,HYD,17,0,2179,Rain,1
+Air India,HYD,BLR,0,0,1321,Fog,1
+Indigo,MAA,BLR,18,1,1583,Fog,1
+SpiceJet,DEL,BLR,15,3,2424,Rain,1
+SpiceJet,HYD,BLR,6,6,1433,Rain,1
+SpiceJet,DEL,MAA,14,5,1195,Fog,1
+SpiceJet,BLR,DEL,0,6,2998,Clear,0
+Air India,BOM,BLR,22,2,846,Fog,1
+Air India,DEL,DEL,20,0,1746,Fog,1
+Vistara,HYD,BLR,8,6,2741,Clear,0
+Indigo,BLR,BOM,1,3,2672,Fog,1
+SpiceJet,MAA,BOM,16,4,450,Clear,0
+Air India,BLR,BOM,23,5,1959,Clear,1
+Indigo,BOM,BLR,9,1,2343,Rain,1
+Indigo,BLR,DEL,5,0,1178,Fog,1
+Air India,MAA,MAA,4,0,2619,Fog,1
+SpiceJet,HYD,HYD,7,2,2145,Clear,0
+Vistara,DEL,MAA,7,0,2715,Fog,1
+Indigo,BOM,BLR,4,5,1815,Clear,0
+Vistara,MAA,BOM,11,3,889,Fog,0
+SpiceJet,BOM,BOM,6,3,887,Fog,0
+SpiceJet,BLR,DEL,12,3,2919,Clear,0
+Vistara,BOM,BLR,12,4,1691,Clear,0
+SpiceJet,MAA,MAA,16,4,2427,Fog,1
+Indigo,DEL,BLR,3,0,2209,Fog,1
+Vistara,DEL,BLR,17,6,1495,Clear,0
+SpiceJet,BOM,BOM,9,4,557,Rain,0
+Vistara,HYD,MAA,2,6,2626,Rain,1
+Indigo,BOM,HYD,11,6,2851,Fog,1
+SpiceJet,BLR,BOM,0,4,2056,Fog,1
+Indigo,DEL,MAA,10,2,2905,Fog,1
+SpiceJet,DEL,DEL,17,4,2838,Clear,0
+Air India,DEL,BOM,12,1,1908,Fog,1
+SpiceJet,HYD,DEL,16,1,865,Fog,0
+Vistara,HYD,BOM,7,6,2056,Fog,1
+SpiceJet,MAA,BLR,19,1,1660,Rain,1
+Indigo,BOM,MAA,18,0,2868,Fog,1
+Indigo,BOM,DEL,16,3,2673,Fog,1
+SpiceJet,BLR,BOM,1,2,1495,Clear,0
+Vistara,DEL,DEL,2,0,2431,Rain,1
+Air India,HYD,BOM,2,3,1847,Clear,0
+Vistara,BLR,BOM,5,2,1804,Fog,1
+Air India,BLR,HYD,9,6,1867,Fog,1
+Indigo,HYD,HYD,23,2,2667,Fog,1
+Vistara,BOM,HYD,21,2,2651,Fog,1
+Air India,DEL,DEL,17,1,2754,Fog,1
+SpiceJet,BOM,BLR,17,1,1560,Clear,0
+Indigo,BLR,BOM,13,1,1633,Fog,1
+SpiceJet,DEL,MAA,15,2,532,Fog,0
+Indigo,MAA,HYD,6,5,848,Rain,1
+Vistara,BLR,DEL,0,2,2843,Rain,1
+Vistara,BOM,DEL,16,1,917,Fog,0
+Indigo,BOM,DEL,22,2,1305,Fog,1
+Indigo,BOM,MAA,4,1,2731,Fog,1
+Indigo,HYD,MAA,0,1,1316,Fog,0
+Vistara,BLR,HYD,20,1,941,Fog,1
+Air India,DEL,MAA,16,6,615,Fog,1
+SpiceJet,BOM,HYD,9,6,2603,Clear,0
+SpiceJet,BOM,MAA,11,5,740,Clear,0
+Vistara,HYD,MAA,19,3,1438,Clear,0
+SpiceJet,DEL,MAA,1,2,2646,Rain,1
+Indigo,BLR,HYD,22,0,1214,Fog,1
+Air India,MAA,BOM,15,1,1447,Rain,0
+SpiceJet,HYD,HYD,14,5,2603,Rain,1
+Air India,BLR,BOM,12,0,2998,Rain,1
+Indigo,MAA,DEL,17,6,2041,Clear,0
+SpiceJet,BOM,DEL,19,3,346,Fog,1
+Vistara,BOM,HYD,21,2,2052,Fog,1
+Air India,DEL,BOM,13,6,2154,Rain,1
+Indigo,MAA,BOM,17,5,2810,Clear,0
+Air India,BOM,BOM,1,1,1446,Rain,0
+SpiceJet,BOM,DEL,1,1,2378,Rain,1
+SpiceJet,DEL,HYD,2,1,2307,Fog,1
+Vistara,BLR,BLR,4,5,354,Clear,0
+Indigo,BOM,BOM,15,6,2500,Fog,1
+Indigo,HYD,BOM,21,0,755,Rain,1
+Vistara,HYD,BLR,14,3,2633,Fog,1
+Vistara,BLR,HYD,11,2,335,Rain,0
+Indigo,MAA,BOM,8,3,1117,Clear,0
+Air India,DEL,HYD,13,6,2233,Fog,1
+Air India,HYD,BOM,20,1,2120,Fog,1
+Vistara,HYD,MAA,15,3,2246,Fog,1
+Air India,BLR,BOM,10,0,555,Fog,1
+Indigo,MAA,MAA,5,4,2525,Fog,1
+SpiceJet,MAA,HYD,9,6,807,Clear,0
+SpiceJet,BLR,BOM,7,4,320,Clear,0
+Air India,HYD,DEL,15,2,2422,Fog,1
+Vistara,DEL,DEL,2,2,1018,Rain,0
+Vistara,HYD,BLR,1,3,759,Rain,0
+Vistara,MAA,DEL,15,2,2307,Fog,1
+Vistara,HYD,MAA,18,6,1501,Fog,1
+Vistara,DEL,DEL,8,5,1705,Clear,0
+Air India,BOM,DEL,15,0,1360,Clear,0
+SpiceJet,HYD,DEL,21,1,2294,Fog,1
+SpiceJet,BLR,BOM,3,1,2336,Fog,1
+Air India,BOM,BLR,9,3,2238,Rain,1
+Vistara,BLR,HYD,18,1,2977,Clear,1
+Air India,BLR,BLR,12,3,2348,Fog,1
+SpiceJet,BLR,MAA,17,2,2044,Clear,0
+Indigo,HYD,BOM,14,2,2658,Fog,1
+Air India,MAA,BOM,3,5,1531,Fog,1
+Vistara,BOM,DEL,8,5,1477,Fog,1
+SpiceJet,DEL,DEL,3,0,1061,Fog,1
+SpiceJet,MAA,MAA,15,1,982,Rain,0
+SpiceJet,HYD,BOM,20,6,2662,Fog,1
+SpiceJet,BLR,HYD,14,5,2654,Rain,1
+Vistara,DEL,BLR,23,0,1827,Rain,1
+Indigo,BOM,BOM,1,4,918,Fog,0
+SpiceJet,MAA,HYD,13,5,1843,Clear,0
+Air India,MAA,HYD,2,0,2233,Clear,0
+Indigo,DEL,BLR,21,3,306,Fog,1
+SpiceJet,HYD,HYD,22,3,2861,Fog,1
+Indigo,BOM,MAA,3,0,648,Fog,1
+Air India,DEL,HYD,0,2,1330,Clear,0
+SpiceJet,BLR,MAA,22,4,2847,Clear,1
+Air India,BOM,HYD,8,0,2822,Fog,1
+Vistara,MAA,DEL,16,5,823,Clear,0
